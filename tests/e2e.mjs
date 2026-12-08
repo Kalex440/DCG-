@@ -224,14 +224,15 @@ test('tuteur sans synchronisation : message clair', async () => {
   assert.deepEqual(p.erreurs, []);
 });
 
-test('robot IA : bouton flottant, panneau de discussion avec le chapitre en cours', async () => {
+test('panda IA : bouton flottant, panneau de discussion avec le chapitre en cours', async () => {
   const p = await page();
   await p.goto(BASE + '#/seance/ue5/1-1');
   await p.locator('.question').first().waitFor();
   const bouton = p.getByRole('button', { name: 'Ouvrir le tuteur IA' });
   await bouton.waitFor();
   const boite = await bouton.boundingBox();
-  assert.ok(boite.x < 100, 'en bas à gauche');
+  const vue = p.viewportSize();
+  assert.ok(boite.x + boite.width > vue.width - 40 && boite.y + boite.height > vue.height - 40, 'en bas à droite');
   await bouton.click();
   await p.getByLabel('Ta question').fill('C\'est quoi la valeur ajoutée ?');
   await p.getByRole('button', { name: 'Envoyer' }).click();
@@ -243,7 +244,7 @@ test('robot IA : bouton flottant, panneau de discussion avec le chapitre en cour
   assert.deepEqual(p.erreurs, []);
 });
 
-test('robot IA : absent de l\'écran de connexion', async () => {
+test('panda IA : absent de l\'écran de connexion', async () => {
   const p = await page({ connecte: false });
   await p.goto(BASE);
   await p.getByRole('button', { name: 'Se connecter' }).waitFor();

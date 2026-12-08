@@ -5,7 +5,7 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;b
 a{color:var(--bleu)}
 [hidden]{display:none!important}
 /* Menu latéral */
-.lateral{position:sticky;top:0;height:100vh;width:240px;flex:none;background:var(--nuit);color:#fff;display:flex;flex-direction:column;padding:20px 14px 100px;gap:20px}
+.lateral{position:sticky;top:0;height:100vh;width:240px;flex:none;background:var(--nuit);color:#fff;display:flex;flex-direction:column;padding:20px 14px;gap:20px}
 .marque{display:flex;gap:10px;align-items:center;color:#fff;text-decoration:none;padding:0 8px}
 .marque strong{display:block;font-size:1.15rem}.marque small{color:#93c5fd;font-size:.8rem}
 .menu{display:flex;flex-direction:column;gap:4px}
@@ -111,12 +111,20 @@ body.verrouille .lateral,body.verrouille .haut{display:none}
 .retour.ok{background:#dcfce7}.retour.manque{background:#fef9c3}.retour.faux{background:#fee2e2}
 .retour ul{margin:.3em 0 0}
 
-/* Robot tuteur IA */
-.robot-ia{position:fixed;left:20px;bottom:20px;z-index:50;width:64px;height:64px;padding:0;border:3px solid #fff;border-radius:50%;background:#e2e8f0;box-shadow:0 8px 24px rgba(16,29,66,.35);cursor:pointer;transition:transform .15s}
-.robot-ia:hover{transform:scale(1.08)}
-.robot-ia img{width:100%;height:100%;border-radius:50%;display:block}
-.chat-ia{position:fixed;left:20px;bottom:96px;z-index:50;width:min(360px,calc(100vw - 40px));max-height:min(520px,calc(100vh - 130px));display:flex;flex-direction:column;background:#fff;border-radius:18px;box-shadow:0 16px 40px rgba(16,29,66,.3);overflow:hidden}
-.chat-ia header{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--nuit);color:#fff}
+/* Panda tuteur IA (personnage 3D) */
+.robot-ia{position:fixed;right:18px;bottom:10px;z-index:50;width:96px;height:180px;padding:0;border:0;background:none;cursor:pointer;perspective:500px;--rx:0deg;--ry:0deg}
+.robot-ia img{position:relative;z-index:1;height:100%;width:auto;display:block;margin:0 auto;transform:rotateX(var(--rx)) rotateY(var(--ry));transform-origin:50% 90%;transition:transform .2s ease-out;filter:drop-shadow(0 0 10px rgba(139,92,246,.55)) drop-shadow(0 10px 12px rgba(16,29,66,.35));animation:flotte 3.2s ease-in-out infinite}
+.robot-ia .ombre{position:absolute;left:12%;right:12%;bottom:0;height:14px;border-radius:50%;background:radial-gradient(rgba(16,29,66,.45),transparent 70%);animation:ombre 3.2s ease-in-out infinite}
+.robot-ia .bulle-aide{position:absolute;right:88px;top:22px;z-index:2;white-space:nowrap;background:var(--nuit);color:#fff;font-size:.8rem;font-weight:600;padding:6px 10px;border-radius:12px 12px 2px 12px;opacity:0;transform:translateY(4px);transition:.2s;pointer-events:none}
+.robot-ia:hover .bulle-aide,.robot-ia:focus-visible .bulle-aide{opacity:1;transform:none}
+.robot-ia.ouvert .bulle-aide{display:none}
+@keyframes flotte{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes ombre{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(.8);opacity:.6}}
+@media (prefers-reduced-motion:reduce){.robot-ia img,.robot-ia .ombre{animation:none}}
+@media (max-width:900px){.robot-ia{width:72px;height:136px;right:10px}}
+.chat-ia{position:fixed;right:20px;bottom:196px;z-index:50;width:min(360px,calc(100vw - 40px));max-height:min(520px,calc(100vh - 220px));display:flex;flex-direction:column;background:#fff;border-radius:18px;box-shadow:0 16px 40px rgba(16,29,66,.3);overflow:hidden}
+@media (max-width:900px){.chat-ia{bottom:150px;right:10px;width:calc(100vw - 20px);max-height:calc(100vh - 170px)}}
+.chat-ia header{display:flex;align-items:center;gap:10px;padding:10px 14px;background:linear-gradient(135deg,var(--nuit),#4c1d95);color:#fff}
 .chat-ia header img{width:34px;height:34px;border-radius:50%}
 .chat-ia .fermer{margin-left:auto;background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;line-height:1}
 .fil-ia{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
