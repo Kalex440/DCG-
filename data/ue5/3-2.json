@@ -1,0 +1,239 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-2",
+ "titre": "Distinguer les circuits de financement de l'économie",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Financement interne / externe",
+    "definition": "Interne : autofinancement. Externe : emprunt bancaire, émission de titres (actions, obligations), subventions."
+   },
+   {
+    "terme": "Financement intermédié (indirect)",
+    "definition": "Une banque s'interpose : elle collecte des dépôts ou crée de la monnaie et accorde des crédits. Elle supporte le risque."
+   },
+   {
+    "terme": "Financement direct (de marché)",
+    "definition": "L'agent qui a besoin de fonds émet des titres achetés directement par les épargnants sur les marchés de capitaux."
+   },
+   {
+    "terme": "Désintermédiation",
+    "definition": "Recul de la part des crédits bancaires au profit du financement de marché (depuis les années 1980 : déréglementation, décloisonnement, désintermédiation — les « 3 D »)."
+   },
+   {
+    "terme": "Monnaie",
+    "definition": "Actif accepté par tous en paiement. Trois fonctions : intermédiaire des échanges, unité de compte, réserve de valeur. Formes : fiduciaire (billets, pièces) et scripturale (dépôts), la plus importante."
+   },
+   {
+    "terme": "Création monétaire",
+    "definition": "Les banques commerciales créent de la monnaie en accordant des crédits (« les crédits font les dépôts ») ; le remboursement la détruit. Elles sont limitées par la demande de crédit, la réglementation et la politique de la banque centrale."
+   },
+   {
+    "terme": "Marchés de capitaux",
+    "definition": "Marché monétaire (court terme) et marché financier (long terme). Marché primaire = émission de titres neufs ; marché secondaire (bourse) = échange de titres existants."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "John Hicks",
+    "idee": "Distinction entre économie d'endettement (financement bancaire) et économie de marchés financiers."
+   },
+   {
+    "nom": "Joseph Schumpeter",
+    "idee": "Le crédit bancaire finance l'innovation : la création monétaire précède la production."
+   }
+  ],
+  "aRetenir": [
+   "Direct = titres sur les marchés ; indirect = crédit bancaire.",
+   "Action = part du capital (dividende, droit de vote) ; obligation = titre de dette (intérêt).",
+   "Les crédits font les dépôts : la banque crée de la monnaie en prêtant.",
+   "Marché primaire = émission (financement réel) ; secondaire = liquidité."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le financement intermédié passe par :",
+   "choix": [
+    "la bourse uniquement",
+    "une banque ou un intermédiaire financier",
+    "l'autofinancement",
+    "les subventions"
+   ],
+   "bonne": 1,
+   "explication": "La banque fait le lien entre épargnants et emprunteurs."
+  },
+  {
+   "q": "Une entreprise qui émet des obligations recourt :",
+   "choix": [
+    "au financement direct",
+    "au crédit bancaire",
+    "à l'autofinancement",
+    "à la création monétaire"
+   ],
+   "bonne": 0,
+   "explication": "Elle emprunte directement aux épargnants."
+  },
+  {
+   "q": "Une action est :",
+   "choix": [
+    "un titre de créance",
+    "un titre de propriété d'une part du capital",
+    "un prêt bancaire",
+    "un billet de banque"
+   ],
+   "bonne": 1,
+   "explication": "Elle donne droit au dividende et au vote."
+  },
+  {
+   "q": "Une obligation rapporte :",
+   "choix": [
+    "un dividende variable",
+    "un intérêt (coupon)",
+    "un droit de vote",
+    "rien"
+   ],
+   "bonne": 1,
+   "explication": "C'est un titre de dette."
+  },
+  {
+   "q": "Le marché primaire est le marché :",
+   "choix": [
+    "des titres d'occasion",
+    "de l'émission de titres nouveaux",
+    "des changes",
+    "des matières premières"
+   ],
+   "bonne": 1,
+   "explication": "C'est là que l'entreprise se finance réellement."
+  },
+  {
+   "q": "Le marché secondaire (la bourse) sert surtout à :",
+   "choix": [
+    "créer de la monnaie",
+    "rendre les titres liquides en permettant de les revendre",
+    "fixer les salaires",
+    "financer l'État directement"
+   ],
+   "bonne": 1,
+   "explication": "Sans revente possible, les épargnants achèteraient moins de titres."
+  },
+  {
+   "q": "Les « 3 D » des années 1980 sont :",
+   "choix": [
+    "dette, déficit, déflation",
+    "déréglementation, décloisonnement, désintermédiation",
+    "développement, démographie, dépense",
+    "dividende, devise, dépôt"
+   ],
+   "bonne": 1,
+   "explication": "Ils ont fait croître les marchés financiers."
+  },
+  {
+   "q": "Quelle n'est PAS une fonction de la monnaie ?",
+   "choix": [
+    "Unité de compte",
+    "Intermédiaire des échanges",
+    "Réserve de valeur",
+    "Facteur de production"
+   ],
+   "bonne": 3,
+   "explication": "La monnaie n'est pas un facteur de production."
+  },
+  {
+   "q": "La forme de monnaie la plus importante aujourd'hui est :",
+   "choix": [
+    "la monnaie fiduciaire",
+    "la monnaie scripturale",
+    "la monnaie métallique",
+    "l'or"
+   ],
+   "bonne": 1,
+   "explication": "Les dépôts sur les comptes bancaires."
+  },
+  {
+   "q": "Quand une banque accorde un crédit de 10 000 € :",
+   "choix": [
+    "elle prête l'argent des autres déposants",
+    "elle crée 10 000 € de monnaie scripturale",
+    "elle détruit de la monnaie",
+    "elle emprunte à l'État"
+   ],
+   "bonne": 1,
+   "explication": "Le crédit crée un dépôt sur le compte de l'emprunteur."
+  },
+  {
+   "q": "Le remboursement d'un crédit :",
+   "choix": [
+    "crée de la monnaie",
+    "détruit de la monnaie",
+    "n'a aucun effet",
+    "crée des actions"
+   ],
+   "bonne": 1,
+   "explication": "La monnaie créée disparaît au remboursement."
+  },
+  {
+   "q": "Qu'est-ce qui limite la création monétaire des banques ?",
+   "choix": [
+    "Rien",
+    "La demande de crédit, la réglementation et la politique de la banque centrale",
+    "Le nombre de guichets",
+    "Le cours des actions"
+   ],
+   "bonne": 1,
+   "explication": "Notamment les taux directeurs et les exigences de fonds propres."
+  },
+  {
+   "q": "Le marché monétaire est le marché :",
+   "choix": [
+    "des capitaux à court terme",
+    "des actions",
+    "des biens de consommation",
+    "du travail"
+   ],
+   "bonne": 0,
+   "explication": "Les banques s'y refinancent."
+  },
+  {
+   "q": "Hicks oppose économie d'endettement et :",
+   "choix": [
+    "économie planifiée",
+    "économie de marchés financiers",
+    "économie de troc",
+    "économie fermée"
+   ],
+   "bonne": 1,
+   "explication": "Dans la seconde, les marchés financent directement."
+  },
+  {
+   "q": "Un avantage du financement bancaire pour une PME est :",
+   "choix": [
+    "qu'il est accessible sans aller en bourse",
+    "qu'il ne coûte rien",
+    "qu'il donne des droits de vote à la banque",
+    "qu'il est sans risque"
+   ],
+   "bonne": 0,
+   "explication": "Les PME accèdent difficilement aux marchés financiers."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Classe chaque opération en financement interne, direct ou indirect : a) emprunt bancaire de 200 k€, b) émission d'actions, c) bénéfices mis en réserve, d) émission d'obligations.",
+   "corrige": "a) Indirect (intermédié). b) Direct (marché, augmentation de capital). c) Interne (autofinancement). d) Direct (marché, endettement)."
+  },
+  {
+   "enonce": "Une banque accorde un prêt de 50 000 € à une entreprise. Décris l'effet sur la masse monétaire au moment du prêt puis au remboursement.",
+   "corrige": "Au moment du prêt, la banque crédite le compte de l'entreprise de 50 000 € : de la monnaie scripturale est créée, la masse monétaire augmente de 50 000 €. À mesure que le prêt est remboursé, cette monnaie est détruite. Seuls les intérêts sont un revenu pour la banque."
+  },
+  {
+   "enonce": "Compare action et obligation pour un épargnant : rémunération, risque, droits.",
+   "corrige": "Action : dividende variable selon les bénéfices, plus-value possible, risque élevé (perte en capital, dernier remboursé en cas de faillite), droit de vote. Obligation : intérêt fixé à l'avance, remboursement à l'échéance, risque plus faible (sauf défaut de l'émetteur, variation des taux), pas de droit de vote."
+  }
+ ]
+}

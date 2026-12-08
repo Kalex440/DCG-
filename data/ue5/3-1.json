@@ -1,0 +1,243 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-1",
+ "titre": "Identifier les agents du système financier et leurs comportements",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Capacité de financement",
+    "definition": "Agent dont l'épargne dépasse ses investissements : il peut prêter. Ce sont surtout les ménages."
+   },
+   {
+    "terme": "Besoin de financement",
+    "definition": "Agent dont les investissements dépassent l'épargne : il doit emprunter. Ce sont surtout les entreprises (SNF) et les administrations publiques."
+   },
+   {
+    "terme": "Épargne des ménages",
+    "definition": "Part du revenu disponible non consommée. Taux d'épargne = épargne / revenu disponible brut. Elle dépend du revenu, des taux d'intérêt, de l'incertitude (épargne de précaution) et de l'âge (cycle de vie)."
+   },
+   {
+    "terme": "Investissement",
+    "definition": "Achat de biens de production durables (FBCF) : équipements, bâtiments, logiciels, recherche. Il vise à augmenter les capacités (capacité), à moderniser (productivité) ou à remplacer (renouvellement)."
+   },
+   {
+    "terme": "Déterminants de l'investissement",
+    "definition": "Demande anticipée (effet accélérateur), rentabilité attendue comparée au taux d'intérêt, coût du financement, profits passés (autofinancement), climat des affaires."
+   },
+   {
+    "terme": "Autofinancement",
+    "definition": "Financement de l'investissement par les ressources internes de l'entreprise (épargne brute). Taux d'autofinancement = épargne brute / FBCF."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "John Maynard Keynes",
+    "idee": "L'épargne dépend surtout du revenu ; l'investissement dépend de la demande anticipée et de l'« efficacité marginale du capital » comparée au taux d'intérêt."
+   },
+   {
+    "nom": "Franco Modigliani",
+    "idee": "Théorie du cycle de vie : on emprunte jeune, on épargne en activité, on désépargne à la retraite."
+   },
+   {
+    "nom": "Milton Friedman",
+    "idee": "Revenu permanent : la consommation dépend du revenu attendu sur le long terme."
+   },
+   {
+    "nom": "Albert Aftalion / John M. Clark",
+    "idee": "Effet accélérateur : une hausse de la demande entraîne une hausse plus que proportionnelle de l'investissement."
+   }
+  ],
+  "aRetenir": [
+   "Ménages = capacité de financement ; entreprises et État = besoin de financement.",
+   "Taux d'épargne = épargne / revenu disponible brut.",
+   "Investissement de capacité, de productivité, de renouvellement.",
+   "On investit si la rentabilité attendue dépasse le coût du financement."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Un agent dont l'épargne dépasse l'investissement dégage :",
+   "choix": [
+    "un besoin de financement",
+    "une capacité de financement",
+    "un déficit",
+    "une dette"
+   ],
+   "bonne": 1,
+   "explication": "Il peut prêter aux autres agents."
+  },
+  {
+   "q": "Quels agents sont traditionnellement en capacité de financement ?",
+   "choix": [
+    "Les entreprises",
+    "Les ménages",
+    "Les administrations publiques",
+    "Les banques centrales"
+   ],
+   "bonne": 1,
+   "explication": "Ils épargnent plus qu'ils n'investissent."
+  },
+  {
+   "q": "Le taux d'épargne des ménages se calcule :",
+   "choix": [
+    "épargne / PIB",
+    "épargne / revenu disponible brut",
+    "consommation / revenu",
+    "épargne / patrimoine"
+   ],
+   "bonne": 1,
+   "explication": "Rapport de l'épargne au revenu disponible."
+  },
+  {
+   "q": "Un ménage dispose de 3 000 € et consomme 2 520 €. Son taux d'épargne est :",
+   "choix": [
+    "16 %",
+    "84 %",
+    "20 %",
+    "12 %"
+   ],
+   "bonne": 0,
+   "explication": "(3 000 − 2 520) / 3 000 = 480 / 3 000 = 16 %."
+  },
+  {
+   "q": "L'épargne de précaution augmente quand :",
+   "choix": [
+    "l'avenir paraît plus incertain",
+    "les taux d'intérêt baissent toujours",
+    "le chômage baisse",
+    "les prix baissent"
+   ],
+   "bonne": 0,
+   "explication": "On met de côté pour faire face aux risques."
+  },
+  {
+   "q": "La théorie du cycle de vie est due à :",
+   "choix": [
+    "Keynes",
+    "Modigliani",
+    "Smith",
+    "Schumpeter"
+   ],
+   "bonne": 1,
+   "explication": "On désépargne à la retraite."
+  },
+  {
+   "q": "La FBCF désigne :",
+   "choix": [
+    "la consommation des ménages",
+    "l'investissement en capital fixe",
+    "les exportations",
+    "la dépense publique"
+   ],
+   "bonne": 1,
+   "explication": "Formation brute de capital fixe."
+  },
+  {
+   "q": "Un investissement qui augmente les capacités de production est :",
+   "choix": [
+    "de renouvellement",
+    "de capacité",
+    "de productivité",
+    "financier"
+   ],
+   "bonne": 1,
+   "explication": "On produit davantage."
+  },
+  {
+   "q": "Un investissement de productivité vise à :",
+   "choix": [
+    "remplacer le matériel usé",
+    "produire plus efficacement, souvent en économisant du travail",
+    "acheter des actions",
+    "augmenter les stocks"
+   ],
+   "bonne": 1,
+   "explication": "Modernisation et automatisation."
+  },
+  {
+   "q": "Une entreprise investit si la rentabilité attendue est :",
+   "choix": [
+    "inférieure au taux d'intérêt",
+    "supérieure au coût du financement",
+    "négative",
+    "égale à zéro"
+   ],
+   "bonne": 1,
+   "explication": "Sinon, mieux vaut placer l'argent."
+  },
+  {
+   "q": "Une hausse des taux d'intérêt tend à :",
+   "choix": [
+    "stimuler l'investissement",
+    "freiner l'investissement",
+    "n'avoir aucun effet",
+    "supprimer l'épargne"
+   ],
+   "bonne": 1,
+   "explication": "Emprunter coûte plus cher."
+  },
+  {
+   "q": "L'effet accélérateur signifie que :",
+   "choix": [
+    "l'investissement varie plus fortement que la demande",
+    "l'épargne augmente plus vite que le revenu",
+    "les prix accélèrent",
+    "la monnaie circule plus vite"
+   ],
+   "bonne": 0,
+   "explication": "Une petite hausse de la demande peut provoquer une forte hausse de l'investissement."
+  },
+  {
+   "q": "L'autofinancement consiste à financer l'investissement :",
+   "choix": [
+    "par emprunt bancaire",
+    "par ses propres ressources internes",
+    "par émission d'actions",
+    "par subvention"
+   ],
+   "bonne": 1,
+   "explication": "À partir de l'épargne brute de l'entreprise."
+  },
+  {
+   "q": "Pour Keynes, l'épargne dépend principalement :",
+   "choix": [
+    "du taux d'intérêt",
+    "du revenu",
+    "de l'âge",
+    "des impôts"
+   ],
+   "bonne": 1,
+   "explication": "Contrairement aux classiques, pour qui le taux d'intérêt est décisif."
+  },
+  {
+   "q": "Les administrations publiques en déficit sont :",
+   "choix": [
+    "en capacité de financement",
+    "en besoin de financement",
+    "à l'équilibre",
+    "créatrices de monnaie"
+   ],
+   "bonne": 1,
+   "explication": "Elles empruntent sur les marchés."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une entreprise a une épargne brute de 400 k€ et investit 500 k€. Calcule son taux d'autofinancement et son besoin de financement.",
+   "corrige": "Taux d'autofinancement = 400 / 500 = 80 %. Besoin de financement = 500 − 400 = 100 k€, à couvrir par emprunt ou augmentation de capital."
+  },
+  {
+   "enonce": "Un projet coûte 100 000 € et rapporte 6 000 € par an. Le taux d'emprunt est de 4 %, puis il passe à 7 %. L'entreprise investit-elle ?",
+   "corrige": "Rentabilité du projet ≈ 6 000 / 100 000 = 6 %. À 4 %, elle dépasse le coût de l'emprunt : on investit. À 7 %, l'emprunt coûte plus que ce que rapporte le projet : on renonce. Le taux d'intérêt est un déterminant de l'investissement."
+  },
+  {
+   "enonce": "Explique pourquoi le taux d'épargne des ménages a fortement augmenté en France en 2020.",
+   "corrige": "Pendant la crise sanitaire, la consommation a été contrainte (confinements, commerces fermés) alors que les revenus ont été largement maintenus (chômage partiel). S'y ajoute une épargne de précaution liée à l'incertitude. Résultat : une épargne forcée et de précaution, nettement au-dessus de son niveau habituel."
+  }
+ ]
+}
