@@ -30,13 +30,15 @@ export function validerChapitre(c) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const dossier = process.argv[2] || 'data/ue5';
+  const dossiers = process.argv[2] ? [process.argv[2]] : JSON.parse(readFileSync('data/ues.json', 'utf8')).map((u) => `data/${u.id}`);
+  const erreurs = [];
+  for (const dossier of dossiers) {
   const index = JSON.parse(readFileSync(join(dossier, 'index.json'), 'utf8'));
   const presents = new Set(readdirSync(dossier));
-  const erreurs = [];
   for (const { id } of index.chapitres) {
     if (!presents.has(`${id}.json`)) { erreurs.push(`${id} : fichier absent`); continue; }
     erreurs.push(...validerChapitre(JSON.parse(readFileSync(join(dossier, `${id}.json`), 'utf8'))));
+  }
   }
   erreurs.forEach((x) => console.log('✗', x));
   console.log(`${erreurs.length} erreur(s)`);

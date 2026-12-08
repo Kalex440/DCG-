@@ -40,7 +40,7 @@ test('révision sans historique : invite à faire une séance', async () => {
 test('accueil : chapitre du jour et progression', async () => {
   const p = await page();
   await p.goto(BASE);
-  await p.getByText('Chapitre du jour').waitFor();
+  await p.getByText('Chapitre du jour').first().waitFor();
   assert.match(await p.locator('#app').innerText(), /\d+ ?%/);
   await p.screenshot({ path: '/tmp/dcg-accueil.png', fullPage: true });
   assert.deepEqual(p.erreurs, []);

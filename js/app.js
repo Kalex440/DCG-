@@ -14,10 +14,10 @@ const ctx = { store, auth };
 store.synchroniser();
 
 async function afficher() {
-  const [, route, param] = (location.hash || '#/').split('/');
+  const [, route, a, b] = (location.hash || '#/').split('/');
   app.replaceChildren(h('p', { class: 'muted' }, 'Chargement…'));
   try {
-    const vue = route === 'seance' && param ? await seance(ctx, param)
+    const vue = route === 'seance' && a ? await (b ? seance(ctx, a, b) : seance(ctx, 'ue5', a))
       : route === 'revision' ? await revision(ctx)
       : route === 'progression' ? await progression(ctx)
       : route === 'drive' ? await drive(ctx)

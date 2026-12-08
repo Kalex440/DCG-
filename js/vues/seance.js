@@ -1,17 +1,18 @@
 import { h, aujourdhui } from '../dom.js';
-import { chargerIndex, chargerChapitre, idQuestion } from '../donnees.js';
+import { chargerIndex, chargerChapitre, idQuestion, cle } from '../donnees.js';
 import { quiz } from './quiz.js';
 
-export async function seance({ store }, id) {
-  const [index, c] = await Promise.all([chargerIndex(), chargerChapitre(id)]);
+export async function seance({ store }, ue, id) {
+  const [index, c] = await Promise.all([chargerIndex(ue), chargerChapitre(id, ue)]);
+  const k = cle(ue, id);
   const infos = index.chapitres.find((x) => x.id === id);
   const pos = index.chapitres.indexOf(infos);
   const suivant = index.chapitres[pos + 1];
-  await store.majChapitre({ chapitre: id, statut: 'En cours', score: 0 });
-  const questions = c.questions.map((q, i) => ({ ...q, id: idQuestion(id, i), chapitre: id }));
+  await store.majChapitre({ chapitre: k, statut: 'En cours', score: 0 });
+  const questions = c.questions.map((q, i) => ({ ...q, id: idQuestion(k, i), chapitre: k }));
 
   return h('div', {},
-    h('p', { class: 'muted' }, `Partie ${infos.partie} · chapitre ${id}`),
+    h('p', { class: 'muted' }, `${index.titre} · partie ${infos.partie} · chapitre ${id}`),
     h('h1', {}, c.titre),
     h('div', { class: 'carte' },
       h('h2', {}, 'Fiche'),
@@ -24,8 +25,8 @@ export async function seance({ store }, id) {
       h('ul', {}, infos.drive.map((f) => h('li', {}, h('a', { href: f.url, target: '_blank', rel: 'noopener' }, f.titre))))) : null,
     h('h2', {}, `QCM (${questions.length} questions)`),
     quiz(questions, {
-      onReponse: (q, juste) => store.enregistrerTentative({ chapitre: id, question: q.id, juste, date: aujourdhui() }),
-      onFin: (s) => store.majChapitre({ chapitre: id, statut: s.pourcent >= 70 ? 'Vu' : 'En cours', score: s.pourcent }),
+      onReponse: (q, juste) => store.enregistrerTentative({ chapitre: k, question: q.id, juste, date: aujourdhui() }),
+      onFin: (s) => store.majChapitre({ chapitre: k, statut: s.pourcent >= 70 ? 'Vu' : 'En cours', score: s.pourcent }),
     }),
     h('h2', {}, 'Exercices'),
     c.exercices.map((x, i) => h('div', { class: 'carte' },
@@ -33,5 +34,5 @@ export async function seance({ store }, id) {
       h('details', {}, h('summary', {}, 'Voir le corrigé'), h('p', {}, x.corrige)))),
     c.annales.length ? h('div', { class: 'carte' }, h('h2', {}, 'Annales et rapports officiels'),
       h('ul', {}, c.annales.map((a) => h('li', {}, h('a', { href: a.url, target: '_blank', rel: 'noopener' }, a.titre))))) : null,
-    suivant ? h('p', {}, h('a', { class: 'bouton secondaire', href: `#/seance/${suivant.id}` }, `Chapitre suivant : ${suivant.id}`)) : null);
+    suivant ? h('p', {}, h('a', { class: 'bouton secondaire', href: `#/seance/${ue}/${suivant.id}` }, `Chapitre suivant : ${suivant.id}`)) : null);
 }
