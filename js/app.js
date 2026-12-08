@@ -1,6 +1,6 @@
 import { h } from './dom.js';
 import { creerStore } from './store.js';
-import { initAuth } from './auth.js';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js';
 import { accueil } from './vues/accueil.js';
 import { seance } from './vues/seance.js';
 import { revision } from './vues/revision.js';
@@ -8,8 +8,24 @@ import { progression } from './vues/progression.js';
 import { drive } from './vues/drive.js';
 
 const app = document.getElementById('app');
+const nav = document.querySelector('header nav');
 const auth = await initAuth();
-const store = creerStore({ client: auth.client, storage: localStorage });
+
+if (auth.mode === 'deconnecte' || auth.mode === 'indisponible') {
+  nav.hidden = true;
+  app.replaceChildren(auth.mode === 'deconnecte'
+    ? ecranConnexion(auth.client)
+    : h('div', { class: 'alerte' }, 'Connexion impossible pour le moment : vérifie ta connexion internet puis recharge la page.'));
+} else {
+  demarrer();
+}
+
+function demarrer() {
+
+if (auth.mode === 'connecte') {
+  document.querySelector('header').append(h('button', { class: 'deconnexion', type: 'button', onclick: () => deconnecter(auth.client) }, 'Déconnexion'));
+}
+const store = creerStore({ client: auth.mode === 'connecte' ? auth.client : null, storage: localStorage });
 const ctx = { store, auth };
 store.synchroniser();
 
@@ -32,3 +48,4 @@ async function afficher() {
 addEventListener('hashchange', afficher);
 addEventListener('online', () => store.synchroniser());
 afficher();
+}

@@ -22,3 +22,8 @@ details{margin:8px 0}
 summary{cursor:pointer;font-weight:600;color:var(--bleu)}
 ul{padding-left:1.2em}
 .alerte{background:#fef9c3;border-radius:10px;padding:10px 12px;font-size:.95rem}
+.connexion label{display:block;margin:12px 0 4px;font-weight:600}
+.connexion input{width:100%;padding:12px;border-radius:10px;border:1px solid #cbd5e1;font-size:1rem}
+.connexion .bouton{margin-top:16px;width:100%}
+.barre .deconnexion{margin-left:auto;background:none;border:1px solid rgba(255,255,255,.6);color:#fff;border-radius:8px;padding:4px 8px;font-size:.85rem;cursor:pointer}
+[hidden]{display:none!important}

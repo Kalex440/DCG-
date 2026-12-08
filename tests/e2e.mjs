@@ -21,8 +21,33 @@ before(async () => {
 });
 after(async () => { await navigateur?.close(); serveur?.kill(); });
 
-async function page() {
+// Faux module Supabase servi à la place du CDN : session contrôlée par le test.
+const FAUX_SUPABASE = `
+const ok = { error: null };
+const db = (window.__db = window.__db || { tentatives: [], chapitres: [] });
+const table = (t) => ({
+  insert: async (rows) => { db[t].push(...rows); return ok; },
+  upsert: async (rows) => { db[t].push(...rows); return ok; },
+  select: () => ({ range: async (a, b) => ({ data: db[t].slice(a, b + 1), error: null }) }),
+});
+export function createClient() {
+  return {
+    from: table,
+    auth: {
+      getSession: async () => ({ data: { session: JSON.parse(sessionStorage.getItem('faux') || 'null') } }),
+      signInWithPassword: async ({ email, password }) => {
+        if (email === 'kendji@test.fr' && password === 'bon-mdp') { const session = { user: { email } }; sessionStorage.setItem('faux', JSON.stringify(session)); return { data: { session }, error: null }; }
+        return { data: {}, error: { message: 'Invalid login credentials' } };
+      },
+      signOut: async () => { sessionStorage.removeItem('faux'); return ok; },
+    },
+  };
+}`;
+
+async function page({ connecte = true } = {}) {
   const ctx = await navigateur.newContext({ viewport: { width: 375, height: 800 } });
+  await ctx.route('**/@supabase/supabase-js@2/+esm', (r) => r.fulfill({ contentType: 'application/javascript', body: FAUX_SUPABASE }));
+  if (connecte) await ctx.addInitScript(() => { sessionStorage.setItem('faux', JSON.stringify({ user: { email: 'kendji@test.fr' } })); });
   const p = await ctx.newPage();
   await p.clock.setFixedTime(new Date('2026-12-10T08:00:00'));
   const erreurs = [];
@@ -74,5 +99,35 @@ test('drive : liens présents, chapitres sans fichier sans lien cassé', async (
   assert.equal(await p.locator('a.fichier-drive').count(), attendus);
   const hrefs = await p.locator('a').evaluateAll((as) => as.map((a) => a.getAttribute('href')));
   assert.ok(hrefs.every((h) => h && h !== '#' && !h.includes('undefined')));
+  assert.deepEqual(p.erreurs, []);
+});
+
+test('sans connexion : écran de connexion, accueil masqué', async () => {
+  const p = await page({ connecte: false });
+  await p.goto(BASE);
+  await p.getByRole('button', { name: 'Se connecter' }).waitFor();
+  assert.equal(await p.getByText('Chapitre du jour').count(), 0);
+  assert.equal(await p.locator('header nav').isVisible(), false);
+  assert.deepEqual(p.erreurs, []);
+});
+
+test('mauvais mot de passe : message d\'erreur', async () => {
+  const p = await page({ connecte: false });
+  await p.goto(BASE);
+  await p.getByLabel('E-mail').fill('kendji@test.fr');
+  await p.getByLabel('Mot de passe').fill('faux');
+  await p.getByRole('button', { name: 'Se connecter' }).click();
+  await p.getByText('E-mail ou mot de passe incorrect').waitFor();
+  assert.equal(await p.getByText('Chapitre du jour').count(), 0);
+});
+
+test('bon mot de passe : accès à l\'accueil', async () => {
+  const p = await page({ connecte: false });
+  await p.goto(BASE);
+  await p.getByLabel('E-mail').fill('kendji@test.fr');
+  await p.getByLabel('Mot de passe').fill('bon-mdp');
+  await p.getByRole('button', { name: 'Se connecter' }).click();
+  await p.getByText('Chapitre du jour').first().waitFor();
+  await p.getByRole('button', { name: 'Déconnexion' }).waitFor();
   assert.deepEqual(p.erreurs, []);
 });
