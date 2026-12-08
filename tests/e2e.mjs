@@ -9,7 +9,8 @@ const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_PATH || 'playwright');
 const PORT = 8765;
 const BASE = `http://localhost:${PORT}/`;
-const index = JSON.parse(readFileSync(new URL('../data/ue5/index.json', import.meta.url)));
+const ues = JSON.parse(readFileSync(new URL('../data/ues.json', import.meta.url)));
+const index = { chapitres: ues.flatMap((u) => JSON.parse(readFileSync(new URL(`../data/${u.id}/index.json`, import.meta.url))).chapitres) };
 
 let serveur, navigateur;
 

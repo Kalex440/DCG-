@@ -1,0 +1,231 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-3",
+ "titre": "Apprécier les responsabilités civiles de l'entrepreneur individuel",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Responsabilité civile / pénale",
+    "definition": "Civile : réparer le dommage causé à la victime (dommages et intérêts). Pénale : punir l'auteur d'une infraction (amende, prison). Un même fait peut engager les deux (ex. accident causé par un conducteur ivre)."
+   },
+   {
+    "terme": "Contractuelle / extracontractuelle",
+    "definition": "Contractuelle : inexécution d'un contrat (art. 1231-1). Extracontractuelle : dommage causé hors contrat, par sa faute (art. 1240 et 1241), par le fait d'une chose ou d'autrui (art. 1242). Règle du non-cumul : si un contrat lie les parties, la victime doit agir sur le terrain contractuel."
+   },
+   {
+    "terme": "Conditions",
+    "definition": "Un fait générateur (faute, fait d'une chose, inexécution), un préjudice (certain, direct, personnel, légitime : matériel, corporel, moral), un lien de causalité entre les deux."
+   },
+   {
+    "terme": "Causes d'exonération",
+    "definition": "Force majeure (événement imprévisible, irrésistible et, pour la responsabilité extracontractuelle, extérieur), faute de la victime (exonération partielle ou totale), fait d'un tiers."
+   },
+   {
+    "terme": "Produits défectueux",
+    "definition": "Art. 1245 et suivants : le producteur est responsable, sans faute, du dommage causé par un défaut de sécurité de son produit. Action dans les 3 ans de la connaissance du dommage, du défaut et du producteur, et au plus tard 10 ans après la mise en circulation du produit."
+   },
+   {
+    "terme": "Trouble anormal de voisinage",
+    "definition": "Responsabilité sans faute du propriétaire, locataire ou occupant qui cause à son voisin un trouble excédant les inconvénients normaux du voisinage (bruit, odeurs). Codifiée à l'art. 1253 depuis 2024, avec une exception pour les activités préexistantes conformes aux lois."
+   },
+   {
+    "terme": "Préjudice écologique",
+    "definition": "Art. 1246 et suivants (2016) : toute personne responsable d'un préjudice écologique (atteinte non négligeable aux écosystèmes) doit le réparer, en priorité en nature."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Civile = réparer ; pénale = punir ; elles peuvent se cumuler.",
+   "Non-cumul : contrat → responsabilité contractuelle seulement.",
+   "Fait générateur + préjudice + lien de causalité.",
+   "Force majeure : imprévisible, irrésistible (et extérieure).",
+   "Produits défectueux : responsabilité sans faute du producteur."
+  ]
+ },
+ "questions": [
+  {
+   "q": "La responsabilité pénale a pour but principal :",
+   "choix": [
+    "de réparer le préjudice",
+    "de punir l'auteur d'une infraction",
+    "d'annuler un contrat",
+    "de fixer un prix"
+   ],
+   "bonne": 1,
+   "explication": "La responsabilité civile répare."
+  },
+  {
+   "q": "Un même fait peut engager :",
+   "choix": [
+    "seulement la responsabilité civile",
+    "à la fois la responsabilité civile et pénale",
+    "seulement la responsabilité pénale",
+    "aucune responsabilité"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : blessures involontaires."
+  },
+  {
+   "q": "La responsabilité du fait personnel repose sur l'article :",
+   "choix": [
+    "544",
+    "1240",
+    "1582",
+    "2284"
+   ],
+   "bonne": 1,
+   "explication": "« Tout fait quelconque de l'homme… »"
+  },
+  {
+   "q": "La règle du non-cumul signifie que :",
+   "choix": [
+    "on ne peut pas être condamné deux fois pénalement",
+    "entre cocontractants, on ne peut pas agir sur le terrain extracontractuel",
+    "on ne peut cumuler deux contrats",
+    "on ne peut pas avoir deux assurances"
+   ],
+   "bonne": 1,
+   "explication": "Le contrat prime."
+  },
+  {
+   "q": "Laquelle n'est PAS une condition de la responsabilité civile ?",
+   "choix": [
+    "Un fait générateur",
+    "Un préjudice",
+    "Un lien de causalité",
+    "Une condamnation pénale préalable"
+   ],
+   "bonne": 3,
+   "explication": "Les trois autres suffisent."
+  },
+  {
+   "q": "Le préjudice réparable doit être :",
+   "choix": [
+    "hypothétique",
+    "certain, direct et personnel",
+    "supérieur à 1 000 €",
+    "uniquement matériel"
+   ],
+   "bonne": 1,
+   "explication": "Il peut être matériel, corporel ou moral."
+  },
+  {
+   "q": "La force majeure suppose un événement :",
+   "choix": [
+    "prévisible et évitable",
+    "imprévisible et irrésistible",
+    "causé par le défendeur",
+    "fréquent"
+   ],
+   "bonne": 1,
+   "explication": "Et extérieur en matière extracontractuelle."
+  },
+  {
+   "q": "La faute de la victime peut :",
+   "choix": [
+    "aggraver la peine",
+    "exonérer partiellement ou totalement le responsable",
+    "n'avoir aucun effet",
+    "transformer l'affaire en pénal"
+   ],
+   "bonne": 1,
+   "explication": "Selon sa gravité."
+  },
+  {
+   "q": "La responsabilité du fait des produits défectueux est :",
+   "choix": [
+    "une responsabilité pour faute",
+    "une responsabilité sans faute du producteur",
+    "une responsabilité pénale",
+    "réservée aux consommateurs étrangers"
+   ],
+   "bonne": 1,
+   "explication": "Il suffit de prouver le défaut, le dommage et le lien."
+  },
+  {
+   "q": "Un produit est défectueux s'il :",
+   "choix": [
+    "est cher",
+    "n'offre pas la sécurité à laquelle on peut légitimement s'attendre",
+    "est démodé",
+    "est vendu en ligne"
+   ],
+   "bonne": 1,
+   "explication": "Défaut de sécurité, pas simple défaut de qualité."
+  },
+  {
+   "q": "L'action contre le producteur doit être engagée au plus tard :",
+   "choix": [
+    "1 an après l'achat",
+    "10 ans après la mise en circulation du produit",
+    "30 ans après",
+    "sans limite"
+   ],
+   "bonne": 1,
+   "explication": "Et dans les 3 ans de la connaissance du dommage."
+  },
+  {
+   "q": "Le trouble anormal de voisinage est une responsabilité :",
+   "choix": [
+    "pour faute",
+    "sans faute",
+    "pénale",
+    "contractuelle"
+   ],
+   "bonne": 1,
+   "explication": "Il suffit que le trouble excède les inconvénients normaux."
+  },
+  {
+   "q": "Depuis 2024, le trouble anormal de voisinage figure à l'article :",
+   "choix": [
+    "1240",
+    "1253",
+    "1641",
+    "544"
+   ],
+   "bonne": 1,
+   "explication": "Codification de la jurisprudence."
+  },
+  {
+   "q": "Le préjudice écologique est réparé en priorité :",
+   "choix": [
+    "par une amende",
+    "en nature (remise en état)",
+    "par la prison",
+    "par une indemnité versée à l'État seulement"
+   ],
+   "bonne": 1,
+   "explication": "Article 1249."
+  },
+  {
+   "q": "Un client chute dans un magasin à cause d'un sol mouillé non signalé. Le commerçant engage :",
+   "choix": [
+    "sa responsabilité pénale uniquement",
+    "sa responsabilité civile",
+    "aucune responsabilité",
+    "la responsabilité du client"
+   ],
+   "bonne": 1,
+   "explication": "Faute (négligence) ou fait de la chose."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Un boulanger livre une pièce montée avec 3 heures de retard pour un mariage. Le client avait un contrat. Quel régime de responsabilité ? Quelles conditions vérifier ?",
+   "corrige": "Les parties sont liées par un contrat : responsabilité contractuelle (art. 1231-1), règle du non-cumul. Conditions : inexécution (retard, l'obligation de livrer à l'heure est de résultat), préjudice (gâteau inutilisable, préjudice moral), lien de causalité. Exonération possible seulement en cas de force majeure (ex. route coupée par un cyclone imprévisible)."
+  },
+  {
+   "enonce": "Une bouilloire explose et brûle la main d'un utilisateur, qui l'avait reçue en cadeau. Contre qui et sur quel fondement agir ?",
+   "corrige": "L'utilisateur n'a pas de contrat avec le fabricant : il peut agir sur le fondement de la responsabilité du fait des produits défectueux (art. 1245 et s.) contre le producteur, sans avoir à prouver une faute. Il doit prouver le défaut (défaut de sécurité), le dommage (brûlure) et le lien de causalité, dans les 3 ans de la connaissance et au plus tard 10 ans après la mise en circulation."
+  },
+  {
+   "enonce": "Un garage installé depuis peu fait des réparations bruyantes tard le soir près d'habitations. Les voisins peuvent-ils agir ?",
+   "corrige": "Oui, sur le fondement du trouble anormal de voisinage (art. 1253) : responsabilité sans faute dès que le trouble excède les inconvénients normaux (bruit tardif répété). L'exception pour activité préexistante ne joue pas puisque le garage s'est installé après les habitants. Ils peuvent demander la cessation du trouble et des dommages et intérêts."
+  }
+ ]
+}

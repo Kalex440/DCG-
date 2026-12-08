@@ -1,0 +1,239 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-1",
+ "titre": "Rechercher les règles applicables à la situation du client",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Règle de droit",
+    "definition": "Règle de conduite générale, impersonnelle, obligatoire et sanctionnée par l'État. Elle se distingue des règles morales ou religieuses."
+   },
+   {
+    "terme": "Sources du droit",
+    "definition": "Bloc de constitutionnalité (Constitution de 1958, préambule de 1946, DDHC de 1789, Charte de l'environnement) ; normes internationales et européennes (traités, règlements, directives) ; bloc de légalité (lois, ordonnances) ; règlements (décrets, arrêtés). Sources indirectes : usages, jurisprudence, doctrine."
+   },
+   {
+    "terme": "Loi impérative / supplétive",
+    "definition": "Impérative : on ne peut pas l'écarter par contrat (ordre public). Supplétive : s'applique seulement si les parties n'ont rien prévu d'autre."
+   },
+   {
+    "terme": "Élaboration de la loi",
+    "definition": "Projet de loi (Gouvernement) ou proposition de loi (parlementaires) ; examen et vote par l'Assemblée nationale et le Sénat (navette, commission mixte paritaire si désaccord, dernier mot possible à l'Assemblée) ; contrôle éventuel du Conseil constitutionnel ; promulgation par le Président de la République ; publication au Journal officiel."
+   },
+   {
+    "terme": "Hiérarchie des normes",
+    "definition": "Chaque norme doit respecter celles qui lui sont supérieures : Constitution > traités > lois > règlements."
+   },
+   {
+    "terme": "Contrôle de constitutionnalité",
+    "definition": "Assuré par le Conseil constitutionnel : avant promulgation (a priori, art. 61) ou après, par la question prioritaire de constitutionnalité (QPC, depuis 2010, art. 61-1)."
+   },
+   {
+    "terme": "Contrôle de conventionnalité",
+    "definition": "Vérifier qu'une loi respecte les traités. Il est exercé par les juges ordinaires (Cour de cassation, arrêt Jacques Vabre 1975 ; Conseil d'État, arrêt Nicolo 1989), pas par le Conseil constitutionnel."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Hans Kelsen",
+    "idee": "Théorie de la pyramide des normes."
+   },
+   {
+    "nom": "Article 55 de la Constitution",
+    "idee": "Les traités régulièrement ratifiés ont une autorité supérieure à celle des lois."
+   }
+  ],
+  "aRetenir": [
+   "Règle de droit : générale, impersonnelle, obligatoire, sanctionnée.",
+   "Constitution > traités > lois > règlements.",
+   "QPC : contrôle de constitutionnalité après promulgation, depuis 2010.",
+   "Conventionnalité : juges ordinaires (Jacques Vabre 1975, Nicolo 1989)."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Laquelle n'est PAS un caractère de la règle de droit ?",
+   "choix": [
+    "Générale",
+    "Obligatoire",
+    "Facultative",
+    "Sanctionnée par l'État"
+   ],
+   "bonne": 2,
+   "explication": "Elle est obligatoire."
+  },
+  {
+   "q": "Le caractère « général et impersonnel » signifie que la règle :",
+   "choix": [
+    "vise une personne nommée",
+    "s'applique à tous ceux qui sont dans la même situation",
+    "ne s'applique qu'aux juges",
+    "est facultative"
+   ],
+   "bonne": 1,
+   "explication": "Elle ne désigne personne en particulier."
+  },
+  {
+   "q": "Le bloc de constitutionnalité comprend notamment :",
+   "choix": [
+    "les décrets",
+    "la DDHC de 1789 et le préambule de 1946",
+    "le Code civil",
+    "les arrêtés municipaux"
+   ],
+   "bonne": 1,
+   "explication": "Avec la Constitution de 1958 et la Charte de l'environnement."
+  },
+  {
+   "q": "Un projet de loi est déposé par :",
+   "choix": [
+    "un député",
+    "le Gouvernement",
+    "un juge",
+    "le Conseil constitutionnel"
+   ],
+   "bonne": 1,
+   "explication": "Une proposition de loi vient des parlementaires."
+  },
+  {
+   "q": "Qui promulgue la loi ?",
+   "choix": [
+    "Le Premier ministre",
+    "Le Président de la République",
+    "Le président du Sénat",
+    "Le Conseil d'État"
+   ],
+   "bonne": 1,
+   "explication": "Puis elle est publiée au Journal officiel."
+  },
+  {
+   "q": "En cas de désaccord persistant entre les deux assemblées, on réunit :",
+   "choix": [
+    "le Conseil d'État",
+    "une commission mixte paritaire",
+    "la Cour de cassation",
+    "un référendum obligatoire"
+   ],
+   "bonne": 1,
+   "explication": "7 députés et 7 sénateurs."
+  },
+  {
+   "q": "Une loi supplétive :",
+   "choix": [
+    "s'impose toujours",
+    "s'applique si les parties n'ont rien prévu d'autre",
+    "est contraire à la Constitution",
+    "ne concerne que l'État"
+   ],
+   "bonne": 1,
+   "explication": "On peut y déroger par contrat."
+  },
+  {
+   "q": "Une loi impérative :",
+   "choix": [
+    "peut être écartée par contrat",
+    "ne peut pas être écartée par contrat",
+    "est provisoire",
+    "est un usage"
+   ],
+   "bonne": 1,
+   "explication": "Elle relève de l'ordre public."
+  },
+  {
+   "q": "Selon l'article 55 de la Constitution, les traités ont une autorité :",
+   "choix": [
+    "inférieure aux lois",
+    "supérieure aux lois",
+    "égale aux règlements",
+    "supérieure à la Constitution"
+   ],
+   "bonne": 1,
+   "explication": "Sous réserve de réciprocité."
+  },
+  {
+   "q": "La QPC permet de contester :",
+   "choix": [
+    "un contrat",
+    "une loi déjà en vigueur au regard des droits garantis par la Constitution",
+    "un jugement",
+    "un décret uniquement"
+   ],
+   "bonne": 1,
+   "explication": "Depuis 2010, article 61-1."
+  },
+  {
+   "q": "Qui exerce le contrôle de conventionnalité des lois ?",
+   "choix": [
+    "Le Conseil constitutionnel",
+    "Les juges ordinaires (judiciaires et administratifs)",
+    "Le Parlement",
+    "Le Président"
+   ],
+   "bonne": 1,
+   "explication": "Jacques Vabre (1975) et Nicolo (1989)."
+  },
+  {
+   "q": "La jurisprudence est une source :",
+   "choix": [
+    "directe et supérieure à la loi",
+    "indirecte du droit",
+    "constitutionnelle",
+    "inexistante en France"
+   ],
+   "bonne": 1,
+   "explication": "Elle interprète et complète la loi."
+  },
+  {
+   "q": "La doctrine désigne :",
+   "choix": [
+    "les décisions de justice",
+    "les travaux des juristes et professeurs de droit",
+    "les usages commerciaux",
+    "les décrets"
+   ],
+   "bonne": 1,
+   "explication": "Elle commente et influence le droit."
+  },
+  {
+   "q": "Un décret est :",
+   "choix": [
+    "une loi votée",
+    "un acte réglementaire du pouvoir exécutif",
+    "un traité",
+    "une décision de justice"
+   ],
+   "bonne": 1,
+   "explication": "Pris par le Président ou le Premier ministre."
+  },
+  {
+   "q": "Un règlement européen :",
+   "choix": [
+    "doit être transposé",
+    "s'applique directement dans tous les États membres",
+    "n'a aucune valeur",
+    "vise un seul État"
+   ],
+   "bonne": 1,
+   "explication": "La directive, elle, doit être transposée."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Classe dans l'ordre de la hiérarchie : un arrêté préfectoral, la Constitution, une directive européenne transposée, une loi, un décret.",
+   "corrige": "Constitution > directive européenne (norme internationale/européenne, art. 55) > loi > décret > arrêté préfectoral."
+  },
+  {
+   "enonce": "Un client conteste une loi de 2018 qu'il estime contraire à la liberté d'entreprendre. Quelle procédure peut-il utiliser ?",
+   "corrige": "La QPC : à l'occasion d'un procès, il soulève que la loi porte atteinte à un droit garanti par la Constitution. Le juge transmet à la Cour de cassation (ou au Conseil d'État) qui filtre, puis le Conseil constitutionnel décide. Si la loi est jugée contraire, elle est abrogée."
+  },
+  {
+   "enonce": "Un contrat prévoit une règle différente de celle du Code civil. Est-ce valable ?",
+   "corrige": "Cela dépend de la nature de la règle : si elle est supplétive, les parties peuvent l'écarter ; si elle est impérative (ordre public), la clause contraire est sans effet. Il faut donc qualifier la règle avant de conclure."
+  }
+ ]
+}

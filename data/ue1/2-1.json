@@ -1,0 +1,235 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-1",
+ "titre": "Qualifier la personne juridique et ses biens",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Personne physique",
+    "definition": "Être humain. La personnalité juridique commence à la naissance (si l'enfant naît vivant et viable) et prend fin au décès. L'enfant conçu peut être considéré comme né chaque fois qu'il y va de son intérêt."
+   },
+   {
+    "terme": "Personne morale",
+    "definition": "Groupement doté de la personnalité juridique : sociétés (à partir de l'immatriculation au registre), associations (à partir de la déclaration en préfecture et de la publication). Elle disparaît par dissolution puis liquidation."
+   },
+   {
+    "terme": "Attributs de la personnalité",
+    "definition": "Nom, domicile, nationalité, patrimoine. Pour une personne morale : dénomination, siège social, nationalité, patrimoine."
+   },
+   {
+    "terme": "Droits patrimoniaux / extrapatrimoniaux",
+    "definition": "Patrimoniaux : évaluables en argent, cessibles, transmissibles (droits réels, droits personnels ou de créance, droits intellectuels). Extrapatrimoniaux : non évaluables en argent, incessibles (droit à l'image, à la vie privée, autorité parentale)."
+   },
+   {
+    "terme": "Biens meubles / immeubles",
+    "definition": "Immeubles : par nature (sol, bâtiments), par destination (meuble attaché à un immeuble pour son service), par l'objet auquel ils s'appliquent. Meubles : par nature (peuvent se déplacer) ou par détermination de la loi (créances, parts sociales, fonds de commerce)."
+   },
+   {
+    "terme": "Capacité",
+    "definition": "De jouissance : être titulaire de droits. D'exercice : pouvoir les exercer seul. Le mineur non émancipé et certains majeurs protégés sont incapables d'exercice."
+   },
+   {
+    "terme": "Actes",
+    "definition": "Conservatoire (préserver un bien, ex. faire une réparation urgente), d'administration (gestion normale, ex. louer), de disposition (engager le patrimoine, ex. vendre un immeuble)."
+   },
+   {
+    "terme": "Majeurs protégés",
+    "definition": "Sauvegarde de justice (protection temporaire, la personne conserve sa capacité), curatelle (assistance pour les actes de disposition), tutelle (représentation pour la plupart des actes), habilitation familiale, mandat de protection future."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Société : personnalité juridique à l'immatriculation.",
+   "Patrimoniaux = évaluables en argent ; extrapatrimoniaux = non.",
+   "Conservatoire < administration < disposition.",
+   "Curatelle = assistance ; tutelle = représentation.",
+   "Acte fait seul par un incapable hors de ses pouvoirs : nullité relative."
+  ]
+ },
+ "questions": [
+  {
+   "q": "La personnalité juridique d'une personne physique commence :",
+   "choix": [
+    "à la conception",
+    "à la naissance si l'enfant naît vivant et viable",
+    "à 18 ans",
+    "à l'inscription à l'état civil seulement"
+   ],
+   "bonne": 1,
+   "explication": "Avec l'exception de l'enfant conçu dans son intérêt."
+  },
+  {
+   "q": "Une société commerciale acquiert la personnalité morale :",
+   "choix": [
+    "à la signature des statuts",
+    "à son immatriculation",
+    "au premier bénéfice",
+    "à l'ouverture du compte bancaire"
+   ],
+   "bonne": 1,
+   "explication": "Immatriculation au registre (aujourd'hui le RNE)."
+  },
+  {
+   "q": "Une association acquiert la personnalité morale :",
+   "choix": [
+    "dès sa création",
+    "après déclaration en préfecture et publication au Journal officiel",
+    "après 1 an",
+    "jamais"
+   ],
+   "bonne": 1,
+   "explication": "Association déclarée (loi de 1901)."
+  },
+  {
+   "q": "Lequel est un droit extrapatrimonial ?",
+   "choix": [
+    "Le droit de propriété",
+    "Le droit à l'image",
+    "Une créance",
+    "Un brevet"
+   ],
+   "bonne": 1,
+   "explication": "Il n'est pas évaluable en argent par nature."
+  },
+  {
+   "q": "Un fonds de commerce est :",
+   "choix": [
+    "un immeuble par nature",
+    "un meuble incorporel",
+    "un immeuble par destination",
+    "un droit extrapatrimonial"
+   ],
+   "bonne": 1,
+   "explication": "Meuble par détermination de la loi."
+  },
+  {
+   "q": "Un tracteur affecté à l'exploitation d'une ferme par son propriétaire est :",
+   "choix": [
+    "un meuble par nature",
+    "un immeuble par destination",
+    "un immeuble par nature",
+    "un droit personnel"
+   ],
+   "bonne": 1,
+   "explication": "Meuble placé au service d'un immeuble par le même propriétaire."
+  },
+  {
+   "q": "La capacité de jouissance est :",
+   "choix": [
+    "l'aptitude à exercer seul ses droits",
+    "l'aptitude à être titulaire de droits",
+    "l'âge de la majorité",
+    "le droit de vote"
+   ],
+   "bonne": 1,
+   "explication": "Toute personne en est dotée."
+  },
+  {
+   "q": "Vendre un immeuble est un acte :",
+   "choix": [
+    "conservatoire",
+    "d'administration",
+    "de disposition",
+    "de jouissance"
+   ],
+   "bonne": 2,
+   "explication": "Il engage durablement le patrimoine."
+  },
+  {
+   "q": "Faire réparer en urgence une fuite d'eau est un acte :",
+   "choix": [
+    "conservatoire",
+    "de disposition",
+    "d'administration",
+    "interdit au mineur"
+   ],
+   "bonne": 0,
+   "explication": "Il préserve le bien."
+  },
+  {
+   "q": "Sous curatelle, le majeur :",
+   "choix": [
+    "est représenté pour tous les actes",
+    "est assisté pour les actes les plus graves",
+    "perd toute capacité de jouissance",
+    "n'a aucune protection"
+   ],
+   "bonne": 1,
+   "explication": "Le curateur l'assiste, notamment pour les actes de disposition."
+  },
+  {
+   "q": "Sous tutelle, le majeur :",
+   "choix": [
+    "agit seul",
+    "est en principe représenté par son tuteur",
+    "est seulement conseillé",
+    "ne peut pas recevoir d'héritage"
+   ],
+   "bonne": 1,
+   "explication": "Mesure la plus protectrice."
+  },
+  {
+   "q": "La sauvegarde de justice :",
+   "choix": [
+    "est une mesure temporaire où la personne garde sa capacité",
+    "supprime la capacité",
+    "est définitive",
+    "concerne les mineurs"
+   ],
+   "bonne": 0,
+   "explication": "Les actes peuvent être annulés ou réduits s'ils sont excessifs."
+  },
+  {
+   "q": "Un mineur non émancipé peut accomplir seul :",
+   "choix": [
+    "la vente d'un immeuble",
+    "les actes courants autorisés par la loi ou l'usage",
+    "un emprunt immobilier",
+    "la création d'une SARL comme gérant"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : achats de la vie courante."
+  },
+  {
+   "q": "La sanction d'un acte fait seul par un incapable hors de ses pouvoirs est en principe :",
+   "choix": [
+    "la nullité absolue",
+    "la nullité relative",
+    "une amende",
+    "la prison"
+   ],
+   "bonne": 1,
+   "explication": "Seule la personne protégée (ou son représentant) peut l'invoquer."
+  },
+  {
+   "q": "Le patrimoine d'une personne comprend :",
+   "choix": [
+    "seulement ses biens",
+    "ses biens et ses dettes (actif et passif)",
+    "seulement ses droits extrapatrimoniaux",
+    "ses diplômes"
+   ],
+   "bonne": 1,
+   "explication": "C'est une universalité de droits et d'obligations."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Classe : une maison, une voiture, des actions, le droit au nom, une créance de 2 000 €, une chaudière installée dans la maison par le propriétaire.",
+   "corrige": "Maison : immeuble par nature. Voiture : meuble par nature. Actions : meubles par détermination de la loi (incorporels). Droit au nom : droit extrapatrimonial. Créance : droit personnel, meuble incorporel. Chaudière installée : immeuble par destination (ou par nature si incorporée au bâtiment)."
+  },
+  {
+   "enonce": "Sophie, 17 ans, a vendu seule la moto héritée de son grand-père 4 000 €. Quelle est la validité de cette vente ?",
+   "corrige": "Sophie est mineure non émancipée, donc incapable d'exercice. Vendre un bien de valeur est un acte de disposition, pas un acte courant. Seule, elle ne pouvait pas le faire : la vente est entachée de nullité relative ; ses représentants légaux (ou elle-même à sa majorité) peuvent demander l'annulation si l'acte lui est préjudiciable."
+  },
+  {
+   "enonce": "M. Lucas est sous curatelle. Il veut vendre sa maison. Que doit-il faire ?",
+   "corrige": "La vente d'un immeuble est un acte de disposition. Sous curatelle, il doit être assisté de son curateur, qui contresigne l'acte. Sans cette assistance, l'acte peut être annulé."
+  }
+ ]
+}

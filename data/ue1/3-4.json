@@ -1,0 +1,231 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-4",
+ "titre": "Établir la preuve des droits",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Charge de la preuve",
+    "definition": "Celui qui réclame l'exécution d'une obligation doit la prouver ; celui qui se prétend libéré doit prouver le paiement ou le fait qui a éteint son obligation (art. 1353 C. civ.). Des présomptions légales peuvent renverser cette charge."
+   },
+   {
+    "terme": "Objet de la preuve",
+    "definition": "On prouve des faits et des actes juridiques, pas le droit (le juge connaît la loi). Fait juridique : événement qui produit des effets de droit sans avoir été voulu pour cela (accident). Acte juridique : manifestation de volonté destinée à produire des effets de droit (contrat)."
+   },
+   {
+    "terme": "Liberté de la preuve",
+    "definition": "Les faits juridiques se prouvent par tout moyen. Entre commerçants, les actes de commerce se prouvent aussi par tout moyen (art. L.110-3 C. com.)."
+   },
+   {
+    "terme": "Preuve des actes juridiques",
+    "definition": "En matière civile, un écrit est exigé pour un acte portant sur une somme supérieure à 1 500 € (art. 1359 et décret). Exceptions : impossibilité de se procurer un écrit, commencement de preuve par écrit complété par d'autres éléments."
+   },
+   {
+    "terme": "Modes de preuve",
+    "definition": "Écrit (acte authentique établi par un officier public, acte sous signature privée, écrit électronique qui a la même force que l'écrit papier, art. 1366), témoignage, présomptions judiciaires, aveu, serment."
+   },
+   {
+    "terme": "Force probante",
+    "definition": "L'acte authentique fait foi jusqu'à inscription de faux ; l'acte sous signature privée fait foi jusqu'à preuve contraire. Les témoignages et présomptions sont appréciés librement par le juge."
+   },
+   {
+    "terme": "Recevabilité",
+    "definition": "Principe de loyauté de la preuve. Depuis un arrêt de l'Assemblée plénière de la Cour de cassation du 22 décembre 2023, une preuve obtenue de façon déloyale ou illicite peut être admise si elle est indispensable à l'exercice du droit de la preuve et si l'atteinte aux droits de l'autre partie est proportionnée."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Art. 1353 : celui qui réclame prouve ; celui qui se dit libéré prouve.",
+   "Faits juridiques : preuve libre ; actes > 1 500 € : écrit en matière civile.",
+   "Entre commerçants : preuve libre.",
+   "Acte authentique : foi jusqu'à inscription de faux.",
+   "Preuve déloyale admise si indispensable et proportionnée (2023)."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Selon l'article 1353, celui qui réclame l'exécution d'une obligation :",
+   "choix": [
+    "n'a rien à prouver",
+    "doit la prouver",
+    "peut exiger que l'autre prouve",
+    "doit payer une caution"
+   ],
+   "bonne": 1,
+   "explication": "Charge de la preuve sur le demandeur."
+  },
+  {
+   "q": "Le juge n'a pas besoin qu'on lui prouve :",
+   "choix": [
+    "les faits",
+    "les contrats",
+    "la règle de droit",
+    "les paiements"
+   ],
+   "bonne": 2,
+   "explication": "Le juge est censé connaître la loi."
+  },
+  {
+   "q": "Un accident de la route est :",
+   "choix": [
+    "un acte juridique",
+    "un fait juridique",
+    "un contrat",
+    "un acte authentique"
+   ],
+   "bonne": 1,
+   "explication": "Ses effets juridiques ne sont pas voulus."
+  },
+  {
+   "q": "Un contrat de prêt est :",
+   "choix": [
+    "un fait juridique",
+    "un acte juridique",
+    "un délit",
+    "une présomption"
+   ],
+   "bonne": 1,
+   "explication": "Volonté de produire des effets de droit."
+  },
+  {
+   "q": "Les faits juridiques se prouvent :",
+   "choix": [
+    "uniquement par écrit",
+    "par tout moyen",
+    "uniquement par témoin",
+    "par acte notarié"
+   ],
+   "bonne": 1,
+   "explication": "Liberté de la preuve."
+  },
+  {
+   "q": "En matière civile, un écrit est exigé pour un acte juridique d'une valeur supérieure à :",
+   "choix": [
+    "500 €",
+    "1 500 €",
+    "5 000 €",
+    "15 000 €"
+   ],
+   "bonne": 1,
+   "explication": "Article 1359 et décret."
+  },
+  {
+   "q": "Entre commerçants, les actes de commerce se prouvent :",
+   "choix": [
+    "uniquement par acte notarié",
+    "par tout moyen",
+    "uniquement par écrit au-delà de 1 500 €",
+    "par serment seulement"
+   ],
+   "bonne": 1,
+   "explication": "Article L.110-3 du Code de commerce."
+  },
+  {
+   "q": "Un acte authentique est rédigé par :",
+   "choix": [
+    "les parties seules",
+    "un officier public (notaire, commissaire de justice…)",
+    "un avocat",
+    "un témoin"
+   ],
+   "bonne": 1,
+   "explication": "Il a une force probante renforcée."
+  },
+  {
+   "q": "L'acte authentique fait foi :",
+   "choix": [
+    "jusqu'à preuve contraire",
+    "jusqu'à inscription de faux",
+    "pendant 1 an",
+    "seulement entre commerçants"
+   ],
+   "bonne": 1,
+   "explication": "Procédure spéciale et lourde."
+  },
+  {
+   "q": "L'écrit électronique a :",
+   "choix": [
+    "moins de valeur que le papier",
+    "la même force probante que l'écrit papier",
+    "aucune valeur",
+    "une valeur supérieure à l'acte authentique"
+   ],
+   "bonne": 1,
+   "explication": "Article 1366, si l'auteur est identifiable."
+  },
+  {
+   "q": "L'aveu est :",
+   "choix": [
+    "une déclaration par laquelle une personne reconnaît un fait qui peut produire contre elle des conséquences juridiques",
+    "un témoignage d'un tiers",
+    "un acte notarié",
+    "une présomption légale"
+   ],
+   "bonne": 0,
+   "explication": "Judiciaire ou extrajudiciaire."
+  },
+  {
+   "q": "Un commencement de preuve par écrit :",
+   "choix": [
+    "suffit seul",
+    "doit être complété par d'autres éléments",
+    "est interdit",
+    "vaut acte authentique"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : un SMS, un courriel."
+  },
+  {
+   "q": "Depuis l'arrêt de l'Assemblée plénière du 22 décembre 2023, une preuve déloyale :",
+   "choix": [
+    "est toujours irrecevable",
+    "peut être admise si elle est indispensable et l'atteinte proportionnée",
+    "est toujours admise",
+    "entraîne la nullité du procès"
+   ],
+   "bonne": 1,
+   "explication": "Contrôle de proportionnalité par le juge."
+  },
+  {
+   "q": "Celui qui prétend avoir déjà payé doit :",
+   "choix": [
+    "ne rien prouver",
+    "prouver le paiement",
+    "demander au créancier de prouver le non-paiement",
+    "aller au pénal"
+   ],
+   "bonne": 1,
+   "explication": "Article 1353, alinéa 2."
+  },
+  {
+   "q": "Les témoignages sont appréciés :",
+   "choix": [
+    "librement par le juge",
+    "comme un acte authentique",
+    "comme un aveu",
+    "uniquement entre commerçants"
+   ],
+   "bonne": 0,
+   "explication": "Pas de force probante légale."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Julien a prêté 3 000 € à un ami (particulier) sans écrit. L'ami refuse de rembourser. Comment Julien peut-il prouver le prêt ?",
+   "corrige": "Le prêt est un acte juridique de plus de 1 500 € entre particuliers : un écrit est en principe exigé (art. 1359). Sans écrit, Julien peut utiliser un commencement de preuve par écrit (SMS ou courriel de l'ami reconnaissant le prêt, relevé de virement avec un libellé) complété par d'autres éléments (témoignages), ou obtenir un aveu. Il supporte la charge de la preuve (art. 1353)."
+  },
+  {
+   "enonce": "Un fournisseur commerçant veut prouver une commande passée par téléphone par une autre entreprise commerçante. Est-ce possible ?",
+   "corrige": "Oui : entre commerçants, pour des actes de commerce, la preuve est libre (art. L.110-3 C. com.). Il peut produire des courriels, bons de livraison signés, témoignages, relevés d'appels, factures acceptées."
+  },
+  {
+   "enonce": "Un employeur produit un enregistrement fait à l'insu d'un salarié pour prouver une faute. Est-il recevable ?",
+   "corrige": "Depuis l'arrêt d'Assemblée plénière du 22 décembre 2023, une preuve obtenue de manière déloyale n'est plus automatiquement écartée : le juge vérifie si elle est indispensable à l'exercice du droit à la preuve (pas d'autre moyen) et si l'atteinte à la vie privée du salarié est strictement proportionnée au but poursuivi. Sinon elle est écartée."
+  }
+ ]
+}

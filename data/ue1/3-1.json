@@ -1,0 +1,240 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-1",
+ "titre": "Accompagner le client dans ses relations contractuelles",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Contrat",
+    "definition": "Accord de volontés entre deux ou plusieurs personnes destiné à créer, modifier, transmettre ou éteindre des obligations (art. 1101 C. civ., réforme de 2016)."
+   },
+   {
+    "terme": "Phase précontractuelle",
+    "definition": "Pourparlers libres mais menés de bonne foi ; une rupture fautive engage la responsabilité extracontractuelle (sans indemniser la perte des gains espérés du contrat). Pacte de préférence (art. 1123) : priorité si le promettant décide de contracter. Promesse unilatérale (art. 1124) : le promettant a déjà consenti ; sa rétractation pendant le délai d'option n'empêche pas la formation du contrat."
+   },
+   {
+    "terme": "Conditions de validité",
+    "definition": "Consentement des parties, capacité de contracter, contenu licite et certain (art. 1128). Vices du consentement : erreur, dol, violence (y compris l'abus d'un état de dépendance)."
+   },
+   {
+    "terme": "Nullités",
+    "definition": "Absolue : protège l'intérêt général, invocable par toute personne intéressée. Relative : protège une partie, seule celle-ci peut l'invoquer. Le contrat annulé est censé n'avoir jamais existé : restitutions."
+   },
+   {
+    "terme": "Principes",
+    "definition": "Liberté contractuelle (art. 1102), force obligatoire (art. 1103 : le contrat tient lieu de loi), bonne foi (art. 1104), effet relatif (art. 1199 : le contrat ne crée d'obligations qu'entre les parties)."
+   },
+   {
+    "terme": "Obligation de moyens / de résultat",
+    "definition": "De moyens : faire de son mieux (le créancier doit prouver une faute). De résultat : atteindre le résultat promis (la seule absence de résultat engage la responsabilité, sauf force majeure)."
+   },
+   {
+    "terme": "Clauses",
+    "definition": "Limitative ou exclusive de responsabilité (réputée non écrite si elle prive de sa substance l'obligation essentielle, art. 1170), pénale (montant forfaitaire, que le juge peut modérer ou augmenter s'il est manifestement excessif ou dérisoire, art. 1231-5), résolutoire, compromissoire (recours à l'arbitrage), attributive de compétence (entre commerçants), réserve de propriété."
+   },
+   {
+    "terme": "Sanctions de l'inexécution",
+    "definition": "Art. 1217 : exception d'inexécution, exécution forcée en nature, réduction du prix, résolution du contrat, dommages et intérêts. Elles peuvent se cumuler si elles sont compatibles."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Arrêt Chronopost (Cass. com., 1996)",
+    "idee": "Une clause limitative qui contredit l'obligation essentielle du contrat est réputée non écrite."
+   }
+  ],
+  "aRetenir": [
+   "Validité : consentement, capacité, contenu licite et certain.",
+   "Vices : erreur, dol, violence.",
+   "Force obligatoire (1103), bonne foi (1104), effet relatif (1199).",
+   "Inexécution : 5 sanctions de l'art. 1217.",
+   "Clause pénale modulable par le juge."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Selon l'article 1103, les contrats légalement formés :",
+   "choix": [
+    "peuvent être modifiés par une seule partie",
+    "tiennent lieu de loi à ceux qui les ont faits",
+    "n'engagent que le juge",
+    "sont toujours révocables"
+   ],
+   "bonne": 1,
+   "explication": "Principe de force obligatoire."
+  },
+  {
+   "q": "Laquelle n'est PAS une condition de validité du contrat (art. 1128) ?",
+   "choix": [
+    "Le consentement",
+    "La capacité",
+    "Un contenu licite et certain",
+    "Un écrit signé devant notaire"
+   ],
+   "bonne": 3,
+   "explication": "Le contrat est en principe consensuel."
+  },
+  {
+   "q": "Le dol est :",
+   "choix": [
+    "une erreur spontanée",
+    "une manœuvre ou un mensonge pour obtenir le consentement",
+    "une contrainte physique",
+    "un retard de paiement"
+   ],
+   "bonne": 1,
+   "explication": "Le silence volontaire sur une information déterminante peut aussi constituer un dol."
+  },
+  {
+   "q": "La rupture brutale de pourparlers avancés peut engager la responsabilité :",
+   "choix": [
+    "contractuelle",
+    "extracontractuelle",
+    "pénale uniquement",
+    "d'aucune partie"
+   ],
+   "bonne": 1,
+   "explication": "Le contrat n'est pas encore formé."
+  },
+  {
+   "q": "Dans une promesse unilatérale de vente, si le promettant se rétracte pendant le délai d'option :",
+   "choix": [
+    "la promesse disparaît",
+    "le contrat peut quand même être formé si le bénéficiaire lève l'option",
+    "le bénéficiaire ne peut rien faire",
+    "l'État décide"
+   ],
+   "bonne": 1,
+   "explication": "Article 1124 depuis 2016."
+  },
+  {
+   "q": "Le pacte de préférence oblige le promettant :",
+   "choix": [
+    "à vendre immédiatement",
+    "à proposer prioritairement le contrat au bénéficiaire s'il décide de contracter",
+    "à fixer un prix bas",
+    "à ne jamais vendre"
+   ],
+   "bonne": 1,
+   "explication": "Article 1123."
+  },
+  {
+   "q": "La nullité relative peut être invoquée :",
+   "choix": [
+    "par toute personne",
+    "par la partie que la règle protège",
+    "par le juge seulement",
+    "par un tiers"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : vice du consentement."
+  },
+  {
+   "q": "Le principe de l'effet relatif signifie que le contrat :",
+   "choix": [
+    "ne crée d'obligations qu'entre les parties",
+    "s'applique à tous",
+    "est temporaire",
+    "peut être annulé à tout moment"
+   ],
+   "bonne": 0,
+   "explication": "Article 1199."
+  },
+  {
+   "q": "Un transporteur qui s'engage à livrer à une date précise a en principe une obligation :",
+   "choix": [
+    "de moyens",
+    "de résultat",
+    "naturelle",
+    "morale"
+   ],
+   "bonne": 1,
+   "explication": "Le retard suffit à engager sa responsabilité."
+  },
+  {
+   "q": "Un médecin a en principe une obligation :",
+   "choix": [
+    "de résultat",
+    "de moyens",
+    "de garantie",
+    "d'information seulement"
+   ],
+   "bonne": 1,
+   "explication": "Il ne peut promettre la guérison."
+  },
+  {
+   "q": "La clause pénale :",
+   "choix": [
+    "ne peut jamais être modifiée",
+    "peut être modérée par le juge si elle est manifestement excessive",
+    "est interdite",
+    "concerne le droit pénal"
+   ],
+   "bonne": 1,
+   "explication": "Article 1231-5."
+  },
+  {
+   "q": "Une clause limitative de responsabilité est réputée non écrite si :",
+   "choix": [
+    "elle est écrite en petits caractères",
+    "elle prive de sa substance l'obligation essentielle",
+    "le contrat est commercial",
+    "elle limite à 1 000 €"
+   ],
+   "bonne": 1,
+   "explication": "Article 1170, jurisprudence Chronopost."
+  },
+  {
+   "q": "La clause compromissoire prévoit :",
+   "choix": [
+    "une sanction pénale",
+    "le recours à l'arbitrage en cas de litige",
+    "le transfert de propriété différé",
+    "une remise de prix"
+   ],
+   "bonne": 1,
+   "explication": "Arbitrage au lieu du juge."
+  },
+  {
+   "q": "L'exception d'inexécution permet :",
+   "choix": [
+    "de résilier sans motif",
+    "de suspendre sa propre obligation si l'autre n'exécute pas la sienne",
+    "de vendre le bien d'autrui",
+    "d'obtenir une amende"
+   ],
+   "bonne": 1,
+   "explication": "Si l'inexécution est suffisamment grave."
+  },
+  {
+   "q": "La clause de réserve de propriété permet au vendeur :",
+   "choix": [
+    "de rester propriétaire jusqu'au paiement complet",
+    "de vendre deux fois",
+    "de refuser la livraison",
+    "de fixer le prix plus tard"
+   ],
+   "bonne": 0,
+   "explication": "Utile en cas de défaillance de l'acheteur."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "M. Hoarau achète une voiture d'occasion présentée comme « jamais accidentée ». Il découvre qu'elle a été gravement accidentée et que le vendeur le savait. Quel fondement et quelle sanction ?",
+   "corrige": "Le vendeur a menti sur une information déterminante : c'est un dol (art. 1137 C. civ.), vice du consentement. Sanction : nullité relative du contrat, que seul l'acheteur peut demander, avec restitutions (voiture contre prix), et éventuellement des dommages et intérêts pour le préjudice subi."
+  },
+  {
+   "enonce": "Un fournisseur ne livre pas les marchandises commandées et payées par une boutique. Quelles sanctions la boutique peut-elle demander ?",
+   "corrige": "Article 1217 : elle peut demander l'exécution forcée en nature (livraison), ou la résolution du contrat avec remboursement, ainsi que des dommages et intérêts pour le préjudice (ventes perdues). La réduction du prix n'a pas de sens ici sauf livraison partielle. L'exception d'inexécution ne sert plus puisqu'elle a déjà payé."
+  },
+  {
+   "enonce": "Un contrat de maintenance informatique prévoit : « Le prestataire n'est responsable d'aucune panne. » La clause est-elle valable ?",
+   "corrige": "L'obligation essentielle d'un contrat de maintenance est d'assurer le bon fonctionnement du matériel. Une clause qui exclut toute responsabilité en cas de panne prive cette obligation de sa substance : elle est réputée non écrite (art. 1170, jurisprudence Chronopost). Le prestataire reste responsable selon le droit commun."
+  }
+ ]
+}

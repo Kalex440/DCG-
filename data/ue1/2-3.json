@@ -1,0 +1,235 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-3",
+ "titre": "Déterminer l'étendue du droit d'une personne sur ses biens",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Droit de propriété",
+    "definition": "Droit de jouir et disposer des choses de la manière la plus absolue, sauf usage prohibé par la loi (art. 544 C. civ.). Trois prérogatives : usus (utiliser), fructus (percevoir les fruits), abusus (disposer). Droit absolu, exclusif, perpétuel."
+   },
+   {
+    "terme": "Transfert de propriété",
+    "definition": "Dans la vente, la propriété est transférée dès l'échange des consentements sur la chose et le prix, même si la chose n'est pas livrée ni payée (art. 1583 et 1196 C. civ.), sauf clause contraire (ex. réserve de propriété). Acquisition aussi par succession, donation, prescription acquisitive, possession (« en fait de meubles, possession vaut titre », art. 2276)."
+   },
+   {
+    "terme": "Usufruit / nue-propriété",
+    "definition": "Démembrement : l'usufruitier a l'usus et le fructus ; le nu-propriétaire a l'abusus. L'usufruit est temporaire (au plus la vie de l'usufruitier ; 30 ans pour une personne morale) et s'éteint au décès, au terme, par renonciation ou par consolidation."
+   },
+   {
+    "terme": "Indivision",
+    "definition": "Plusieurs personnes sont propriétaires ensemble d'un même bien (héritiers, concubins). Actes d'administration : majorité des deux tiers ; actes de disposition : unanimité en principe. « Nul n'est tenu de rester dans l'indivision » (art. 815)."
+   },
+   {
+    "terme": "Limites du droit de propriété",
+    "definition": "Abus de droit (user de son droit dans le seul but de nuire, arrêt Clément-Bayard 1915), limites légales (servitudes, urbanisme, expropriation pour cause d'utilité publique), trouble anormal de voisinage."
+   },
+   {
+    "terme": "Propriété industrielle",
+    "definition": "Brevet (invention nouvelle, inventive, susceptible d'application industrielle ; protection 20 ans ; dépôt à l'INPI). Marque (signe distinctif, disponible, licite ; 10 ans renouvelables indéfiniment)."
+   },
+   {
+    "terme": "Propriété littéraire et artistique",
+    "definition": "Droit d'auteur : protège toute œuvre originale sans formalité, dès sa création. Droit moral (perpétuel, incessible) et droits patrimoniaux (jusqu'à 70 ans après la mort de l'auteur)."
+   },
+   {
+    "terme": "Contrefaçon / concurrence déloyale",
+    "definition": "Action en contrefaçon : atteinte à un droit de propriété intellectuelle (sanctions civiles et pénales). Action en concurrence déloyale : fondée sur la responsabilité civile (art. 1240), pour dénigrement, confusion, parasitisme, désorganisation."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Propriété = usus + fructus + abusus (art. 544).",
+   "Vente : transfert de propriété dès l'accord sur la chose et le prix.",
+   "Usufruitier = usus + fructus ; nu-propriétaire = abusus.",
+   "Brevet 20 ans ; marque 10 ans renouvelables ; droit d'auteur 70 ans après la mort.",
+   "Contrefaçon (droit de PI) ≠ concurrence déloyale (responsabilité civile)."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le fructus désigne le droit :",
+   "choix": [
+    "d'utiliser le bien",
+    "d'en percevoir les fruits",
+    "de le vendre ou le détruire",
+    "de le saisir"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : percevoir les loyers."
+  },
+  {
+   "q": "L'abusus désigne le droit :",
+   "choix": [
+    "d'utiliser",
+    "de percevoir les fruits",
+    "de disposer du bien",
+    "de louer"
+   ],
+   "bonne": 2,
+   "explication": "Vendre, donner, détruire."
+  },
+  {
+   "q": "Dans une vente, la propriété est transférée en principe :",
+   "choix": [
+    "à la livraison",
+    "au paiement complet",
+    "dès l'accord sur la chose et le prix",
+    "à l'enregistrement"
+   ],
+   "bonne": 2,
+   "explication": "Sauf clause de réserve de propriété."
+  },
+  {
+   "q": "La règle « en fait de meubles, possession vaut titre » figure à l'article :",
+   "choix": [
+    "544",
+    "1240",
+    "2276",
+    "815"
+   ],
+   "bonne": 2,
+   "explication": "Elle protège le possesseur de bonne foi d'un meuble."
+  },
+  {
+   "q": "L'usufruitier dispose :",
+   "choix": [
+    "de l'abusus",
+    "de l'usus et du fructus",
+    "des trois prérogatives",
+    "d'aucune prérogative"
+   ],
+   "bonne": 1,
+   "explication": "Le nu-propriétaire garde l'abusus."
+  },
+  {
+   "q": "L'usufruit au profit d'une personne physique s'éteint au plus tard :",
+   "choix": [
+    "à 18 ans",
+    "à son décès",
+    "après 99 ans",
+    "jamais"
+   ],
+   "bonne": 1,
+   "explication": "Il est viager au maximum."
+  },
+  {
+   "q": "En indivision, la vente du bien indivis exige en principe :",
+   "choix": [
+    "la majorité simple",
+    "la majorité des deux tiers",
+    "l'unanimité",
+    "l'accord d'un seul indivisaire"
+   ],
+   "bonne": 2,
+   "explication": "Acte de disposition."
+  },
+  {
+   "q": "« Nul n'est tenu de rester dans l'indivision » signifie :",
+   "choix": [
+    "qu'on peut demander le partage",
+    "que l'indivision est interdite",
+    "que le bien doit être vendu immédiatement",
+    "que seul l'aîné décide"
+   ],
+   "bonne": 0,
+   "explication": "Article 815 du Code civil."
+  },
+  {
+   "q": "L'arrêt Clément-Bayard (1915) illustre :",
+   "choix": [
+    "la contrefaçon",
+    "l'abus du droit de propriété",
+    "le transfert de propriété",
+    "l'indivision"
+   ],
+   "bonne": 1,
+   "explication": "Des piques installées pour nuire aux dirigeables du voisin."
+  },
+  {
+   "q": "L'expropriation pour cause d'utilité publique est :",
+   "choix": [
+    "un abus de droit",
+    "une limite légale au droit de propriété, contre indemnité",
+    "une contrefaçon",
+    "interdite"
+   ],
+   "bonne": 1,
+   "explication": "Avec juste et préalable indemnité."
+  },
+  {
+   "q": "Un brevet protège une invention pendant :",
+   "choix": [
+    "5 ans",
+    "10 ans",
+    "20 ans",
+    "70 ans"
+   ],
+   "bonne": 2,
+   "explication": "À compter du dépôt."
+  },
+  {
+   "q": "Une marque déposée est protégée :",
+   "choix": [
+    "10 ans, renouvelables indéfiniment",
+    "20 ans non renouvelables",
+    "à vie",
+    "5 ans"
+   ],
+   "bonne": 0,
+   "explication": "Dépôt à l'INPI."
+  },
+  {
+   "q": "Le droit d'auteur naît :",
+   "choix": [
+    "du dépôt à l'INPI",
+    "de la seule création d'une œuvre originale",
+    "de la publication au JO",
+    "de la vente de l'œuvre"
+   ],
+   "bonne": 1,
+   "explication": "Aucune formalité n'est requise."
+  },
+  {
+   "q": "Les droits patrimoniaux d'auteur durent :",
+   "choix": [
+    "20 ans après la création",
+    "jusqu'à 70 ans après la mort de l'auteur",
+    "éternellement",
+    "10 ans"
+   ],
+   "bonne": 1,
+   "explication": "Le droit moral, lui, est perpétuel."
+  },
+  {
+   "q": "Imiter la présentation d'un concurrent pour créer la confusion relève :",
+   "choix": [
+    "de l'action en concurrence déloyale",
+    "de la QPC",
+    "de l'usufruit",
+    "du droit pénal uniquement"
+   ],
+   "bonne": 0,
+   "explication": "Fondée sur la responsabilité civile (art. 1240)."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Mme Durand, veuve, a l'usufruit de la maison familiale ; ses deux enfants ont la nue-propriété. Peut-elle louer la maison ? La vendre ? Qui touche les loyers ?",
+   "corrige": "Elle a l'usus et le fructus : elle peut habiter ou louer la maison et percevoir les loyers. Elle n'a pas l'abusus : elle ne peut pas vendre seule la pleine propriété ; une vente suppose l'accord des nus-propriétaires (ou elle ne peut vendre que son usufruit)."
+  },
+  {
+   "enonce": "Une entreprise a acheté une machine le 3 mars ; livraison prévue le 20 mars, paiement le 30 mars. La machine est détruite par un incendie chez le vendeur le 10 mars. Qui est propriétaire ? Qui supporte la perte ?",
+   "corrige": "La propriété est transférée dès l'accord sur la chose et le prix (3 mars) : l'entreprise acheteuse est propriétaire. Le transfert de propriété emporte transfert des risques (art. 1196 C. civ., « la chose périt pour le propriétaire ») : c'est donc l'acheteur qui supporte la perte et doit payer le prix, sauf si le vendeur avait été mis en demeure de livrer, ou si le contrat prévoit autre chose (clause de transfert des risques à la livraison). Entre un professionnel et un consommateur, la règle est différente : les risques ne passent au consommateur qu'à la livraison."
+  },
+  {
+   "enonce": "Un créateur a inventé un nouveau procédé de fabrication et un logo. Comment protéger chacun ?",
+   "corrige": "Le procédé : par un brevet déposé à l'INPI s'il est nouveau, inventif et susceptible d'application industrielle (protection 20 ans). Le logo : par le dépôt d'une marque (10 ans renouvelables) et il est aussi protégé par le droit d'auteur s'il est original, sans formalité."
+  }
+ ]
+}

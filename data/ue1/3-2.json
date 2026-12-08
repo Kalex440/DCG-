@@ -1,0 +1,231 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-2",
+ "titre": "Accompagner le client dans ses contrats courants",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Contrat de vente",
+    "definition": "Contrat par lequel le vendeur transfère la propriété d'une chose à l'acheteur contre un prix (art. 1582). Le vendeur doit délivrer la chose et la garantir ; l'acheteur doit payer le prix et prendre livraison."
+   },
+   {
+    "terme": "Contrat d'entreprise",
+    "definition": "Une personne (l'entrepreneur) s'engage à réaliser un ouvrage ou un service pour un client, de manière indépendante, contre rémunération (ex. artisan qui rénove une cuisine)."
+   },
+   {
+    "terme": "Garanties du vendeur",
+    "definition": "Garantie d'éviction (contre les troubles de droit ou de fait). Garantie des vices cachés (art. 1641 : défaut caché, antérieur à la vente, rendant la chose impropre à l'usage ; action dans les 2 ans de la découverte, art. 1648). Garantie légale de conformité pour le consommateur (Code de la consommation : 2 ans à compter de la délivrance pour un bien)."
+   },
+   {
+    "terme": "Droit de rétractation",
+    "definition": "Pour les contrats conclus à distance ou hors établissement avec un consommateur : 14 jours pour se rétracter sans motif ni pénalité."
+   },
+   {
+    "terme": "Clauses abusives",
+    "definition": "Dans un contrat entre professionnel et consommateur, clause qui crée un déséquilibre significatif entre les droits et obligations des parties ; elle est réputée non écrite."
+   },
+   {
+    "terme": "Pratiques interdites",
+    "definition": "Pratiques commerciales trompeuses (fausses allégations), agressives (sollicitations répétées, contrainte), abus de faiblesse : délits sanctionnés pénalement."
+   },
+   {
+    "terme": "Sûretés",
+    "definition": "Personnelles : cautionnement (une personne s'engage à payer si le débiteur ne paie pas ; la caution personne physique doit apposer une mention « par elle-même », art. 2297 depuis 2022). Réelles : hypothèque (immeuble, acte notarié), gage (meuble corporel), nantissement (meuble incorporel : fonds de commerce, parts sociales)."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Vices cachés : défaut caché, antérieur, grave ; action dans les 2 ans de la découverte.",
+   "Conformité (consommateur) : 2 ans à compter de la délivrance.",
+   "Rétractation : 14 jours (distance, hors établissement).",
+   "Clause abusive = déséquilibre significatif → réputée non écrite.",
+   "Hypothèque = immeuble ; gage = meuble corporel ; nantissement = meuble incorporel."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Dans la vente, l'obligation principale du vendeur est :",
+   "choix": [
+    "de payer le prix",
+    "de délivrer la chose et la garantir",
+    "d'assurer l'acheteur",
+    "de réparer gratuitement à vie"
+   ],
+   "bonne": 1,
+   "explication": "Délivrance et garanties."
+  },
+  {
+   "q": "Un vice caché doit notamment être :",
+   "choix": [
+    "apparent au moment de la vente",
+    "antérieur à la vente et caché",
+    "causé par l'acheteur",
+    "mineur"
+   ],
+   "bonne": 1,
+   "explication": "Et rendre la chose impropre à l'usage."
+  },
+  {
+   "q": "L'action en garantie des vices cachés doit être engagée dans :",
+   "choix": [
+    "les 14 jours",
+    "les 2 ans à compter de la découverte du vice",
+    "les 10 ans de la vente",
+    "l'année civile"
+   ],
+   "bonne": 1,
+   "explication": "Article 1648."
+  },
+  {
+   "q": "La garantie légale de conformité concerne :",
+   "choix": [
+    "les ventes entre particuliers",
+    "les ventes d'un professionnel à un consommateur",
+    "les contrats de travail",
+    "les ventes d'immeubles uniquement"
+   ],
+   "bonne": 1,
+   "explication": "Code de la consommation."
+  },
+  {
+   "q": "Le délai de rétractation pour un achat en ligne est de :",
+   "choix": [
+    "7 jours",
+    "14 jours",
+    "30 jours",
+    "aucun"
+   ],
+   "bonne": 1,
+   "explication": "Sans motif ni pénalité."
+  },
+  {
+   "q": "Une clause abusive est :",
+   "choix": [
+    "une clause pénale élevée",
+    "une clause qui crée un déséquilibre significatif au détriment du consommateur",
+    "une clause compromissoire",
+    "une clause écrite en anglais"
+   ],
+   "bonne": 1,
+   "explication": "Elle est réputée non écrite."
+  },
+  {
+   "q": "Le contrat d'entreprise porte sur :",
+   "choix": [
+    "la vente d'un bien",
+    "la réalisation d'un ouvrage ou service de façon indépendante",
+    "un emploi salarié",
+    "la location d'un local"
+   ],
+   "bonne": 1,
+   "explication": "L'entrepreneur n'est pas subordonné au client."
+  },
+  {
+   "q": "L'hypothèque porte sur :",
+   "choix": [
+    "un meuble corporel",
+    "un immeuble",
+    "une créance",
+    "une personne"
+   ],
+   "bonne": 1,
+   "explication": "Constituée par acte notarié."
+  },
+  {
+   "q": "Le gage porte sur :",
+   "choix": [
+    "un immeuble",
+    "un meuble corporel",
+    "un fonds de commerce",
+    "une personne"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : un véhicule, un stock."
+  },
+  {
+   "q": "Le nantissement porte sur :",
+   "choix": [
+    "un meuble incorporel",
+    "un immeuble",
+    "un meuble corporel",
+    "un salaire uniquement"
+   ],
+   "bonne": 0,
+   "explication": "Ex. : fonds de commerce, parts sociales."
+  },
+  {
+   "q": "Le cautionnement est une sûreté :",
+   "choix": [
+    "réelle",
+    "personnelle",
+    "judiciaire",
+    "fiscale"
+   ],
+   "bonne": 1,
+   "explication": "Une personne garantit la dette d'une autre."
+  },
+  {
+   "q": "Depuis 2022, la caution personne physique doit :",
+   "choix": [
+    "ne rien écrire",
+    "apposer elle-même une mention sur son engagement",
+    "passer devant le juge",
+    "être commerçante"
+   ],
+   "bonne": 1,
+   "explication": "Article 2297 du Code civil."
+  },
+  {
+   "q": "Faire croire faussement qu'un produit est « fabriqué en France » est :",
+   "choix": [
+    "une pratique commerciale trompeuse",
+    "un vice caché",
+    "une clause abusive",
+    "un nantissement"
+   ],
+   "bonne": 0,
+   "explication": "Délit sanctionné par le Code de la consommation."
+  },
+  {
+   "q": "La garantie d'éviction protège l'acheteur contre :",
+   "choix": [
+    "les défauts cachés",
+    "les troubles de droit ou de fait sur la propriété de la chose",
+    "le retard de livraison",
+    "la hausse des prix"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : un tiers revendique la chose."
+  },
+  {
+   "q": "Profiter de la vulnérabilité d'une personne âgée pour lui faire signer un contrat constitue :",
+   "choix": [
+    "un abus de faiblesse",
+    "une clause pénale",
+    "un pacte de préférence",
+    "une transaction"
+   ],
+   "bonne": 0,
+   "explication": "Infraction pénale."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Mme Payet achète en ligne une machine à laver chez un professionnel. Elle tombe en panne au bout de 8 mois. Quels recours ?",
+   "corrige": "Elle est consommatrice face à un professionnel : la garantie légale de conformité s'applique pendant 2 ans à compter de la délivrance, et le défaut apparu dans ce délai est présumé exister lors de la délivrance. Elle peut demander la réparation ou le remplacement, et à défaut une réduction du prix ou la résolution. Elle peut aussi agir en garantie des vices cachés dans les 2 ans de la découverte."
+  },
+  {
+   "enonce": "Une banque prête 80 000 € à un artisan. Quelles sûretés peut-elle demander ?",
+   "corrige": "Sûreté personnelle : cautionnement d'un proche (mention manuscrite « par elle-même » si caution personne physique). Sûretés réelles : hypothèque sur un immeuble de l'artisan, gage sur du matériel ou un véhicule, nantissement de son fonds de commerce ou de parts sociales."
+  },
+  {
+   "enonce": "Un contrat de salle de sport prévoit que l'abonné ne peut jamais résilier, même en cas de maladie grave, alors que le club peut résilier à tout moment. Analyse.",
+   "corrige": "Contrat entre un professionnel et un consommateur. La clause crée un déséquilibre significatif : le club peut résilier librement alors que l'abonné ne le peut jamais, même pour un motif légitime. C'est une clause abusive, réputée non écrite : l'abonné pourra résilier pour motif légitime."
+  }
+ ]
+}

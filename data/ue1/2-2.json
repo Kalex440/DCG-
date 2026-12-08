@@ -1,0 +1,244 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-2",
+ "titre": "Accompagner un entrepreneur individuel dans son activité",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Théories du patrimoine",
+    "definition": "Théorie classique (Aubry et Rau) : une personne = un seul patrimoine, indivisible. Théorie du patrimoine d'affectation : une masse de biens peut être affectée à un but. Le droit actuel de l'entrepreneur individuel s'en rapproche."
+   },
+   {
+    "terme": "Droit de gage général",
+    "definition": "Tout créancier peut saisir l'ensemble des biens de son débiteur (art. 2284 C. civ.). Créancier chirographaire : sans garantie particulière. Créancier privilégié ou titulaire d'une sûreté : payé en priorité sur certains biens."
+   },
+   {
+    "terme": "Statut de l'entrepreneur individuel (loi du 14 février 2022)",
+    "definition": "Depuis le 15 mai 2022, séparation automatique : le patrimoine professionnel (biens utiles à l'activité) est le seul gage des créanciers professionnels ; le patrimoine personnel est protégé. L'entrepreneur peut renoncer à cette protection au profit d'un créancier, par un acte spécifique."
+   },
+   {
+    "terme": "Insaisissabilité de la résidence principale",
+    "definition": "La résidence principale de l'entrepreneur individuel est insaisissable de droit par ses créanciers professionnels (loi Macron 2015)."
+   },
+   {
+    "terme": "Types d'entrepreneurs",
+    "definition": "Commerçant (accomplit des actes de commerce à titre habituel et professionnel, art. L.121-1 C. com.), artisan (activité de production, transformation, réparation ou service, avec moins de 11 salariés en principe), agriculteur, professionnel libéral (activité intellectuelle, parfois réglementée : avocat, médecin, expert-comptable)."
+   },
+   {
+    "terme": "Actes de commerce",
+    "definition": "Par nature (achat pour revendre, banque, transport…), par la forme (lettre de change, actes des sociétés commerciales), par accessoire (actes d'un commerçant pour son activité), actes mixtes (commerciaux pour une partie seulement)."
+   },
+   {
+    "terme": "Liberté du commerce et immatriculation",
+    "definition": "Principe de liberté d'entreprendre, avec limites (incompatibilités, interdictions, autorisations, professions réglementées). Toute entreprise s'immatricule au Registre national des entreprises (RNE) via le guichet unique de l'INPI."
+   },
+   {
+    "terme": "Conjoint de l'entrepreneur",
+    "definition": "Le conjoint ou partenaire de PACS qui travaille régulièrement dans l'entreprise doit choisir un statut : collaborateur, salarié ou associé."
+   },
+   {
+    "terme": "Régimes du couple",
+    "definition": "Mariage : à défaut de contrat, communauté réduite aux acquêts (biens propres / biens communs) ; séparation de biens possible par contrat. PACS : séparation des biens en principe (biens personnels), indivision possible. Concubinage : chacun ses biens, indivision pour les achats communs."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Aubry et Rau",
+    "idee": "Théorie classique du patrimoine : unique et indissociable de la personne."
+   }
+  ],
+  "aRetenir": [
+   "EI depuis 2022 : séparation automatique patrimoine pro / perso.",
+   "Résidence principale insaisissable de droit.",
+   "Commerçant = actes de commerce, habituels, à titre professionnel.",
+   "Conjoint qui travaille dans l'entreprise : collaborateur, salarié ou associé.",
+   "Régime légal du mariage : communauté réduite aux acquêts."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Selon la théorie classique d'Aubry et Rau, une personne a :",
+   "choix": [
+    "plusieurs patrimoines",
+    "un seul patrimoine",
+    "aucun patrimoine",
+    "un patrimoine par activité"
+   ],
+   "bonne": 1,
+   "explication": "Le patrimoine est unique et lié à la personne."
+  },
+  {
+   "q": "Le droit de gage général permet au créancier :",
+   "choix": [
+    "de saisir n'importe quel bien du débiteur",
+    "de choisir le juge",
+    "d'être toujours payé en premier",
+    "de vendre ses propres biens"
+   ],
+   "bonne": 0,
+   "explication": "Art. 2284 du Code civil."
+  },
+  {
+   "q": "Un créancier chirographaire est :",
+   "choix": [
+    "un créancier sans sûreté particulière",
+    "un créancier hypothécaire",
+    "l'État",
+    "un salarié"
+   ],
+   "bonne": 0,
+   "explication": "Il vient après les créanciers privilégiés."
+  },
+  {
+   "q": "Depuis la loi du 14 février 2022, les créanciers professionnels d'un entrepreneur individuel peuvent saisir :",
+   "choix": [
+    "tous ses biens",
+    "en principe son seul patrimoine professionnel",
+    "seulement sa résidence principale",
+    "aucun bien"
+   ],
+   "bonne": 1,
+   "explication": "Séparation automatique des patrimoines."
+  },
+  {
+   "q": "L'entrepreneur individuel peut renoncer à la protection de son patrimoine personnel :",
+   "choix": [
+    "jamais",
+    "au profit d'un créancier, par un acte spécifique",
+    "automatiquement à chaque prêt",
+    "seulement devant le juge pénal"
+   ],
+   "bonne": 1,
+   "explication": "Souvent demandé par les banques."
+  },
+  {
+   "q": "La résidence principale de l'entrepreneur individuel est :",
+   "choix": [
+    "saisissable par tous",
+    "insaisissable de droit par les créanciers professionnels",
+    "propriété de l'État",
+    "toujours dans le patrimoine professionnel"
+   ],
+   "bonne": 1,
+   "explication": "Depuis la loi Macron de 2015."
+  },
+  {
+   "q": "Est commerçant celui qui :",
+   "choix": [
+    "fait un acte de commerce isolé",
+    "accomplit des actes de commerce à titre habituel et professionnel",
+    "possède des actions",
+    "est salarié d'un magasin"
+   ],
+   "bonne": 1,
+   "explication": "Art. L.121-1 du Code de commerce."
+  },
+  {
+   "q": "L'achat de biens pour les revendre est un acte de commerce :",
+   "choix": [
+    "par la forme",
+    "par nature",
+    "par accessoire",
+    "civil"
+   ],
+   "bonne": 1,
+   "explication": "Acte de commerce par nature."
+  },
+  {
+   "q": "Signer une lettre de change est un acte de commerce :",
+   "choix": [
+    "par nature",
+    "par la forme",
+    "par accessoire",
+    "mixte"
+   ],
+   "bonne": 1,
+   "explication": "Quel que soit le signataire."
+  },
+  {
+   "q": "L'achat d'une camionnette par un commerçant pour son activité est un acte de commerce :",
+   "choix": [
+    "par nature",
+    "par accessoire",
+    "par la forme",
+    "civil"
+   ],
+   "bonne": 1,
+   "explication": "Il se rattache à l'activité commerciale."
+  },
+  {
+   "q": "Un acte mixte est :",
+   "choix": [
+    "commercial pour les deux parties",
+    "commercial pour une partie et civil pour l'autre",
+    "interdit",
+    "toujours civil"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : vente d'un commerçant à un particulier."
+  },
+  {
+   "q": "Un avocat exerce une profession :",
+   "choix": [
+    "commerciale",
+    "libérale réglementée",
+    "agricole",
+    "artisanale"
+   ],
+   "bonne": 1,
+   "explication": "Profession réglementée avec un ordre."
+  },
+  {
+   "q": "Depuis 2023, les formalités de création d'entreprise passent par :",
+   "choix": [
+    "la mairie",
+    "le guichet unique de l'INPI",
+    "la préfecture uniquement",
+    "la banque"
+   ],
+   "bonne": 1,
+   "explication": "Immatriculation au Registre national des entreprises."
+  },
+  {
+   "q": "Le conjoint qui travaille régulièrement dans l'entreprise individuelle doit :",
+   "choix": [
+    "ne rien déclarer",
+    "choisir un statut : collaborateur, salarié ou associé",
+    "devenir gérant",
+    "démissionner"
+   ],
+   "bonne": 1,
+   "explication": "Le choix d'un statut est obligatoire."
+  },
+  {
+   "q": "À défaut de contrat de mariage, les époux sont soumis :",
+   "choix": [
+    "à la séparation de biens",
+    "à la communauté réduite aux acquêts",
+    "à la communauté universelle",
+    "au PACS"
+   ],
+   "bonne": 1,
+   "explication": "Régime légal en France."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Paul, entrepreneur individuel depuis 2023 (plomberie), ne peut plus payer son fournisseur (12 000 €). Le fournisseur veut saisir sa maison de famille (résidence principale) et son compte épargne personnel. Est-ce possible ?",
+   "corrige": "Depuis la loi du 14 février 2022, les créanciers professionnels n'ont pour gage que le patrimoine professionnel de l'EI (outils, stock, compte professionnel…). Le compte épargne personnel et la résidence principale sont dans le patrimoine personnel ; la résidence principale est de plus insaisissable de droit. Le fournisseur ne peut donc pas les saisir, sauf si Paul a renoncé à sa protection à son profit ou en cas de fraude ou de manquement grave."
+  },
+  {
+   "enonce": "Qualifie l'activité : a) Marie vend sur un site internet des bijoux qu'elle achète en gros, b) Jean répare des vélos dans son atelier avec 2 salariés, c) Inès est médecin généraliste.",
+   "corrige": "a) Commerçante : achat pour revendre à titre habituel. b) Artisan : activité de réparation, moins de 11 salariés (inscription comme artisan). c) Professionnelle libérale réglementée."
+  },
+  {
+   "enonce": "Léo, boulanger marié sans contrat, a acheté son fonds de commerce pendant le mariage. Est-ce un bien propre ou commun ? Quelle conséquence ?",
+   "corrige": "Sous le régime légal de la communauté réduite aux acquêts, les biens acquis pendant le mariage sont communs, sauf exceptions (biens reçus par donation ou succession, biens à caractère personnel). Le fonds acquis pendant le mariage est donc un bien commun : son épouse a des droits dessus, notamment en cas de divorce, et elle doit consentir à sa vente."
+  }
+ ]
+}

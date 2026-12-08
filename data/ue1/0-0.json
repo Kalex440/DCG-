@@ -1,0 +1,222 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "0-0",
+ "titre": "Méthode de l'épreuve et ressources",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "L'épreuve",
+    "definition": "Épreuve écrite composée de cas pratiques : on te présente la situation d'un client et tu dois résoudre ses problèmes juridiques en appliquant les règles de droit."
+   },
+   {
+    "terme": "Méthode du cas pratique",
+    "definition": "1) Faits utiles (qui, quoi, quand). 2) Problème juridique posé sous forme de question. 3) Règles de droit applicables (articles, principes, jurisprudence). 4) Application aux faits. 5) Conclusion qui répond à la question."
+   },
+   {
+    "terme": "Qualification juridique",
+    "definition": "Faire entrer les faits dans une catégorie juridique (contrat de vente, commerçant, bien immeuble…) pour savoir quelle règle s'applique."
+   },
+   {
+    "terme": "Problème juridique",
+    "definition": "Question de droit formulée de manière générale, sans les noms des personnes : « Un mineur peut-il conclure seul un contrat de vente ? »"
+   },
+   {
+    "terme": "Syllogisme",
+    "definition": "Majeure (la règle), mineure (les faits), conclusion. C'est la structure de chaque réponse."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Toujours : faits → problème → règle → application → conclusion.",
+   "Citer les articles du Code civil ou du Code de commerce quand tu les connais.",
+   "Une conclusion doit répondre clairement oui ou non, et dire ce que le client peut faire.",
+   "Ne jamais réciter le cours sans l'appliquer aux faits."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Quelle est la première étape d'un cas pratique ?",
+   "choix": [
+    "Citer les articles",
+    "Relever les faits utiles",
+    "Rédiger la conclusion",
+    "Donner son avis"
+   ],
+   "bonne": 1,
+   "explication": "Les faits déterminent la qualification et la règle applicable."
+  },
+  {
+   "q": "Le problème juridique doit être formulé :",
+   "choix": [
+    "avec les noms des parties",
+    "de façon générale et juridique",
+    "sous forme d'affirmation",
+    "en citant la conclusion"
+   ],
+   "bonne": 1,
+   "explication": "On remplace les noms par des catégories juridiques."
+  },
+  {
+   "q": "Le syllogisme juridique comprend :",
+   "choix": [
+    "majeure, mineure, conclusion",
+    "introduction, développement, conclusion",
+    "faits, avis, solution",
+    "thèse, antithèse, synthèse"
+   ],
+   "bonne": 0,
+   "explication": "Règle, faits, conclusion."
+  },
+  {
+   "q": "La « majeure » correspond :",
+   "choix": [
+    "aux faits",
+    "à la règle de droit",
+    "à la conclusion",
+    "à la problématique"
+   ],
+   "bonne": 1,
+   "explication": "C'est l'énoncé de la règle applicable."
+  },
+  {
+   "q": "Qualifier juridiquement, c'est :",
+   "choix": [
+    "résumer les faits",
+    "classer les faits dans une catégorie juridique",
+    "choisir un tribunal",
+    "calculer un préjudice"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : cet accord est un contrat de vente."
+  },
+  {
+   "q": "Une bonne conclusion :",
+   "choix": [
+    "reste vague",
+    "répond à la question et indique la solution pour le client",
+    "reprend la règle seulement",
+    "cite trois auteurs"
+   ],
+   "bonne": 1,
+   "explication": "Le correcteur attend une réponse claire."
+  },
+  {
+   "q": "Si plusieurs problèmes sont posés dans un même dossier, il faut :",
+   "choix": [
+    "les traiter ensemble",
+    "les traiter un par un avec un syllogisme chacun",
+    "n'en traiter qu'un",
+    "commencer par le plus facile sans le signaler"
+   ],
+   "bonne": 1,
+   "explication": "Chaque question a son raisonnement."
+  },
+  {
+   "q": "Citer l'article de loi sert à :",
+   "choix": [
+    "décorer la copie",
+    "fonder la règle de droit utilisée",
+    "remplacer l'application",
+    "allonger la réponse"
+   ],
+   "bonne": 1,
+   "explication": "La règle doit avoir une source."
+  },
+  {
+   "q": "Une jurisprudence est :",
+   "choix": [
+    "une loi",
+    "l'ensemble des décisions rendues par les juridictions",
+    "un contrat",
+    "un décret"
+   ],
+   "bonne": 1,
+   "explication": "Elle précise l'interprétation des textes."
+  },
+  {
+   "q": "Dans l'application, on doit :",
+   "choix": [
+    "répéter la règle",
+    "confronter chaque condition de la règle aux faits",
+    "raconter l'histoire",
+    "donner la solution sans justification"
+   ],
+   "bonne": 1,
+   "explication": "Condition par condition."
+  },
+  {
+   "q": "Un fait sans incidence juridique :",
+   "choix": [
+    "doit être développé",
+    "peut être laissé de côté",
+    "devient le problème juridique",
+    "remplace la règle"
+   ],
+   "bonne": 1,
+   "explication": "Seuls les faits utiles comptent."
+  },
+  {
+   "q": "Le Code civil régit principalement :",
+   "choix": [
+    "les crimes",
+    "les relations entre personnes privées",
+    "les impôts",
+    "l'organisation de l'État"
+   ],
+   "bonne": 1,
+   "explication": "Contrats, biens, personnes, responsabilité."
+  },
+  {
+   "q": "Le Code de commerce régit notamment :",
+   "choix": [
+    "le mariage",
+    "les commerçants et les actes de commerce",
+    "la procédure pénale",
+    "le droit du travail"
+   ],
+   "bonne": 1,
+   "explication": "Utile pour l'entrepreneur individuel."
+  },
+  {
+   "q": "Si la règle comporte une exception, il faut :",
+   "choix": [
+    "l'ignorer",
+    "vérifier si les faits entrent dans l'exception",
+    "l'appliquer toujours",
+    "la citer sans l'appliquer"
+   ],
+   "bonne": 1,
+   "explication": "Les exceptions changent souvent la solution."
+  },
+  {
+   "q": "Le temps doit être réparti :",
+   "choix": [
+    "selon le barème indiqué pour chaque dossier",
+    "au hasard",
+    "tout sur le premier dossier",
+    "en laissant la fin vide"
+   ],
+   "bonne": 0,
+   "explication": "Le barème indique le poids de chaque dossier."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Formule le problème juridique : « Léa, 16 ans, a acheté seule un scooter à 2 500 €. Ses parents veulent annuler la vente. »",
+   "corrige": "Un mineur non émancipé peut-il conclure seul un contrat de vente d'un montant important, et ce contrat peut-il être annulé ?"
+  },
+  {
+   "enonce": "Rédige le syllogisme de l'exercice précédent.",
+   "corrige": "Majeure : le mineur non émancipé est incapable d'exercice ; il peut seulement accomplir seul les actes courants autorisés par la loi ou l'usage (art. 1148 C. civ.). Les autres actes sont nuls (nullité relative) s'ils lui causent un préjudice. Mineure : Léa a 16 ans, n'est pas émancipée ; l'achat d'un scooter à 2 500 € n'est pas un acte courant. Conclusion : la vente peut être annulée à la demande de ses représentants légaux."
+  },
+  {
+   "enonce": "Relève les faits utiles : « M. Paul, boulanger à Saint-Paul depuis 10 ans, marié, père de deux enfants, aime le football, a acheté un four de 15 000 € qui tombe en panne au bout d'une semaine. »",
+   "corrige": "Faits utiles : M. Paul est un professionnel (boulanger, donc commerçant ou artisan), il a acheté un four de 15 000 € (contrat de vente), panne au bout d'une semaine (possible vice caché ou défaut de conformité). Inutiles : le football, les enfants ; le mariage ne compte que si la question porte sur ses biens."
+  }
+ ]
+}

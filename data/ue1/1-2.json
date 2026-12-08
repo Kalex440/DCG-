@@ -1,0 +1,230 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-2",
+ "titre": "Déterminer le mode de résolution adapté à un litige",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Ordre judiciaire",
+    "definition": "Juge les litiges entre personnes privées et les infractions. Civil : tribunal judiciaire (et ses chambres de proximité), tribunal de commerce, conseil de prud'hommes ; pénal : tribunal de police (contraventions), tribunal correctionnel (délits), cour criminelle départementale et cour d'assises (crimes). Appel : cour d'appel. Contrôle du droit : Cour de cassation."
+   },
+   {
+    "terme": "Ordre administratif",
+    "definition": "Juge les litiges avec l'administration : tribunal administratif, cour administrative d'appel, Conseil d'État."
+   },
+   {
+    "terme": "Compétences",
+    "definition": "Matérielle : quel type de tribunal selon la nature du litige. Territoriale : quel tribunal géographiquement (en principe celui du domicile du défendeur)."
+   },
+   {
+    "terme": "Magistrats",
+    "definition": "Professionnels (juges, procureurs) ou non professionnels : juges consulaires élus au tribunal de commerce, conseillers prud'homaux, jurés d'assises."
+   },
+   {
+    "terme": "Action en justice",
+    "definition": "Conditions de recevabilité : intérêt à agir, qualité à agir, capacité, et action engagée avant la prescription (droit commun : 5 ans, art. 2224 C. civ.)."
+   },
+   {
+    "terme": "Modes alternatifs",
+    "definition": "Conciliation et médiation (un tiers aide les parties à trouver un accord), transaction (contrat avec concessions réciproques, art. 2044 C. civ.), arbitrage (un arbitre privé rend une sentence qui s'impose)."
+   },
+   {
+    "terme": "Juridictions européennes",
+    "definition": "CEDH (Strasbourg) : respect de la Convention européenne des droits de l'homme. CJUE (Luxembourg) : interprétation et application du droit de l'Union, notamment par question préjudicielle."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Commerce entre commerçants → tribunal de commerce ; travail → prud'hommes ; administration → tribunal administratif.",
+   "Appel → cour d'appel ; la Cour de cassation juge le droit, pas les faits.",
+   "Recevabilité : intérêt, qualité, capacité, pas de prescription.",
+   "Arbitrage = décision obligatoire ; médiation/conciliation = accord des parties."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Un litige entre deux commerçants pour une facture impayée relève :",
+   "choix": [
+    "du tribunal judiciaire",
+    "du tribunal de commerce",
+    "des prud'hommes",
+    "du tribunal administratif"
+   ],
+   "bonne": 1,
+   "explication": "Litige commercial entre commerçants."
+  },
+  {
+   "q": "Un salarié contestant son licenciement saisit :",
+   "choix": [
+    "le tribunal de commerce",
+    "le conseil de prud'hommes",
+    "le tribunal de police",
+    "la cour d'assises"
+   ],
+   "bonne": 1,
+   "explication": "Litiges individuels du travail."
+  },
+  {
+   "q": "Un litige contre une commune pour un permis de construire relève :",
+   "choix": [
+    "du tribunal judiciaire",
+    "du tribunal administratif",
+    "du tribunal de commerce",
+    "de la CJUE"
+   ],
+   "bonne": 1,
+   "explication": "Ordre administratif."
+  },
+  {
+   "q": "Le tribunal correctionnel juge :",
+   "choix": [
+    "les contraventions",
+    "les délits",
+    "les crimes",
+    "les litiges commerciaux"
+   ],
+   "bonne": 1,
+   "explication": "Contraventions → police ; crimes → assises ou cour criminelle."
+  },
+  {
+   "q": "La Cour de cassation :",
+   "choix": [
+    "rejuge les faits",
+    "vérifie l'application du droit",
+    "juge en premier ressort",
+    "juge l'administration"
+   ],
+   "bonne": 1,
+   "explication": "Elle ne constitue pas un troisième degré de juridiction."
+  },
+  {
+   "q": "La plus haute juridiction de l'ordre administratif est :",
+   "choix": [
+    "la Cour de cassation",
+    "le Conseil d'État",
+    "le Conseil constitutionnel",
+    "la cour d'appel"
+   ],
+   "bonne": 1,
+   "explication": "Il est aussi conseiller du Gouvernement."
+  },
+  {
+   "q": "Les juges du tribunal de commerce sont :",
+   "choix": [
+    "des magistrats professionnels",
+    "des commerçants élus (juges consulaires)",
+    "des jurés tirés au sort",
+    "des avocats"
+   ],
+   "bonne": 1,
+   "explication": "Juges non professionnels."
+  },
+  {
+   "q": "La compétence territoriale désigne en principe le tribunal :",
+   "choix": [
+    "du domicile du demandeur",
+    "du domicile du défendeur",
+    "de Paris",
+    "choisi librement"
+   ],
+   "bonne": 1,
+   "explication": "Règle de principe, avec des exceptions."
+  },
+  {
+   "q": "Le délai de prescription de droit commun en matière civile est de :",
+   "choix": [
+    "1 an",
+    "2 ans",
+    "5 ans",
+    "30 ans"
+   ],
+   "bonne": 2,
+   "explication": "Article 2224 du Code civil."
+  },
+  {
+   "q": "Laquelle n'est PAS une condition de l'action en justice ?",
+   "choix": [
+    "Intérêt à agir",
+    "Qualité à agir",
+    "Capacité",
+    "Être représenté par un huissier"
+   ],
+   "bonne": 3,
+   "explication": "Les trois autres, plus l'absence de prescription."
+  },
+  {
+   "q": "La transaction est :",
+   "choix": [
+    "un jugement",
+    "un contrat par lequel les parties terminent un litige par des concessions réciproques",
+    "une décision d'arbitre",
+    "une sanction"
+   ],
+   "bonne": 1,
+   "explication": "Article 2044 du Code civil."
+  },
+  {
+   "q": "Dans l'arbitrage :",
+   "choix": [
+    "les parties trouvent seules un accord",
+    "un arbitre choisi par les parties rend une sentence qui s'impose",
+    "le juge public tranche",
+    "aucune décision n'est rendue"
+   ],
+   "bonne": 1,
+   "explication": "Justice privée, souvent plus rapide et confidentielle."
+  },
+  {
+   "q": "Dans la médiation :",
+   "choix": [
+    "le médiateur impose une solution",
+    "le médiateur aide les parties à trouver elles-mêmes un accord",
+    "le juge statue",
+    "l'accord est interdit"
+   ],
+   "bonne": 1,
+   "explication": "Le médiateur n'impose rien."
+  },
+  {
+   "q": "La CEDH veille au respect :",
+   "choix": [
+    "du droit de l'Union européenne",
+    "de la Convention européenne des droits de l'homme",
+    "de la Constitution française",
+    "du Code civil"
+   ],
+   "bonne": 1,
+   "explication": "Elle siège à Strasbourg."
+  },
+  {
+   "q": "La CJUE peut être saisie par un juge français par :",
+   "choix": [
+    "une QPC",
+    "une question préjudicielle",
+    "un appel",
+    "une transaction"
+   ],
+   "bonne": 1,
+   "explication": "Pour interpréter le droit de l'Union."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Indique la juridiction compétente : a) un vol simple, b) un client particulier qui réclame 8 000 € à un garagiste, c) un litige entre deux SARL, d) un agent contestant une sanction de sa mairie.",
+   "corrige": "a) Tribunal correctionnel (délit). b) Tribunal judiciaire (litige civil ; le garagiste est commerçant mais le client ne l'est pas, le particulier peut choisir le tribunal judiciaire). c) Tribunal de commerce. d) Tribunal administratif."
+  },
+  {
+   "enonce": "Un client veut agir contre un fournisseur pour une livraison défectueuse datant de 6 ans. Que lui conseilles-tu ?",
+   "corrige": "L'action est soumise en principe à la prescription de droit commun de 5 ans (art. 2224 C. civ.) à compter du jour où il a connu ou aurait dû connaître les faits. Si ce point de départ remonte à plus de 5 ans, l'action est prescrite et donc irrecevable, sauf interruption ou suspension de la prescription à vérifier."
+  },
+  {
+   "enonce": "Deux associés veulent régler un conflit vite et de façon confidentielle, avec une décision obligatoire. Quel mode conseiller ?",
+   "corrige": "L'arbitrage : un ou plusieurs arbitres choisis par les parties tranchent le litige par une sentence qui s'impose à elles. Il faut une clause compromissoire dans les statuts ou un compromis d'arbitrage. Si elles veulent garder la maîtrise de la solution, la médiation est une alternative, mais sans décision imposée."
+  }
+ ]
+}
