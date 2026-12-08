@@ -29,3 +29,7 @@ create policy "tentatives : ajout perso" on public.tentatives for insert with ch
 create policy "chapitres : lecture perso" on public.chapitres for select using (user_id = auth.uid());
 create policy "chapitres : ajout perso" on public.chapitres for insert with check (user_id = auth.uid());
 create policy "chapitres : maj perso" on public.chapitres for update using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+-- Accès par l'API pour les utilisateurs connectés uniquement (les règles ci-dessus limitent à leurs lignes).
+grant select, insert on public.tentatives to authenticated;
+grant select, insert, update on public.chapitres to authenticated;
