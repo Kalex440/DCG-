@@ -1,60 +1,65 @@
-// Connexion obligatoire par e-mail et mot de passe (Supabase Auth).
-// Sans configuration Supabase, le site fonctionne en local seul (utile pour les tests).
+// Écran de connexion (utilisateur + mot de passe) avant l'accès au site.
+// Les identifiants sont vérifiés par leur empreinte SHA-256 (CONFIG.empreinte).
+// En plus, si un compte Supabase existe avec <utilisateur>@kalex440.github.io et le même
+// mot de passe, la connexion Supabase est ouverte et les progrès sont synchronisés.
 import { h } from './dom.js';
 import { CONFIG } from './config.js';
 
 const CDN = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 const DEJA_CONNECTE = 'dcg.connecte';
-// Supabase identifie par e-mail : un identifiant simple devient <identifiant>@kalex440.github.io.
-export const versEmail = (identifiant) => {
-  const v = identifiant.trim().toLowerCase();
-  return v.includes('@') ? v : `${v}@kalex440.github.io`;
-};
 
 const lireFlag = () => { try { return localStorage.getItem(DEJA_CONNECTE) === '1'; } catch { return false; } };
 const ecrireFlag = (v) => { try { v ? localStorage.setItem(DEJA_CONNECTE, '1') : localStorage.removeItem(DEJA_CONNECTE); } catch { /* stockage bloqué */ } };
 
-// mode : 'local' (pas de Supabase configuré), 'connecte', 'deconnecte',
-// 'horsligne' (bibliothèque injoignable mais déjà connecté sur cet appareil), 'indisponible'.
+export const normaliser = (utilisateur) => utilisateur.toLowerCase().replace(/\s+/g, '');
+export const versEmail = (utilisateur) => `${normaliser(utilisateur)}@kalex440.github.io`;
+
+async function empreinte(texte) {
+  const octets = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(texte));
+  return [...new Uint8Array(octets)].map((o) => o.toString(16).padStart(2, '0')).join('');
+}
+
+// mode : 'connecte' (identifiants déjà validés sur cet appareil) ou 'deconnecte'.
+// client / session : Supabase, seulement si disponible et connecté.
 export async function initAuth() {
-  if (!CONFIG.supabaseUrl || !CONFIG.supabaseAnonKey) return { mode: 'local', client: null };
-  let client;
-  try {
-    const { createClient } = await import(CDN);
-    client = createClient(CONFIG.supabaseUrl, CONFIG.supabaseAnonKey);
-  } catch {
-    return { mode: lireFlag() ? 'horsligne' : 'indisponible', client: null };
+  let client = null, session = null;
+  if (CONFIG.supabaseUrl && CONFIG.supabaseAnonKey) {
+    try {
+      const { createClient } = await import(CDN);
+      client = createClient(CONFIG.supabaseUrl, CONFIG.supabaseAnonKey);
+      session = (await client.auth.getSession()).data.session;
+    } catch { client = null; }
   }
-  const session = (await client.auth.getSession()).data.session;
-  ecrireFlag(!!session);
-  return { mode: session ? 'connecte' : 'deconnecte', client, session };
+  return { mode: lireFlag() ? 'connecte' : 'deconnecte', client, session };
 }
 
 export function ecranConnexion(client) {
-  const email = h('input', { id: 'email', type: 'text', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', required: true });
+  const utilisateur = h('input', { id: 'utilisateur', type: 'text', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', required: true });
   const mdp = h('input', { id: 'mdp', type: 'password', autocomplete: 'current-password', required: true });
   const msg = h('p', { class: 'muted', 'aria-live': 'polite' });
   const bouton = h('button', { class: 'bouton', type: 'submit' }, 'Se connecter');
   return h('form', { class: 'carte connexion', onsubmit: async (e) => {
     e.preventDefault();
     bouton.disabled = true;
+    const ok = (await empreinte(`${normaliser(utilisateur.value)}:${mdp.value}`)) === CONFIG.empreinte;
+    if (!ok) { bouton.disabled = false; msg.textContent = 'Utilisateur ou mot de passe incorrect.'; return; }
     msg.textContent = 'Connexion…';
-    const { error } = await client.auth.signInWithPassword({ email: versEmail(email.value), password: mdp.value });
-    bouton.disabled = false;
-    if (error) { msg.textContent = 'Identifiant ou mot de passe incorrect.'; return; }
+    if (client) {
+      try { await client.auth.signInWithPassword({ email: versEmail(utilisateur.value), password: mdp.value }); } catch { /* synchronisation indisponible */ }
+    }
     ecrireFlag(true);
     location.reload();
   } },
   h('h1', {}, 'Révisions DCG'),
   h('p', { class: 'muted' }, 'Connecte-toi pour accéder à tes révisions.'),
-  h('label', { for: 'email' }, 'Identifiant'), email,
+  h('label', { for: 'utilisateur' }, 'Utilisateur'), utilisateur,
   h('label', { for: 'mdp' }, 'Mot de passe'), mdp,
   bouton, msg);
 }
 
 export async function deconnecter(client) {
   ecrireFlag(false);
-  if (client) await client.auth.signOut();
+  try { if (client) await client.auth.signOut(); } catch { /* rien */ }
   location.hash = '#/';
   location.reload();
 }

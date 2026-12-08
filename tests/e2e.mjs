@@ -36,7 +36,7 @@ export function createClient() {
     auth: {
       getSession: async () => ({ data: { session: JSON.parse(sessionStorage.getItem('faux') || 'null') } }),
       signInWithPassword: async ({ email, password }) => {
-        if (email === 'kalex440@kalex440.github.io' && password === 'bon-mdp') { const session = { user: { email } }; sessionStorage.setItem('faux', JSON.stringify(session)); return { data: { session }, error: null }; }
+        if (email === 'testeur@kalex440.github.io' && password === 'secret-test' && !window.__refus) { const session = { user: { email } }; sessionStorage.setItem('faux', JSON.stringify(session)); return { data: { session }, error: null }; }
         return { data: {}, error: { message: 'Invalid login credentials' } };
       },
       signOut: async () => { sessionStorage.removeItem('faux'); return ok; },
@@ -47,7 +47,13 @@ export function createClient() {
 async function page({ connecte = true } = {}) {
   const ctx = await navigateur.newContext({ viewport: { width: 375, height: 800 } });
   await ctx.route('**/@supabase/supabase-js@2/+esm', (r) => r.fulfill({ contentType: 'application/javascript', body: FAUX_SUPABASE }));
-  if (connecte) await ctx.addInitScript(() => { sessionStorage.setItem('faux', JSON.stringify({ user: { email: 'kendji@test.fr' } })); });
+  // Empreinte de test (testeur / secret-test) à la place de la vraie.
+  await ctx.route('**/js/config.js', async (r) => {
+    const reponse = await r.fetch();
+    const corps = (await reponse.text()).replace(/empreinte: '[0-9a-f]+'/, "empreinte: '4a49afe5d4a9a1adb4ee5808642c59c37487de83d01f0ae4842d91a6c2f31a48'");
+    await r.fulfill({ response: reponse, body: corps });
+  });
+  if (connecte) await ctx.addInitScript(() => { localStorage.setItem('dcg.connecte', '1'); sessionStorage.setItem('faux', JSON.stringify({ user: { email: 'testeur@kalex440.github.io' } })); });
   const p = await ctx.newPage();
   await p.clock.setFixedTime(new Date('2026-12-10T08:00:00'));
   const erreurs = [];
@@ -114,20 +120,32 @@ test('sans connexion : écran de connexion, accueil masqué', async () => {
 test('mauvais mot de passe : message d\'erreur', async () => {
   const p = await page({ connecte: false });
   await p.goto(BASE);
-  await p.getByLabel('Identifiant').fill('kalex440');
+  await p.getByLabel('Utilisateur').fill('Testeur');
   await p.getByLabel('Mot de passe').fill('faux');
   await p.getByRole('button', { name: 'Se connecter' }).click();
-  await p.getByText('Identifiant ou mot de passe incorrect').waitFor();
+  await p.getByText('Utilisateur ou mot de passe incorrect').waitFor();
   assert.equal(await p.getByText('Chapitre du jour').count(), 0);
 });
 
 test('bon mot de passe : accès à l\'accueil', async () => {
   const p = await page({ connecte: false });
   await p.goto(BASE);
-  await p.getByLabel('Identifiant').fill('kalex440');
-  await p.getByLabel('Mot de passe').fill('bon-mdp');
+  await p.getByLabel('Utilisateur').fill('Testeur');
+  await p.getByLabel('Mot de passe').fill('secret-test');
   await p.getByRole('button', { name: 'Se connecter' }).click();
   await p.getByText('Chapitre du jour').first().waitFor();
   await p.getByRole('button', { name: 'Déconnexion' }).waitFor();
+  assert.deepEqual(p.erreurs, []);
+});
+
+test('bons identifiants mais Supabase refuse : accès quand même, progrès en local', async () => {
+  const p = await page({ connecte: false });
+  await p.addInitScript(() => { window.__refus = true; });
+  await p.goto(BASE);
+  await p.getByLabel('Utilisateur').fill('testeur');
+  await p.getByLabel('Mot de passe').fill('secret-test');
+  await p.getByRole('button', { name: 'Se connecter' }).click();
+  await p.getByText('Chapitre du jour').first().waitFor();
+  await p.getByText('Progrès enregistrés sur cet appareil').waitFor();
   assert.deepEqual(p.erreurs, []);
 });

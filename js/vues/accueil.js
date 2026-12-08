@@ -39,5 +39,5 @@ export async function accueil({ store, auth }) {
       h('h2', {}, 'Révision'),
       h('p', {}, tentatives.length ? `${dues.length} question(s) prêtes, en commençant par tes erreurs.` : 'Fais d\'abord une séance pour débloquer la révision.'),
       tentatives.length ? h('a', { class: 'bouton secondaire', href: '#/revision' }, 'Lancer la révision') : null),
-    h('p', { class: 'muted' }, auth.mode === 'connecte' ? `Connecté : ${auth.session.user.email} · progrès synchronisés.` : 'Progrès enregistrés sur cet appareil.'));
+    h('p', { class: 'muted' }, auth.session ? 'Progrès synchronisés entre tes appareils.' : 'Progrès enregistrés sur cet appareil.'));
 }

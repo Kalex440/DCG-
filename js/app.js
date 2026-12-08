@@ -11,21 +11,16 @@ const app = document.getElementById('app');
 const nav = document.querySelector('header nav');
 const auth = await initAuth();
 
-if (auth.mode === 'deconnecte' || auth.mode === 'indisponible') {
+if (auth.mode === 'deconnecte') {
   nav.hidden = true;
-  app.replaceChildren(auth.mode === 'deconnecte'
-    ? ecranConnexion(auth.client)
-    : h('div', { class: 'alerte' }, 'Connexion impossible pour le moment : vérifie ta connexion internet puis recharge la page.'));
+  app.replaceChildren(ecranConnexion(auth.client));
 } else {
   demarrer();
 }
 
 function demarrer() {
-
-if (auth.mode === 'connecte') {
-  document.querySelector('header').append(h('button', { class: 'deconnexion', type: 'button', onclick: () => deconnecter(auth.client) }, 'Déconnexion'));
-}
-const store = creerStore({ client: auth.mode === 'connecte' ? auth.client : null, storage: localStorage });
+document.querySelector('header').append(h('button', { class: 'deconnexion', type: 'button', onclick: () => deconnecter(auth.client) }, 'Déconnexion'));
+const store = creerStore({ client: auth.session ? auth.client : null, storage: localStorage });
 const ctx = { store, auth };
 store.synchroniser();
 
