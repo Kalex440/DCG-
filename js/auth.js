@@ -5,6 +5,11 @@ import { CONFIG } from './config.js';
 
 const CDN = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 const DEJA_CONNECTE = 'dcg.connecte';
+// Supabase identifie par e-mail : un identifiant simple devient <identifiant>@kalex440.github.io.
+export const versEmail = (identifiant) => {
+  const v = identifiant.trim().toLowerCase();
+  return v.includes('@') ? v : `${v}@kalex440.github.io`;
+};
 
 const lireFlag = () => { try { return localStorage.getItem(DEJA_CONNECTE) === '1'; } catch { return false; } };
 const ecrireFlag = (v) => { try { v ? localStorage.setItem(DEJA_CONNECTE, '1') : localStorage.removeItem(DEJA_CONNECTE); } catch { /* stockage bloqué */ } };
@@ -26,7 +31,7 @@ export async function initAuth() {
 }
 
 export function ecranConnexion(client) {
-  const email = h('input', { id: 'email', type: 'email', autocomplete: 'username', required: true });
+  const email = h('input', { id: 'email', type: 'text', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', required: true });
   const mdp = h('input', { id: 'mdp', type: 'password', autocomplete: 'current-password', required: true });
   const msg = h('p', { class: 'muted', 'aria-live': 'polite' });
   const bouton = h('button', { class: 'bouton', type: 'submit' }, 'Se connecter');
@@ -34,15 +39,15 @@ export function ecranConnexion(client) {
     e.preventDefault();
     bouton.disabled = true;
     msg.textContent = 'Connexion…';
-    const { error } = await client.auth.signInWithPassword({ email: email.value.trim(), password: mdp.value });
+    const { error } = await client.auth.signInWithPassword({ email: versEmail(email.value), password: mdp.value });
     bouton.disabled = false;
-    if (error) { msg.textContent = 'E-mail ou mot de passe incorrect.'; return; }
+    if (error) { msg.textContent = 'Identifiant ou mot de passe incorrect.'; return; }
     ecrireFlag(true);
     location.reload();
   } },
   h('h1', {}, 'Révisions DCG'),
   h('p', { class: 'muted' }, 'Connecte-toi pour accéder à tes révisions.'),
-  h('label', { for: 'email' }, 'E-mail'), email,
+  h('label', { for: 'email' }, 'Identifiant'), email,
   h('label', { for: 'mdp' }, 'Mot de passe'), mdp,
   bouton, msg);
 }

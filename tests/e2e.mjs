@@ -36,7 +36,7 @@ export function createClient() {
     auth: {
       getSession: async () => ({ data: { session: JSON.parse(sessionStorage.getItem('faux') || 'null') } }),
       signInWithPassword: async ({ email, password }) => {
-        if (email === 'kendji@test.fr' && password === 'bon-mdp') { const session = { user: { email } }; sessionStorage.setItem('faux', JSON.stringify(session)); return { data: { session }, error: null }; }
+        if (email === 'kalex440@kalex440.github.io' && password === 'bon-mdp') { const session = { user: { email } }; sessionStorage.setItem('faux', JSON.stringify(session)); return { data: { session }, error: null }; }
         return { data: {}, error: { message: 'Invalid login credentials' } };
       },
       signOut: async () => { sessionStorage.removeItem('faux'); return ok; },
@@ -114,17 +114,17 @@ test('sans connexion : écran de connexion, accueil masqué', async () => {
 test('mauvais mot de passe : message d\'erreur', async () => {
   const p = await page({ connecte: false });
   await p.goto(BASE);
-  await p.getByLabel('E-mail').fill('kendji@test.fr');
+  await p.getByLabel('Identifiant').fill('kalex440');
   await p.getByLabel('Mot de passe').fill('faux');
   await p.getByRole('button', { name: 'Se connecter' }).click();
-  await p.getByText('E-mail ou mot de passe incorrect').waitFor();
+  await p.getByText('Identifiant ou mot de passe incorrect').waitFor();
   assert.equal(await p.getByText('Chapitre du jour').count(), 0);
 });
 
 test('bon mot de passe : accès à l\'accueil', async () => {
   const p = await page({ connecte: false });
   await p.goto(BASE);
-  await p.getByLabel('E-mail').fill('kendji@test.fr');
+  await p.getByLabel('Identifiant').fill('kalex440');
   await p.getByLabel('Mot de passe').fill('bon-mdp');
   await p.getByRole('button', { name: 'Se connecter' }).click();
   await p.getByText('Chapitre du jour').first().waitFor();
