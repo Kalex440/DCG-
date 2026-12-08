@@ -1,6 +1,6 @@
 // Composant QCM partagé par la séance et la révision.
-import { h } from '../dom.js?v=1796731115';
-import { melanger, noter } from '../quiz.js?v=1796731115';
+import { h } from '../dom.js?v=1796731133';
+import { melanger, noter } from '../quiz.js?v=1796731133';
 
 export function quiz(questions, { onReponse, onFin }) {
   const reponses = [];

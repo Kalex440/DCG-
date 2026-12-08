@@ -1,13 +1,13 @@
-import { h } from './dom.js?v=1796731115';
-import { creerStore } from './store.js?v=1796731115';
-import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796731115';
-import { accueil } from './vues/accueil.js?v=1796731115';
-import { seance } from './vues/seance.js?v=1796731115';
-import { revision } from './vues/revision.js?v=1796731115';
-import { progression } from './vues/progression.js?v=1796731115';
-import { drive } from './vues/drive.js?v=1796731115';
-import { cours } from './vues/cours.js?v=1796731115';
-import { badges } from './vues/badges.js?v=1796731115';
+import { h } from './dom.js?v=1796731133';
+import { creerStore } from './store.js?v=1796731133';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796731133';
+import { accueil } from './vues/accueil.js?v=1796731133';
+import { seance } from './vues/seance.js?v=1796731133';
+import { revision } from './vues/revision.js?v=1796731133';
+import { progression } from './vues/progression.js?v=1796731133';
+import { drive } from './vues/drive.js?v=1796731133';
+import { cours } from './vues/cours.js?v=1796731133';
+import { badges } from './vues/badges.js?v=1796731133';
 
 const app = document.getElementById('app');
 const auth = await initAuth();
