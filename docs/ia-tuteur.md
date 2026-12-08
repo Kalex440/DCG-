@@ -13,9 +13,9 @@ Réponses en français, tutoiement, niveau DCG, courtes (moins de 200 mots), san
 
 ## Architecture
 
-Site (navigateur) → **Supabase Edge Function `tuteur`** (garde la clé API secrète) → **API Claude** (modèle `claude-haiku-5-5`, petit et peu coûteux).
+Site (navigateur) → **Supabase Edge Function `tuteur`** (garde la clé API secrète) → **API Google Gemini, offre gratuite** (modèle `gemini-flash-latest`, modifiable par le secret `GEMINI_MODELE`). Choix de Kendji le 08/12 : gratuit plutôt que l'API Claude payante. Sur l'offre gratuite, Google peut utiliser les contenus envoyés pour entraîner ses modèles : ne rien envoyer de personnel.
 
-- La clé API n'apparaît jamais dans le dépôt : elle est stockée comme secret Supabase (`ANTHROPIC_API_KEY`).
+- La clé API n'apparaît jamais dans le dépôt : elle est stockée comme secret Supabase (`GEMINI_API_KEY`).
 - La fonction n'accepte que les utilisateurs connectés à Supabase (JWT vérifié). Le compte Supabase `kalex420@kalex440.github.io` doit exister avec le même mot de passe que l'écran de connexion du site (voir `js/auth.js` : la connexion Supabase est tentée automatiquement).
 - Si l'utilisateur n'a pas de session Supabase, les boutons IA affichent : « Connecte la synchronisation pour utiliser le tuteur IA ».
 
@@ -24,7 +24,7 @@ Site (navigateur) → **Supabase Edge Function `tuteur`** (garde la clé API sec
 - Entrée JSON : `{ mode: "explique" | "feynman", chapitre: { ue, id, titre, fiche }, question?: { q, choix, bonne, choisie, explication }, notion?: string, texte?: string }`.
 - Vérifier : utilisateur authentifié ; `mode` valide ; `texte` ≤ 2 000 caractères ; refuser sinon (400/401).
 - Limite d'usage : au plus 30 appels par jour et par utilisateur (table `usage_ia(user_id, jour, nb)` avec RLS ; incrément dans la fonction ; 429 au-delà).
-- Appel à l'API Messages d'Anthropic (`max_tokens` 500), avec un prompt système qui fixe le rôle (tuteur DCG), la langue, la longueur, et l'interdiction d'inventer des références. Pour le mode Feynman, demander une sortie JSON `{ juste: string[], manque: string[], faux: string[], note: 0-5, correction: string }`.
+- Appel à l'API Gemini `generateContent` (`maxOutputTokens` 2048, JSON imposé en mode Feynman), avec un prompt système qui fixe le rôle (tuteur DCG), la langue, la longueur, et l'interdiction d'inventer des références. Pour le mode Feynman, demander une sortie JSON `{ juste: string[], manque: string[], faux: string[], note: 0-5, correction: string }`.
 - Renvoyer `{ texte }` (explique) ou l'objet JSON (feynman). En cas d'erreur de l'API : message clair, jamais la clé ni la réponse brute.
 - CORS : autoriser uniquement `https://kalex440.github.io`.
 
@@ -43,7 +43,7 @@ Site (navigateur) → **Supabase Edge Function `tuteur`** (garde la clé API sec
 
 ## À faire par Kendji (guidé pas à pas)
 
-1. Créer un compte sur console.anthropic.com, ajouter un moyen de paiement, fixer un **plafond de dépense mensuel** (par exemple 5 €), créer une clé API.
+1. Sur aistudio.google.com (compte Google), « Get API key » › « Create API key » : gratuit, sans carte bancaire.
 2. Dans Supabase : créer l'utilisateur `kalex420@kalex440.github.io` (Auto Confirm) avec le même mot de passe que le site.
-3. Dans Supabase : ajouter le secret `ANTHROPIC_API_KEY` (Edge Functions › Secrets), puis déployer la fonction `tuteur` (éditeur en ligne de Supabase, en collant le code fourni) et exécuter le SQL de la table `usage_ia`.
+3. Dans Supabase : ajouter le secret `GEMINI_API_KEY` (Edge Functions › Secrets), puis déployer la fonction `tuteur` (éditeur en ligne de Supabase, en collant le code fourni) et exécuter le SQL de la table `usage_ia`.
 4. Se déconnecter puis se reconnecter sur le site pour ouvrir la session Supabase, et tester les deux boutons.

@@ -1,9 +1,9 @@
-// Fonction Supabase « tuteur » : relaie les demandes du site vers l'API Claude.
-// La clé API est lue dans le secret ANTHROPIC_API_KEY ; elle n'est jamais envoyée au navigateur.
+// Fonction Supabase « tuteur » : relaie les demandes du site vers l'API Google Gemini (offre gratuite).
+// La clé API est lue dans le secret GEMINI_API_KEY ; elle n'est jamais envoyée au navigateur.
+// Modèle : secret facultatif GEMINI_MODELE (par défaut « gemini-flash-latest », alias du dernier modèle Flash).
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const ORIGINE = 'https://kalex440.github.io';
-const MODELE = 'claude-haiku-5-5';
 const LIMITE_JOUR = 30;
 const cors = {
   'Access-Control-Allow-Origin': ORIGINE,
@@ -53,15 +53,23 @@ Deno.serve(async (req) => {
   if (errQuota) return repondre({ erreur: 'Quota indisponible' }, 500);
   if (nb > LIMITE_JOUR) return repondre({ erreur: 'Limite quotidienne atteinte' }, 429);
 
-  const cle = Deno.env.get('ANTHROPIC_API_KEY');
+  const cle = Deno.env.get('GEMINI_API_KEY');
   if (!cle) return repondre({ erreur: 'Clé API absente' }, 500);
-  const r = await fetch('https://api.anthropic.com/v1/messages', {
+  const modele = Deno.env.get('GEMINI_MODELE') || 'gemini-flash-latest';
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modele}:generateContent`, {
     method: 'POST',
-    headers: { 'x-api-key': cle, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-    body: JSON.stringify({ model: MODELE, max_tokens: 600, system: SYSTEME, messages: [{ role: 'user', content: contenu }] }),
+    headers: { 'x-goog-api-key': cle, 'content-type': 'application/json' },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: SYSTEME }] },
+      contents: [{ role: 'user', parts: [{ text: contenu }] }],
+      generationConfig: { maxOutputTokens: 2048, ...(corps.mode === 'feynman' ? { responseMimeType: 'application/json' } : {}) },
+    }),
   });
+  if (r.status === 429) return repondre({ erreur: 'Limite gratuite de Gemini atteinte, réessaie dans une minute' }, 429);
   if (!r.ok) return repondre({ erreur: 'Le tuteur est indisponible' }, 502);
-  const texte: string = (await r.json())?.content?.find((b: any) => b.type === 'text')?.text ?? '';
+  const parts = (await r.json())?.candidates?.[0]?.content?.parts ?? [];
+  const texte: string = parts.filter((p: any) => typeof p.text === 'string' && !p.thought).map((p: any) => p.text).join('');
+  if (!texte) return repondre({ erreur: 'Réponse vide' }, 502);
 
   if (corps.mode === 'explique') return repondre({ texte: texte.trim() });
   try {
