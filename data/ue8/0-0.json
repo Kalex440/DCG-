@@ -1,0 +1,218 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "0-0",
+ "titre": "Méthode de l'épreuve et ressources",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "L'épreuve",
+    "definition": "Épreuve écrite à partir d'un dossier d'entreprise : questions d'analyse du SI, exercices de base de données (schéma relationnel, requêtes SQL), de tableur (formules, audit, VBA) et de processus (BPMN)."
+   },
+   {
+    "terme": "Répondre à une question d'analyse",
+    "definition": "Partir de la situation de l'entreprise, nommer la notion du cours, justifier avec un élément du dossier, conclure par une recommandation."
+   },
+   {
+    "terme": "Exercices techniques",
+    "definition": "SQL : écrire des requêtes exactes (noms de tables et champs du schéma fourni). Tableur : écrire les formules complètes, avec les bonnes références absolues ou relatives. BPMN : respecter les symboles."
+   },
+   {
+    "terme": "Vérification",
+    "definition": "Relire chaque requête en la « jouant » mentalement sur quelques lignes ; tester une formule sur un cas simple."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Toujours relier la réponse au contexte de l'entreprise.",
+   "SQL et formules : syntaxe exacte, noms du schéma fourni.",
+   "Gérer le temps selon le barème de chaque dossier.",
+   "S'entraîner sur un vrai tableur et un vrai SGBD."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Dans une question d'analyse, il faut d'abord :",
+   "choix": [
+    "réciter le cours",
+    "identifier la notion du cours en lien avec la situation",
+    "écrire du SQL",
+    "dessiner un BPMN"
+   ],
+   "bonne": 1,
+   "explication": "Puis justifier avec le dossier."
+  },
+  {
+   "q": "Une bonne réponse d'analyse s'appuie sur :",
+   "choix": [
+    "des généralités",
+    "des éléments précis du dossier",
+    "des opinions personnelles",
+    "des chiffres inventés"
+   ],
+   "bonne": 1,
+   "explication": "Le correcteur attend un lien avec le cas."
+  },
+  {
+   "q": "Dans une requête SQL, les noms de tables et de champs doivent :",
+   "choix": [
+    "être inventés",
+    "reprendre exactement ceux du schéma fourni",
+    "être en majuscules uniquement",
+    "être traduits en anglais"
+   ],
+   "bonne": 1,
+   "explication": "Sinon la requête ne fonctionnerait pas."
+  },
+  {
+   "q": "Pour vérifier une requête SQL, on peut :",
+   "choix": [
+    "la recopier deux fois",
+    "la dérouler mentalement sur quelques lignes de données",
+    "la mettre en commentaire",
+    "enlever les conditions"
+   ],
+   "bonne": 1,
+   "explication": "On vérifie le résultat attendu."
+  },
+  {
+   "q": "Dans une formule de tableur, le symbole $ sert à :",
+   "choix": [
+    "afficher en euros",
+    "figer une référence (référence absolue)",
+    "commenter",
+    "diviser"
+   ],
+   "bonne": 1,
+   "explication": "$A$1 reste fixe quand on recopie."
+  },
+  {
+   "q": "Un diagramme BPMN représente :",
+   "choix": [
+    "une base de données",
+    "un processus",
+    "un réseau",
+    "un budget"
+   ],
+   "bonne": 1,
+   "explication": "Business Process Model and Notation."
+  },
+  {
+   "q": "Quand une question demande une recommandation, il faut :",
+   "choix": [
+    "rester neutre",
+    "proposer une solution argumentée et adaptée",
+    "lister toutes les solutions sans choisir",
+    "reformuler la question"
+   ],
+   "bonne": 1,
+   "explication": "On choisit et on justifie."
+  },
+  {
+   "q": "Une réponse trop longue mais hors sujet :",
+   "choix": [
+    "rapporte des points",
+    "fait perdre du temps sans rapporter de points",
+    "est toujours valorisée",
+    "est obligatoire"
+   ],
+   "bonne": 1,
+   "explication": "Il faut cibler."
+  },
+  {
+   "q": "Le barème indiqué pour chaque dossier sert à :",
+   "choix": [
+    "décorer",
+    "répartir son temps",
+    "calculer la moyenne",
+    "choisir son ordre de lecture"
+   ],
+   "bonne": 1,
+   "explication": "Plus de points = plus de temps."
+  },
+  {
+   "q": "Pour un exercice VBA, il faut :",
+   "choix": [
+    "écrire du SQL",
+    "respecter la syntaxe (Sub… End Sub, If… End If, For… Next)",
+    "dessiner un schéma",
+    "utiliser des formules uniquement"
+   ],
+   "bonne": 1,
+   "explication": "La syntaxe compte."
+  },
+  {
+   "q": "Le SI d'une organisation comprend :",
+   "choix": [
+    "seulement des ordinateurs",
+    "des ressources matérielles, logicielles, des données, des procédures et des personnes",
+    "seulement des logiciels",
+    "seulement Internet"
+   ],
+   "bonne": 1,
+   "explication": "C'est plus large que l'informatique."
+  },
+  {
+   "q": "Une notion vue en cours et absente du dossier :",
+   "choix": [
+    "doit être développée longuement",
+    "ne doit être mobilisée que si elle répond à la question",
+    "est interdite",
+    "est toujours notée"
+   ],
+   "bonne": 1,
+   "explication": "Rester pertinent."
+  },
+  {
+   "q": "Le meilleur entraînement pour le SQL est :",
+   "choix": [
+    "la lecture seule du cours",
+    "écrire et exécuter des requêtes sur une vraie base",
+    "apprendre par cœur des exemples",
+    "regarder des vidéos uniquement"
+   ],
+   "bonne": 1,
+   "explication": "La pratique fixe la syntaxe."
+  },
+  {
+   "q": "Avant de répondre à un dossier, il est utile de :",
+   "choix": [
+    "lire toutes les questions et annexes",
+    "commencer à écrire immédiatement",
+    "sauter les annexes",
+    "lire seulement la première question"
+   ],
+   "bonne": 0,
+   "explication": "Les annexes contiennent les données utiles."
+  },
+  {
+   "q": "Une annexe de schéma relationnel sert à :",
+   "choix": [
+    "rien",
+    "connaître les tables, clés et champs pour écrire les requêtes",
+    "dessiner le BPMN",
+    "calculer la TVA"
+   ],
+   "bonne": 1,
+   "explication": "Elle est indispensable au SQL."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une PME de 20 salariés utilise des fichiers Excel envoyés par mail entre services. Les données sont souvent en double et pas à jour. Formule deux critiques avec les critères de qualité de l'information.",
+   "corrige": "1) Actualité : les fichiers envoyés par mail ne sont pas mis à jour en même temps, chacun travaille sur une version différente. 2) Exactitude / fiabilité : les doublons et les saisies multiples créent des erreurs. On pourrait aussi citer l'accessibilité (données dispersées). Recommandation : centraliser les données dans une base unique ou un PGI."
+  },
+  {
+   "enonce": "Rédige le plan de réponse à : « Faut-il externaliser l'hébergement du SI de l'entreprise ? »",
+   "corrige": "1) Situation de l'entreprise (taille, compétences internes, budget). 2) Avantages de l'externalisation (coûts variables, expertise, disponibilité). 3) Risques (dépendance, confidentialité, localisation des données, réversibilité). 4) Recommandation argumentée avec les points à prévoir dans le contrat (niveau de service, sécurité, réversibilité)."
+  },
+  {
+   "enonce": "Écris la requête SQL qui affiche le nom de tous les clients de Saint-Pierre, à partir de la table CLIENT(numClient, nom, ville).",
+   "corrige": "SELECT nom FROM CLIENT WHERE ville = 'Saint-Pierre';"
+  }
+ ]
+}

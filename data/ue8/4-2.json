@@ -1,0 +1,227 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "4-2",
+ "titre": "Garantir la sécurité du SI et des échanges",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Critères de sécurité",
+    "definition": "Disponibilité (accessible quand il faut), intégrité (non altérée), confidentialité (accessible aux seules personnes autorisées), traçabilité, imputabilité et non-répudiation (on ne peut nier une action), authenticité (identité garantie)."
+   },
+   {
+    "terme": "Risque, menace, vulnérabilité",
+    "definition": "Menace : ce qui peut porter atteinte (pirate, panne, incendie). Vulnérabilité : faiblesse exploitable (logiciel non mis à jour, mot de passe faible). Risque = probabilité qu'une menace exploite une vulnérabilité × gravité de l'impact."
+   },
+   {
+    "terme": "Menaces courantes",
+    "definition": "Hameçonnage (phishing), rançongiciel, virus et logiciels malveillants, déni de service, ingénierie sociale, fraude au président, erreurs humaines."
+   },
+   {
+    "terme": "Signature électronique et certificat",
+    "definition": "La signature électronique garantit l'identité du signataire et l'intégrité du document. Elle repose sur un certificat numérique délivré par une autorité de certification et sur le chiffrement asymétrique (clé privée pour signer, clé publique pour vérifier)."
+   },
+   {
+    "terme": "Sauvegarde et restauration",
+    "definition": "Règle 3-2-1 : 3 copies des données, sur 2 supports différents, dont 1 hors site (ou hors ligne). Tester régulièrement la restauration. Plan de continuité et de reprise d'activité."
+   },
+   {
+    "terme": "Facteur humain et responsabilités",
+    "definition": "Sensibilisation, charte informatique, mots de passe robustes, double authentification. La direction est responsable de la politique de sécurité, le RSSI la pilote, chaque utilisateur l'applique, le prestataire selon son contrat."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "DIC + traçabilité/preuve : disponibilité, intégrité, confidentialité.",
+   "Risque = menace × vulnérabilité × impact.",
+   "Signature électronique : clé privée signe, clé publique vérifie.",
+   "Sauvegarde 3-2-1 et tests de restauration.",
+   "Le facteur humain est la première faille."
+  ]
+ },
+ "questions": [
+  {
+   "q": "La confidentialité garantit que l'information :",
+   "choix": [
+    "est toujours disponible",
+    "n'est accessible qu'aux personnes autorisées",
+    "n'est pas modifiée",
+    "est signée"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : chiffrement, droits d'accès."
+  },
+  {
+   "q": "L'intégrité garantit que l'information :",
+   "choix": [
+    "est accessible",
+    "n'a pas été altérée",
+    "est publique",
+    "est sauvegardée"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : empreinte numérique (hash)."
+  },
+  {
+   "q": "Un serveur en panne pendant 2 jours porte atteinte à :",
+   "choix": [
+    "la confidentialité",
+    "la disponibilité",
+    "l'intégrité",
+    "l'authenticité"
+   ],
+   "bonne": 1,
+   "explication": "Le service n'est plus accessible."
+  },
+  {
+   "q": "La non-répudiation permet :",
+   "choix": [
+    "de nier avoir envoyé un message",
+    "d'empêcher l'auteur de nier une action",
+    "de supprimer les traces",
+    "de chiffrer"
+   ],
+   "bonne": 1,
+   "explication": "Grâce à la signature électronique."
+  },
+  {
+   "q": "Un logiciel non mis à jour est :",
+   "choix": [
+    "une menace",
+    "une vulnérabilité",
+    "un risque nul",
+    "une sauvegarde"
+   ],
+   "bonne": 1,
+   "explication": "Faiblesse exploitable."
+  },
+  {
+   "q": "Le phishing (hameçonnage) consiste à :",
+   "choix": [
+    "saturer un serveur",
+    "tromper l'utilisateur pour qu'il donne ses identifiants ou clique sur un lien piégé",
+    "chiffrer les fichiers contre rançon",
+    "couper le courant"
+   ],
+   "bonne": 1,
+   "explication": "Faux mail, faux site."
+  },
+  {
+   "q": "Un rançongiciel :",
+   "choix": [
+    "chiffre les données et exige une rançon",
+    "améliore la sécurité",
+    "sauvegarde les données",
+    "est un antivirus"
+   ],
+   "bonne": 0,
+   "explication": "Les sauvegardes hors ligne sont la meilleure parade."
+  },
+  {
+   "q": "Pour signer électroniquement, on utilise :",
+   "choix": [
+    "sa clé publique",
+    "sa clé privée",
+    "le mot de passe du destinataire",
+    "une adresse IP"
+   ],
+   "bonne": 1,
+   "explication": "Le destinataire vérifie avec la clé publique."
+  },
+  {
+   "q": "Un certificat numérique est délivré par :",
+   "choix": [
+    "l'utilisateur lui-même",
+    "une autorité de certification",
+    "la CNIL",
+    "le fournisseur d'accès"
+   ],
+   "bonne": 1,
+   "explication": "Il lie une identité à une clé publique."
+  },
+  {
+   "q": "La règle de sauvegarde 3-2-1 signifie :",
+   "choix": [
+    "3 copies, 2 supports, 1 hors site",
+    "3 sauvegardes par jour",
+    "3 mots de passe",
+    "3 serveurs, 2 réseaux, 1 pare-feu"
+   ],
+   "bonne": 0,
+   "explication": "Protège aussi contre l'incendie et les rançongiciels."
+  },
+  {
+   "q": "Tester la restauration des sauvegardes est :",
+   "choix": [
+    "inutile",
+    "indispensable pour vérifier qu'elles fonctionnent",
+    "interdit",
+    "réservé aux banques"
+   ],
+   "bonne": 1,
+   "explication": "Une sauvegarde non testée est incertaine."
+  },
+  {
+   "q": "La double authentification consiste à :",
+   "choix": [
+    "saisir deux fois le mot de passe",
+    "combiner deux facteurs (mot de passe + code reçu ou application)",
+    "avoir deux comptes",
+    "utiliser deux ordinateurs"
+   ],
+   "bonne": 1,
+   "explication": "Renforce l'authenticité."
+  },
+  {
+   "q": "La fraude au président repose sur :",
+   "choix": [
+    "une faille matérielle",
+    "l'ingénierie sociale (usurper l'identité d'un dirigeant pour obtenir un virement)",
+    "un virus",
+    "une coupure réseau"
+   ],
+   "bonne": 1,
+   "explication": "Facteur humain."
+  },
+  {
+   "q": "Une charte informatique sert à :",
+   "choix": [
+    "fixer les règles d'utilisation du SI par les salariés",
+    "calculer la paie",
+    "remplacer l'antivirus",
+    "signer les contrats"
+   ],
+   "bonne": 0,
+   "explication": "Annexée au règlement intérieur."
+  },
+  {
+   "q": "Le risque se mesure en combinant :",
+   "choix": [
+    "la couleur et la taille",
+    "la probabilité de survenance et la gravité de l'impact",
+    "le prix du matériel",
+    "le nombre de salariés"
+   ],
+   "bonne": 1,
+   "explication": "Pour prioriser les mesures."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Pour chaque incident, indique le critère de sécurité touché : a) un salarié consulte les salaires de ses collègues, b) une facture est modifiée par un pirate, c) le site de vente est inaccessible une journée, d) un client nie avoir passé une commande.",
+   "corrige": "a) Confidentialité. b) Intégrité. c) Disponibilité. d) Non-répudiation / imputabilité (preuve)."
+  },
+  {
+   "enonce": "Une comptable reçoit un mail urgent du « PDG » demandant un virement de 40 000 € vers un compte étranger. Que doit-elle faire ? Quelles mesures préventives ?",
+   "corrige": "Ne pas exécuter : vérifier par un autre canal (appel au PDG à son numéro habituel), alerter le RSSI. C'est une tentative de fraude au président. Prévention : procédure de double validation des virements inhabituels, sensibilisation régulière, vérification des changements de RIB, filtrage des mails."
+  },
+  {
+   "enonce": "Propose une politique de sauvegarde pour un cabinet comptable de 10 personnes.",
+   "corrige": "Sauvegarde automatique quotidienne des données (incrémentale) et complète hebdomadaire ; règle 3-2-1 : copie sur le serveur, copie sur un disque externe déconnecté, copie chiffrée dans un cloud situé dans l'UE ; tests de restauration mensuels ; conservation de plusieurs versions (contre les rançongiciels) ; procédure écrite et responsable désigné."
+  }
+ ]
+}

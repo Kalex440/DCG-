@@ -1,0 +1,231 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-3",
+ "titre": "Comprendre l'infrastructure technique du SI",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Composants matériels",
+    "definition": "Poste de travail, serveur, unités de stockage, périphériques ; matériels réseau : commutateur (switch, relie les postes d'un réseau local), routeur (relie des réseaux entre eux), point d'accès Wi-Fi, pare-feu."
+   },
+   {
+    "terme": "Système d'exploitation",
+    "definition": "Logiciel de base qui gère le matériel et permet d'exécuter les applications (Windows, Linux, macOS, Android)."
+   },
+   {
+    "terme": "Protocoles",
+    "definition": "Règles communes de communication : TCP/IP (transport et adressage), HTTP/HTTPS (web, HTTPS chiffré), DNS (traduit un nom de domaine en adresse IP), SMTP/IMAP (messagerie), FTP/SFTP (transfert de fichiers)."
+   },
+   {
+    "terme": "Internet, intranet, extranet",
+    "definition": "Internet : réseau public mondial. Intranet : réseau privé interne à l'organisation. Extranet : partie de l'intranet ouverte à des partenaires autorisés (clients, fournisseurs)."
+   },
+   {
+    "terme": "Architecture client/serveur",
+    "definition": "Le client (navigateur, application) envoie des requêtes ; le serveur traite et renvoie les réponses. Variante à trois niveaux : poste client, serveur d'application, serveur de base de données."
+   },
+   {
+    "terme": "Virtualisation",
+    "definition": "Faire fonctionner plusieurs machines virtuelles sur un même serveur physique : économies de matériel et d'énergie, souplesse."
+   },
+   {
+    "terme": "Modalités d'accès",
+    "definition": "Filaire (Ethernet, fibre), sans fil (Wi-Fi, 4G/5G), accès distant sécurisé par VPN (tunnel chiffré)."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Switch = réseau local ; routeur = entre réseaux.",
+   "DNS : nom de domaine → adresse IP.",
+   "HTTPS = HTTP chiffré.",
+   "Extranet = intranet ouvert aux partenaires.",
+   "VPN : accès distant chiffré."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le routeur sert à :",
+   "choix": [
+    "relier des réseaux entre eux",
+    "imprimer",
+    "stocker des fichiers",
+    "exécuter des applications"
+   ],
+   "bonne": 0,
+   "explication": "Ex. : relier le réseau local à Internet."
+  },
+  {
+   "q": "Le commutateur (switch) sert à :",
+   "choix": [
+    "relier les équipements d'un même réseau local",
+    "chiffrer les mails",
+    "traduire les noms de domaine",
+    "sauvegarder"
+   ],
+   "bonne": 0,
+   "explication": "Il dirige les trames vers le bon poste."
+  },
+  {
+   "q": "Le DNS permet :",
+   "choix": [
+    "de chiffrer les échanges",
+    "de traduire un nom de domaine en adresse IP",
+    "d'envoyer des mails",
+    "de partager une imprimante"
+   ],
+   "bonne": 1,
+   "explication": "Annuaire d'Internet."
+  },
+  {
+   "q": "HTTPS se distingue de HTTP car :",
+   "choix": [
+    "il est plus lent",
+    "les échanges sont chiffrés",
+    "il ne fonctionne qu'en intranet",
+    "il sert aux mails"
+   ],
+   "bonne": 1,
+   "explication": "Cadenas dans le navigateur."
+  },
+  {
+   "q": "Un intranet est :",
+   "choix": [
+    "le réseau public mondial",
+    "un réseau privé interne à l'organisation",
+    "un réseau ouvert à tous les clients",
+    "un câble"
+   ],
+   "bonne": 1,
+   "explication": "Accessible aux seuls salariés."
+  },
+  {
+   "q": "Un extranet est :",
+   "choix": [
+    "un réseau interne fermé",
+    "une partie du SI ouverte à des partenaires autorisés",
+    "Internet",
+    "un antivirus"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : portail fournisseurs."
+  },
+  {
+   "q": "Dans l'architecture client/serveur, le serveur :",
+   "choix": [
+    "envoie les requêtes",
+    "traite les requêtes et renvoie les réponses",
+    "affiche les pages uniquement",
+    "est toujours un ordinateur portable"
+   ],
+   "bonne": 1,
+   "explication": "Le client demande, le serveur répond."
+  },
+  {
+   "q": "Un système d'exploitation :",
+   "choix": [
+    "est une application de comptabilité",
+    "gère le matériel et permet d'exécuter les applications",
+    "est un réseau",
+    "est un protocole"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : Linux, Windows."
+  },
+  {
+   "q": "La virtualisation permet :",
+   "choix": [
+    "de faire fonctionner plusieurs machines virtuelles sur un serveur physique",
+    "de supprimer les serveurs",
+    "de remplacer le réseau",
+    "de chiffrer les données"
+   ],
+   "bonne": 0,
+   "explication": "Économies et souplesse."
+  },
+  {
+   "q": "Un VPN sert à :",
+   "choix": [
+    "accélérer l'imprimante",
+    "accéder à distance au réseau de l'entreprise de façon chiffrée",
+    "nommer les domaines",
+    "gérer la paie"
+   ],
+   "bonne": 1,
+   "explication": "Tunnel sécurisé."
+  },
+  {
+   "q": "Le protocole utilisé pour envoyer des mails est :",
+   "choix": [
+    "SMTP",
+    "DNS",
+    "HTTP",
+    "FTP"
+   ],
+   "bonne": 0,
+   "explication": "IMAP sert à les consulter."
+  },
+  {
+   "q": "TCP/IP est :",
+   "choix": [
+    "un logiciel de bureautique",
+    "la famille de protocoles de base d'Internet",
+    "un système d'exploitation",
+    "un matériel"
+   ],
+   "bonne": 1,
+   "explication": "Adressage et transport."
+  },
+  {
+   "q": "Un pare-feu :",
+   "choix": [
+    "filtre les flux réseau selon des règles",
+    "imprime les documents",
+    "stocke les bases de données",
+    "remplace le routeur"
+   ],
+   "bonne": 0,
+   "explication": "Il protège le réseau."
+  },
+  {
+   "q": "Une adresse IP identifie :",
+   "choix": [
+    "un utilisateur par son nom",
+    "un équipement sur un réseau",
+    "un fichier",
+    "un logiciel"
+   ],
+   "bonne": 1,
+   "explication": "IPv4 ou IPv6."
+  },
+  {
+   "q": "Une architecture à trois niveaux sépare :",
+   "choix": [
+    "client, serveur d'application, serveur de base de données",
+    "clavier, écran, souris",
+    "internet, intranet, extranet",
+    "Wi-Fi, 4G, fibre"
+   ],
+   "bonne": 0,
+   "explication": "Meilleure répartition des rôles."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une PME veut que ses commerciaux accèdent depuis l'extérieur aux fichiers clients du serveur. Que proposes-tu ?",
+   "corrige": "Un accès distant par VPN : tunnel chiffré entre le poste du commercial et le réseau de l'entreprise, avec authentification forte (mot de passe + second facteur). Alternative : une application web en HTTPS accessible via un extranet sécurisé."
+  },
+  {
+   "enonce": "Un fournisseur doit consulter l'état des stocks de l'entreprise pour réapprovisionner. Quel type de réseau utiliser ?",
+   "corrige": "Un extranet : partie du SI ouverte aux partenaires authentifiés, avec des droits limités à la consultation des stocks qui les concernent."
+  },
+  {
+   "enonce": "Explique ce qui se passe quand un salarié tape « www.exemple.fr » dans son navigateur.",
+   "corrige": "Le navigateur (client) interroge un serveur DNS qui renvoie l'adresse IP correspondant au nom de domaine. Il envoie ensuite une requête HTTP(S) au serveur web à cette adresse, via le routeur et Internet (protocoles TCP/IP). Le serveur renvoie la page, que le navigateur affiche."
+  }
+ ]
+}

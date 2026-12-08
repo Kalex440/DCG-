@@ -1,0 +1,227 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-3",
+ "titre": "Automatiser des problèmes de gestion avec le tableur",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Références",
+    "definition": "Relative (A1 : change quand on recopie), absolue ($A$1 : fixe), mixte ($A1 ou A$1). Les cellules de paramètres (taux de TVA, seuils) sont saisies à part et référencées en absolu ou nommées."
+   },
+   {
+    "terme": "Fonctions logiques",
+    "definition": "=SI(condition;valeur_si_vrai;valeur_si_faux), imbriquées si besoin ; ET(...), OU(...) pour combiner les conditions."
+   },
+   {
+    "terme": "Fonctions de calcul et conditionnelles",
+    "definition": "SOMME, MOYENNE, ARRONDI ; NB.SI(plage;critère), SOMME.SI(plage;critère;plage_somme), NB.SI.ENS et SOMME.SI.ENS pour plusieurs critères."
+   },
+   {
+    "terme": "Fonctions de recherche",
+    "definition": "RECHERCHEV(valeur;table;n°colonne;FAUX) pour une recherche exacte dans la 1re colonne ; RECHERCHEX(valeur;plage_recherche;plage_résultat) plus souple ; INDEX/EQUIV."
+   },
+   {
+    "terme": "Dates et texte",
+    "definition": "AUJOURDHUI(), ANNEE(), MOIS(), DATEDIF ; CONCAT ou &, GAUCHE, DROITE, STXT, MAJUSCULE, NBCAR."
+   },
+   {
+    "terme": "Synthèse",
+    "definition": "Tableaux croisés dynamiques (TCD) pour résumer des données par catégories ; graphiques adaptés ; plages dynamiques (tableaux structurés) qui s'étendent automatiquement ; importation de données (CSV)."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "$A$1 reste fixe à la recopie.",
+   "SI(condition;si vrai;si faux), avec ET / OU.",
+   "RECHERCHEV(…;FAUX) pour une correspondance exacte.",
+   "SOMME.SI / NB.SI pour des totaux sous condition.",
+   "TCD pour synthétiser."
+  ]
+ },
+ "questions": [
+  {
+   "q": "La référence $B$2 :",
+   "choix": [
+    "change à la recopie",
+    "reste fixe à la recopie",
+    "change seulement la ligne",
+    "est une erreur"
+   ],
+   "bonne": 1,
+   "explication": "Référence absolue."
+  },
+  {
+   "q": "La référence B$2 recopiée vers le bas :",
+   "choix": [
+    "devient B$3",
+    "reste B$2",
+    "devient C$2",
+    "devient $B3"
+   ],
+   "bonne": 1,
+   "explication": "La ligne est figée."
+  },
+  {
+   "q": "=SI(B2>=1000;\"Remise\";\"Pas de remise\") affiche « Remise » si :",
+   "choix": [
+    "B2 vaut 999",
+    "B2 vaut au moins 1 000",
+    "B2 est vide",
+    "toujours"
+   ],
+   "bonne": 1,
+   "explication": "Condition B2 >= 1000."
+  },
+  {
+   "q": "Pour tester « montant > 500 ET client fidèle », on utilise :",
+   "choix": [
+    "OU",
+    "ET",
+    "SOMME",
+    "NB"
+   ],
+   "bonne": 1,
+   "explication": "=SI(ET(B2>500;C2=\"oui\");…)."
+  },
+  {
+   "q": "RECHERCHEV(\"P12\";A2:D50;3;FAUX) renvoie :",
+   "choix": [
+    "la 3e ligne",
+    "la valeur de la 3e colonne sur la ligne où « P12 » est trouvé dans la 1re colonne",
+    "le nombre de P12",
+    "une erreur toujours"
+   ],
+   "bonne": 1,
+   "explication": "FAUX = correspondance exacte."
+  },
+  {
+   "q": "RECHERCHEV cherche la valeur :",
+   "choix": [
+    "dans n'importe quelle colonne",
+    "dans la première colonne de la table",
+    "dans la dernière colonne",
+    "dans la ligne d'en-tête"
+   ],
+   "bonne": 1,
+   "explication": "D'où l'intérêt de RECHERCHEX ou INDEX/EQUIV."
+  },
+  {
+   "q": "NB.SI(C2:C100;\"Réunion\") renvoie :",
+   "choix": [
+    "la somme",
+    "le nombre de cellules égales à « Réunion »",
+    "la moyenne",
+    "la première valeur"
+   ],
+   "bonne": 1,
+   "explication": "Comptage conditionnel."
+  },
+  {
+   "q": "SOMME.SI(B2:B100;\"Nord\";D2:D100) calcule :",
+   "choix": [
+    "la somme des D pour les lignes où B vaut « Nord »",
+    "le nombre de « Nord »",
+    "la moyenne de D",
+    "le maximum"
+   ],
+   "bonne": 0,
+   "explication": "Somme conditionnelle."
+  },
+  {
+   "q": "Un tableau croisé dynamique sert à :",
+   "choix": [
+    "protéger une feuille",
+    "synthétiser des données par catégories",
+    "écrire des macros",
+    "importer des images"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : ventes par mois et par vendeur."
+  },
+  {
+   "q": "Une cellule de paramètre (ex. taux de TVA) permet :",
+   "choix": [
+    "de modifier le taux à un seul endroit",
+    "de bloquer le classeur",
+    "de supprimer les formules",
+    "de trier"
+   ],
+   "bonne": 0,
+   "explication": "Le modèle reste facile à mettre à jour."
+  },
+  {
+   "q": "=ANNEE(AUJOURDHUI())-ANNEE(B2) calcule approximativement :",
+   "choix": [
+    "un âge ou une ancienneté en années",
+    "un mois",
+    "une date future",
+    "un texte"
+   ],
+   "bonne": 0,
+   "explication": "Différence d'années."
+  },
+  {
+   "q": "=A2&\" \"&B2 :",
+   "choix": [
+    "additionne A2 et B2",
+    "concatène A2, un espace et B2",
+    "compare A2 et B2",
+    "renvoie une erreur"
+   ],
+   "bonne": 1,
+   "explication": "& joint du texte."
+  },
+  {
+   "q": "Une plage dynamique (tableau structuré) :",
+   "choix": [
+    "s'étend automatiquement quand on ajoute des lignes",
+    "est figée",
+    "interdit les formules",
+    "efface les données"
+   ],
+   "bonne": 0,
+   "explication": "Les formules et TCD suivent."
+  },
+  {
+   "q": "Pour arrondir à 2 décimales :",
+   "choix": [
+    "=ARRONDI(A1;2)",
+    "=ENT(A1)",
+    "=SOMME(A1;2)",
+    "=TEXTE(A1)"
+   ],
+   "bonne": 0,
+   "explication": "Utile pour les montants."
+  },
+  {
+   "q": "Pour importer un fichier de données d'un autre logiciel, le format le plus courant est :",
+   "choix": [
+    "CSV",
+    "MP3",
+    "JPG",
+    "EXE"
+   ],
+   "bonne": 0,
+   "explication": "Valeurs séparées par des points-virgules ou virgules."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "En B2 le montant HT d'une facture, en F1 le taux de TVA (8,5 %). Écris en C2 la formule du montant TTC à recopier vers le bas.",
+   "corrige": "=B2*(1+$F$1) — F1 en référence absolue pour qu'elle reste fixe lors de la recopie."
+  },
+  {
+   "enonce": "Remise : 5 % si le montant B2 est ≥ 1 000 €, 10 % s'il est ≥ 5 000 €, sinon 0. Écris la formule du taux de remise.",
+   "corrige": "=SI(B2>=5000;10%;SI(B2>=1000;5%;0)) — on teste d'abord le seuil le plus élevé."
+  },
+  {
+   "enonce": "La table des produits est en Produits!A2:C200 (référence, libellé, prix). En A5 la référence saisie. Écris la formule qui affiche le prix, avec un message si la référence n'existe pas.",
+   "corrige": "=SIERREUR(RECHERCHEV(A5;Produits!$A$2:$C$200;3;FAUX);\"Référence inconnue\") ou =RECHERCHEX(A5;Produits!$A$2:$A$200;Produits!$C$2:$C$200;\"Référence inconnue\")"
+  }
+ ]
+}

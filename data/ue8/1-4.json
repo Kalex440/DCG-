@@ -1,0 +1,227 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-4",
+ "titre": "Appréhender les solutions informatiques du SI",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Solutions utilisées ou développées",
+    "definition": "Progiciel (logiciel standard du marché, paramétrable), développement spécifique (sur mesure), SaaS (logiciel utilisé en ligne par abonnement), logiciel libre."
+   },
+   {
+    "terme": "Gestion de projet numérique",
+    "definition": "Cahier des charges (besoins, contraintes, délais, budget). Maîtrise d'ouvrage (MOA) : le client, qui exprime le besoin et valide. Maîtrise d'œuvre (MOE) : celui qui réalise la solution."
+   },
+   {
+    "terme": "Localisation des données",
+    "definition": "Sur site (serveurs de l'entreprise) ou dans le cloud (IaaS : infrastructure, PaaS : plateforme, SaaS : logiciel). Attention à la localisation géographique des serveurs (RGPD)."
+   },
+   {
+    "terme": "Interopérabilité et XML",
+    "definition": "Capacité de systèmes différents à échanger des données. XML : langage à balises, lisible par l'homme et la machine, qui structure les données échangées (ex. <facture><montant>120</montant></facture>)."
+   },
+   {
+    "terme": "Documents électroniques légaux",
+    "definition": "Factures et bulletins de paie peuvent être électroniques s'ils garantissent l'authenticité de l'origine, l'intégrité du contenu et la lisibilité pendant toute la durée de conservation."
+   },
+   {
+    "terme": "Échanges dématérialisés",
+    "definition": "Facture électronique entre entreprises assujetties à la TVA : obligation de réception pour toutes les entreprises depuis le 1er septembre 2026, obligation d'émission pour les grandes entreprises et ETI à la même date, et pour les PME et micro-entreprises au 1er septembre 2027. DSN : déclaration sociale nominative mensuelle transmise à partir des données de paie."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "MOA = client qui exprime le besoin ; MOE = réalisateur.",
+   "Cloud : IaaS, PaaS, SaaS.",
+   "XML structure les données pour l'interopérabilité.",
+   "Facture électronique : réception obligatoire depuis septembre 2026.",
+   "DSN : déclaration sociale mensuelle dématérialisée."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Un progiciel est :",
+   "choix": [
+    "un logiciel développé sur mesure",
+    "un logiciel standard du marché, paramétrable",
+    "un matériel",
+    "un réseau"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : PGI, logiciel de paie."
+  },
+  {
+   "q": "La maîtrise d'ouvrage (MOA) :",
+   "choix": [
+    "réalise techniquement le projet",
+    "exprime le besoin et valide le résultat",
+    "est toujours externe",
+    "fournit le matériel"
+   ],
+   "bonne": 1,
+   "explication": "C'est le commanditaire."
+  },
+  {
+   "q": "La maîtrise d'œuvre (MOE) :",
+   "choix": [
+    "exprime le besoin",
+    "conçoit et réalise la solution",
+    "paie le projet",
+    "utilise le logiciel"
+   ],
+   "bonne": 1,
+   "explication": "Équipe interne ou prestataire."
+  },
+  {
+   "q": "Le cahier des charges décrit :",
+   "choix": [
+    "les besoins, contraintes, délais et budget du projet",
+    "le code source",
+    "la paie",
+    "les statuts de la société"
+   ],
+   "bonne": 0,
+   "explication": "Document de référence du projet."
+  },
+  {
+   "q": "Le SaaS désigne :",
+   "choix": [
+    "un logiciel installé sur chaque poste",
+    "un logiciel utilisé en ligne par abonnement",
+    "un serveur physique",
+    "un langage"
+   ],
+   "bonne": 1,
+   "explication": "Software as a Service."
+  },
+  {
+   "q": "L'IaaS fournit :",
+   "choix": [
+    "une infrastructure (serveurs, stockage) à la demande",
+    "un logiciel prêt à l'emploi",
+    "une formation",
+    "une base de données papier"
+   ],
+   "bonne": 0,
+   "explication": "Infrastructure as a Service."
+  },
+  {
+   "q": "L'interopérabilité est :",
+   "choix": [
+    "la capacité de systèmes différents à échanger des données",
+    "la sécurité du réseau",
+    "la vitesse du processeur",
+    "un type de licence"
+   ],
+   "bonne": 0,
+   "explication": "Formats et protocoles communs."
+  },
+  {
+   "q": "XML est :",
+   "choix": [
+    "un langage de balises pour structurer et échanger des données",
+    "un système d'exploitation",
+    "un protocole de mail",
+    "un tableur"
+   ],
+   "bonne": 0,
+   "explication": "Lisible par l'homme et la machine."
+  },
+  {
+   "q": "Une facture électronique doit garantir :",
+   "choix": [
+    "la couleur",
+    "l'authenticité de l'origine, l'intégrité et la lisibilité",
+    "un envoi par courrier",
+    "une signature manuscrite"
+   ],
+   "bonne": 1,
+   "explication": "Conditions de validité."
+  },
+  {
+   "q": "Depuis le 1er septembre 2026, toutes les entreprises assujetties doivent :",
+   "choix": [
+    "émettre des factures papier",
+    "pouvoir recevoir des factures électroniques",
+    "supprimer la TVA",
+    "tenir une comptabilité en ligne publique"
+   ],
+   "bonne": 1,
+   "explication": "L'émission est échelonnée jusqu'en 2027."
+  },
+  {
+   "q": "Les PME doivent émettre des factures électroniques à partir du :",
+   "choix": [
+    "1er janvier 2025",
+    "1er septembre 2026",
+    "1er septembre 2027",
+    "jamais"
+   ],
+   "bonne": 2,
+   "explication": "Calendrier de la réforme."
+  },
+  {
+   "q": "La DSN est :",
+   "choix": [
+    "une déclaration sociale nominative mensuelle",
+    "un réseau privé",
+    "une facture",
+    "un logiciel libre"
+   ],
+   "bonne": 0,
+   "explication": "Elle remplace de nombreuses déclarations sociales."
+  },
+  {
+   "q": "Un développement spécifique a pour avantage :",
+   "choix": [
+    "d'être toujours moins cher",
+    "d'être adapté exactement aux besoins",
+    "d'être disponible immédiatement",
+    "de ne jamais nécessiter de maintenance"
+   ],
+   "bonne": 1,
+   "explication": "Mais coût et délai plus élevés."
+  },
+  {
+   "q": "Stocker les données dans le cloud impose de vérifier :",
+   "choix": [
+    "la couleur des serveurs",
+    "la localisation des données et les garanties de sécurité",
+    "le nombre de salariés de l'hébergeur",
+    "rien"
+   ],
+   "bonne": 1,
+   "explication": "Notamment pour le RGPD."
+  },
+  {
+   "q": "Un bulletin de paie électronique est :",
+   "choix": [
+    "interdit",
+    "autorisé sauf opposition du salarié",
+    "obligatoire pour tous",
+    "réservé aux cadres"
+   ],
+   "bonne": 1,
+   "explication": "Le salarié peut le refuser."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une entreprise hésite entre un logiciel de facturation en SaaS et un développement sur mesure. Compare.",
+   "corrige": "SaaS : coût d'abonnement prévisible, mise en route rapide, mises à jour (dont conformité facture électronique) assurées par l'éditeur, mais dépendance, personnalisation limitée et données hébergées à l'extérieur. Sur mesure : adapté exactement aux besoins, mais coûteux, long, et la maintenance comme la conformité réglementaire restent à la charge de l'entreprise."
+  },
+  {
+   "enonce": "Écris un document XML simple décrivant une facture n° F102 du 05/12/2026 pour le client « Hoarau », montant HT 500, TVA 42,50 (taux de 8,5 % à La Réunion).",
+   "corrige": "<facture numero=\"F102\" date=\"2026-12-05\">\n  <client>Hoarau</client>\n  <montantHT>500.00</montantHT>\n  <tva>42.50</tva>\n  <montantTTC>542.50</montantTTC>\n</facture>"
+  },
+  {
+   "enonce": "Dans le projet de nouveau site de vente en ligne d'un magasin, qui est la MOA et qui est la MOE ?",
+   "corrige": "MOA : le magasin (direction et services métiers) qui exprime le besoin dans un cahier des charges et valide le site. MOE : l'agence web ou l'équipe informatique qui conçoit et développe le site."
+  }
+ ]
+}

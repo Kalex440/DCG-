@@ -1,0 +1,222 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "4-3",
+ "titre": "Découvrir la durabilité du SI",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Impacts négatifs",
+    "definition": "Fabrication des équipements (extraction de métaux, eau, énergie : la plus grande part de l'empreinte), consommation électrique des centres de données et réseaux, déchets électroniques (DEEE)."
+   },
+   {
+    "terme": "Impacts positifs",
+    "definition": "Dématérialisation (moins de papier et de déplacements), optimisation des transports et de l'énergie (capteurs, pilotage), télétravail, suivi des émissions."
+   },
+   {
+    "terme": "Empreinte écologique du numérique",
+    "definition": "Mesure de l'ensemble des impacts sur tout le cycle de vie : fabrication, usage, fin de vie."
+   },
+   {
+    "terme": "Bonnes pratiques",
+    "definition": "Allonger la durée de vie des matériels, acheter reconditionné, réparer ; éteindre les équipements ; trier et supprimer les données inutiles ; limiter les pièces jointes lourdes et le streaming ; éco-conception des services numériques (pages légères, sobriété)."
+   },
+   {
+    "terme": "Loi REEN (15 novembre 2021)",
+    "definition": "Loi visant à réduire l'empreinte environnementale du numérique en France : sensibilisation, limitation du renouvellement des terminaux, usages écologiquement vertueux, centres de données et réseaux moins énergivores, stratégie numérique responsable des collectivités."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "La fabrication des terminaux pèse le plus dans l'empreinte.",
+   "Allonger la durée de vie du matériel = geste le plus efficace.",
+   "Éco-conception : services sobres et légers.",
+   "Loi REEN 2021."
+  ]
+ },
+ "questions": [
+  {
+   "q": "La plus grande part de l'empreinte environnementale du numérique vient en général :",
+   "choix": [
+    "de l'usage des mails",
+    "de la fabrication des équipements",
+    "du recyclage",
+    "des logiciels gratuits"
+   ],
+   "bonne": 1,
+   "explication": "Extraction des métaux, énergie, eau."
+  },
+  {
+   "q": "Le geste le plus efficace pour réduire l'empreinte numérique est :",
+   "choix": [
+    "changer de smartphone chaque année",
+    "allonger la durée de vie des équipements",
+    "imprimer ses mails",
+    "laisser les ordinateurs allumés"
+   ],
+   "bonne": 1,
+   "explication": "Moins de fabrication."
+  },
+  {
+   "q": "La loi REEN date de :",
+   "choix": [
+    "2015",
+    "2018",
+    "2021",
+    "2025"
+   ],
+   "bonne": 2,
+   "explication": "15 novembre 2021."
+  },
+  {
+   "q": "REEN signifie :",
+   "choix": [
+    "Réduction de l'empreinte environnementale du numérique",
+    "Réseau électrique national",
+    "Règlement européen numérique",
+    "Recyclage des équipements"
+   ],
+   "bonne": 0,
+   "explication": "Loi française."
+  },
+  {
+   "q": "Un impact positif du numérique est :",
+   "choix": [
+    "l'augmentation des déchets",
+    "la réduction de certains déplacements grâce à la visioconférence",
+    "la consommation des data centers",
+    "l'extraction de métaux"
+   ],
+   "bonne": 1,
+   "explication": "Selon l'usage."
+  },
+  {
+   "q": "Les DEEE sont :",
+   "choix": [
+    "des déchets d'équipements électriques et électroniques",
+    "des logiciels",
+    "des données",
+    "des réseaux"
+   ],
+   "bonne": 0,
+   "explication": "Ils doivent être collectés et recyclés."
+  },
+  {
+   "q": "L'éco-conception d'un service numérique vise à :",
+   "choix": [
+    "ajouter des vidéos lourdes",
+    "le rendre sobre et léger",
+    "augmenter le nombre de serveurs",
+    "imprimer plus"
+   ],
+   "bonne": 1,
+   "explication": "Moins de ressources consommées."
+  },
+  {
+   "q": "Acheter du matériel reconditionné permet :",
+   "choix": [
+    "d'augmenter l'empreinte",
+    "d'éviter la fabrication d'un équipement neuf",
+    "de supprimer la garantie",
+    "rien"
+   ],
+   "bonne": 1,
+   "explication": "Économie circulaire."
+  },
+  {
+   "q": "Supprimer les données inutiles :",
+   "choix": [
+    "n'a aucun effet",
+    "réduit le stockage et la consommation des serveurs",
+    "est interdit",
+    "augmente la sécurité uniquement"
+   ],
+   "bonne": 1,
+   "explication": "Et facilite le respect du RGPD."
+  },
+  {
+   "q": "Les centres de données consomment de l'énergie surtout pour :",
+   "choix": [
+    "l'éclairage",
+    "faire fonctionner et refroidir les serveurs",
+    "l'impression",
+    "le chauffage des bureaux"
+   ],
+   "bonne": 1,
+   "explication": "Le refroidissement est important."
+  },
+  {
+   "q": "L'empreinte écologique se mesure sur :",
+   "choix": [
+    "l'usage seul",
+    "tout le cycle de vie",
+    "la fin de vie seule",
+    "le prix d'achat"
+   ],
+   "bonne": 1,
+   "explication": "Fabrication, usage, fin de vie."
+  },
+  {
+   "q": "Une bonne pratique au bureau est :",
+   "choix": [
+    "laisser les écrans allumés la nuit",
+    "éteindre les équipements en fin de journée",
+    "multiplier les imprimantes",
+    "envoyer des pièces jointes lourdes à tous"
+   ],
+   "bonne": 1,
+   "explication": "Simple et efficace."
+  },
+  {
+   "q": "Un indicateur de suivi de la sobriété numérique peut être :",
+   "choix": [
+    "la durée de vie moyenne des ordinateurs",
+    "le nombre de mails envoyés au PDG",
+    "le prix de l'action",
+    "le nombre de couleurs du site"
+   ],
+   "bonne": 0,
+   "explication": "Mesurable et pilotable."
+  },
+  {
+   "q": "Le streaming vidéo en haute définition :",
+   "choix": [
+    "n'a aucun impact",
+    "consomme beaucoup de données et d'énergie réseau",
+    "réduit l'empreinte",
+    "est obligatoire"
+   ],
+   "bonne": 1,
+   "explication": "Adapter la qualité au besoin."
+  },
+  {
+   "q": "La stratégie numérique responsable concerne aussi :",
+   "choix": [
+    "les seules entreprises privées",
+    "les collectivités, selon la loi REEN",
+    "uniquement les particuliers",
+    "personne"
+   ],
+   "bonne": 1,
+   "explication": "Obligation pour certaines collectivités."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Propose trois actions de numérique responsable pour une PME de 30 salariés.",
+   "corrige": "1) Allonger la durée de vie des ordinateurs (5 ans et plus), réparer et acheter du reconditionné. 2) Paramétrer la mise en veille et l'extinction automatique, limiter le nombre d'imprimantes. 3) Nettoyer les données (archives, doublons, mails), éviter les pièces jointes lourdes en partageant des liens, sensibiliser les salariés."
+  },
+  {
+   "enonce": "Une entreprise remplace ses 40 ordinateurs tous les 3 ans. Elle passe à 6 ans. Quelle conséquence sur le nombre d'ordinateurs achetés sur 12 ans ?",
+   "corrige": "Tous les 3 ans : 4 renouvellements × 40 = 160 ordinateurs en 12 ans. Tous les 6 ans : 2 × 40 = 80. On divise par deux le nombre d'équipements fabriqués, donc une forte baisse de l'empreinte et des coûts."
+  },
+  {
+   "enonce": "Cite deux impacts positifs et deux impacts négatifs du SI sur l'environnement.",
+   "corrige": "Positifs : dématérialisation (moins de papier), optimisation des tournées de livraison grâce aux données, pilotage énergétique des bâtiments. Négatifs : fabrication des équipements (ressources rares), consommation électrique des serveurs et réseaux, déchets électroniques."
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-1",
+ "titre": "Structurer une base de données",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Modèle relationnel",
+    "definition": "Les données sont organisées en relations (tables) composées d'attributs (colonnes) et de tuples (lignes). Notation : CLIENT(numClient, nom, ville)."
+   },
+   {
+    "terme": "Clé primaire",
+    "definition": "Attribut (ou groupe d'attributs) qui identifie de façon unique chaque ligne. Souligné dans le schéma."
+   },
+   {
+    "terme": "Clé étrangère",
+    "definition": "Attribut qui fait référence à la clé primaire d'une autre table (précédé de # dans le schéma) : COMMANDE(numCommande, dateCommande, #numClient)."
+   },
+   {
+    "terme": "Dépendance fonctionnelle",
+    "definition": "A → B : à une valeur de A correspond une seule valeur de B (numClient → nom)."
+   },
+   {
+    "terme": "Normalisation",
+    "definition": "1FN : attributs atomiques, pas de répétition. 2FN : 1FN + chaque attribut non clé dépend de toute la clé (pas d'une partie). 3FN : 2FN + pas de dépendance entre attributs non clés (pas de dépendance transitive)."
+   },
+   {
+    "terme": "Association plusieurs à plusieurs",
+    "definition": "Une commande contient plusieurs produits et un produit est dans plusieurs commandes : on crée une table de liaison LIGNE(#numCommande, #refProduit, quantite) dont la clé est composée des deux clés étrangères."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Edgar F. Codd (1970)",
+    "idee": "Invente le modèle relationnel et les formes normales."
+   }
+  ],
+  "aRetenir": [
+   "Clé primaire : identifie chaque ligne de façon unique.",
+   "Clé étrangère (#) : référence la clé primaire d'une autre table.",
+   "3FN : pas de dépendance transitive.",
+   "Plusieurs à plusieurs → table de liaison avec clé composée."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Une clé primaire :",
+   "choix": [
+    "peut avoir des doublons",
+    "identifie de façon unique chaque ligne",
+    "est toujours un nom",
+    "est facultative"
+   ],
+   "bonne": 1,
+   "explication": "Elle ne peut être ni vide ni en double."
+  },
+  {
+   "q": "Une clé étrangère :",
+   "choix": [
+    "référence la clé primaire d'une autre table",
+    "est toujours unique dans sa table",
+    "est un mot de passe",
+    "n'existe qu'en 1FN"
+   ],
+   "bonne": 0,
+   "explication": "Elle crée le lien entre tables."
+  },
+  {
+   "q": "Dans COMMANDE(numCommande, date, #numClient), #numClient est :",
+   "choix": [
+    "la clé primaire",
+    "une clé étrangère",
+    "un attribut calculé",
+    "une dépendance transitive"
+   ],
+   "bonne": 1,
+   "explication": "Elle renvoie à CLIENT."
+  },
+  {
+   "q": "La dépendance fonctionnelle numClient → nomClient signifie :",
+   "choix": [
+    "un client a plusieurs noms",
+    "à un numéro de client correspond un seul nom",
+    "un nom a un seul numéro",
+    "aucun lien"
+   ],
+   "bonne": 1,
+   "explication": "Lecture : numClient détermine nomClient."
+  },
+  {
+   "q": "La 1re forme normale impose :",
+   "choix": [
+    "des attributs atomiques, sans répétition",
+    "l'absence de clé",
+    "une seule table",
+    "des dépendances transitives"
+   ],
+   "bonne": 0,
+   "explication": "Pas de liste dans une cellule."
+  },
+  {
+   "q": "Une table est en 2FN si :",
+   "choix": [
+    "elle est en 1FN et chaque attribut non clé dépend de toute la clé",
+    "elle a deux clés primaires",
+    "elle a deux colonnes",
+    "elle n'a pas de clé étrangère"
+   ],
+   "bonne": 0,
+   "explication": "Concerne les clés composées."
+  },
+  {
+   "q": "Une dépendance transitive est :",
+   "choix": [
+    "A → B et B → C, avec C attribut non clé dépendant d'un non-clé",
+    "une clé composée",
+    "une clé étrangère",
+    "une jointure"
+   ],
+   "bonne": 0,
+   "explication": "Elle viole la 3FN."
+  },
+  {
+   "q": "CLIENT(numClient, nom, codePostal, ville) avec codePostal → ville n'est pas en 3FN car :",
+   "choix": [
+    "nom est trop long",
+    "ville dépend de codePostal qui n'est pas une clé",
+    "il manque une clé étrangère",
+    "numClient est numérique"
+   ],
+   "bonne": 1,
+   "explication": "Dépendance transitive."
+  },
+  {
+   "q": "Pour relier COMMANDE et PRODUIT (plusieurs à plusieurs), on crée :",
+   "choix": [
+    "une clé primaire dans PRODUIT seulement",
+    "une table de liaison avec les deux clés étrangères",
+    "une seule grande table",
+    "un index"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : LIGNE_COMMANDE."
+  },
+  {
+   "q": "La clé primaire de LIGNE(#numCommande, #refProduit, quantite) est :",
+   "choix": [
+    "quantite",
+    "numCommande seul",
+    "le couple (numCommande, refProduit)",
+    "refProduit seul"
+   ],
+   "bonne": 2,
+   "explication": "Clé composée."
+  },
+  {
+   "q": "Le modèle relationnel a été proposé par :",
+   "choix": [
+    "Codd",
+    "Kelsen",
+    "Pareto",
+    "Keynes"
+   ],
+   "bonne": 0,
+   "explication": "Edgar F. Codd, 1970."
+  },
+  {
+   "q": "Une ligne d'une table s'appelle aussi :",
+   "choix": [
+    "un attribut",
+    "un tuple (enregistrement)",
+    "un domaine",
+    "une clé"
+   ],
+   "bonne": 1,
+   "explication": "Une colonne = un attribut."
+  },
+  {
+   "q": "Normaliser une base sert à :",
+   "choix": [
+    "la ralentir",
+    "éviter les redondances et les anomalies de mise à jour",
+    "supprimer les clés",
+    "augmenter les doublons"
+   ],
+   "bonne": 1,
+   "explication": "Une donnée stockée à un seul endroit."
+  },
+  {
+   "q": "Stocker l'adresse du client dans chaque commande entraîne :",
+   "choix": [
+    "une base normalisée",
+    "de la redondance et des risques d'incohérence",
+    "une meilleure intégrité",
+    "une clé primaire"
+   ],
+   "bonne": 1,
+   "explication": "L'adresse doit être dans CLIENT."
+  },
+  {
+   "q": "Un attribut calculable à partir d'autres (ex. montant = prix × quantité) :",
+   "choix": [
+    "doit toujours être stocké",
+    "n'est en général pas stocké (calculé par requête)",
+    "devient la clé primaire",
+    "est une clé étrangère"
+   ],
+   "bonne": 1,
+   "explication": "Évite les incohérences."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Normalise jusqu'en 3FN : FACTURE(numFacture, date, numClient, nomClient, villeClient, refProduit, libelleProduit, prixUnitaire, quantite), sachant qu'une facture peut contenir plusieurs produits.",
+   "corrige": "CLIENT(numClient, nomClient, villeClient)\nPRODUIT(refProduit, libelleProduit, prixUnitaire)\nFACTURE(numFacture, date, #numClient)\nLIGNE_FACTURE(#numFacture, #refProduit, quantite)\nClés primaires : numClient, refProduit, numFacture et (numFacture, refProduit)."
+  },
+  {
+   "enonce": "Écris les dépendances fonctionnelles de la table EMPLOYE(matricule, nom, codeService, libelleService).",
+   "corrige": "matricule → nom, codeService ; codeService → libelleService. La seconde est une dépendance transitive (matricule → codeService → libelleService) : on crée SERVICE(codeService, libelleService) et EMPLOYE(matricule, nom, #codeService)."
+  },
+  {
+   "enonce": "Un cabinet veut gérer ses clients, ses collaborateurs et les missions (un client a plusieurs missions, une mission est confiée à un seul collaborateur). Propose un schéma relationnel.",
+   "corrige": "CLIENT(numClient, raisonSociale, ville)\nCOLLABORATEUR(matricule, nom, prenom)\nMISSION(numMission, libelle, dateDebut, honoraires, #numClient, #matricule)"
+  }
+ ]
+}

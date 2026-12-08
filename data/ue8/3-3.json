@@ -1,0 +1,227 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-3",
+ "titre": "Comprendre l'apport des technologies émergentes",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Intelligence artificielle",
+    "definition": "Systèmes capables de réaliser des tâches qui demandaient l'intelligence humaine. IA symbolique (règles), apprentissage automatique (machine learning : l'algorithme apprend à partir d'exemples), IA générative (produit du texte, des images)."
+   },
+   {
+    "terme": "Usages en gestion",
+    "definition": "Chatbots pour la relation client, détection de fraudes (repérer les transactions anormales), lecture automatique de factures, prévisions de ventes."
+   },
+   {
+    "terme": "No-code",
+    "definition": "Outils permettant de créer des applications ou d'automatiser des tâches sans programmer, par glisser-déposer."
+   },
+   {
+    "terme": "Blockchain",
+    "definition": "Registre partagé et distribué, où les transactions sont regroupées en blocs chaînés et quasi infalsifiables, sans tiers de confiance central. Usages : traçabilité, contrats automatisés (smart contracts), cryptoactifs."
+   },
+   {
+    "terme": "IoT (objets connectés)",
+    "definition": "Objets équipés de capteurs qui envoient des données (température, position, consommation) : maintenance prédictive, suivi des stocks et des livraisons."
+   },
+   {
+    "terme": "Data analyse / data science",
+    "definition": "Data analyse : décrire et expliquer les données passées (tableaux de bord). Data science : modèles prédictifs et algorithmes. Big data : volume, vitesse, variété des données."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Machine learning : apprendre à partir d'exemples.",
+   "Blockchain : registre distribué, infalsifiable, sans tiers central.",
+   "IoT : capteurs → données → décisions.",
+   "No-code : automatiser sans programmer.",
+   "Ces technologies posent des questions de fiabilité, d'éthique et de protection des données."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le machine learning consiste à :",
+   "choix": [
+    "programmer chaque règle à la main",
+    "faire apprendre un algorithme à partir d'exemples",
+    "stocker des données",
+    "chiffrer"
+   ],
+   "bonne": 1,
+   "explication": "Apprentissage automatique."
+  },
+  {
+   "q": "Un chatbot sert surtout à :",
+   "choix": [
+    "la paie",
+    "répondre automatiquement aux clients",
+    "la sauvegarde",
+    "le câblage"
+   ],
+   "bonne": 1,
+   "explication": "Relation client."
+  },
+  {
+   "q": "La détection de fraudes par IA repose sur :",
+   "choix": [
+    "le repérage de transactions anormales par rapport aux habitudes",
+    "la suppression des données",
+    "la saisie manuelle",
+    "le hasard"
+   ],
+   "bonne": 0,
+   "explication": "Modèles entraînés sur l'historique."
+  },
+  {
+   "q": "Une blockchain est :",
+   "choix": [
+    "une base de données centralisée détenue par une banque",
+    "un registre distribué et quasi infalsifiable",
+    "un tableur",
+    "un réseau Wi-Fi"
+   ],
+   "bonne": 1,
+   "explication": "Pas de tiers de confiance central."
+  },
+  {
+   "q": "Un smart contract est :",
+   "choix": [
+    "un contrat papier",
+    "un programme qui s'exécute automatiquement sur une blockchain quand des conditions sont remplies",
+    "un contrat de travail",
+    "une clause pénale"
+   ],
+   "bonne": 1,
+   "explication": "Exécution automatique."
+  },
+  {
+   "q": "L'IoT désigne :",
+   "choix": [
+    "l'Internet des objets",
+    "un logiciel comptable",
+    "un protocole de mail",
+    "une norme comptable"
+   ],
+   "bonne": 0,
+   "explication": "Objets connectés."
+  },
+  {
+   "q": "Un capteur de température dans un camion frigorifique permet :",
+   "choix": [
+    "la traçabilité de la chaîne du froid",
+    "la paie",
+    "la facturation automatique uniquement",
+    "rien"
+   ],
+   "bonne": 0,
+   "explication": "Exemple d'IoT."
+  },
+  {
+   "q": "La maintenance prédictive utilise :",
+   "choix": [
+    "les données des capteurs pour anticiper les pannes",
+    "des réparations après la panne",
+    "des contrats papier",
+    "la blockchain uniquement"
+   ],
+   "bonne": 0,
+   "explication": "IoT + analyse."
+  },
+  {
+   "q": "Le no-code permet :",
+   "choix": [
+    "de créer des applications sans programmer",
+    "de supprimer le réseau",
+    "de chiffrer les données",
+    "de remplacer le PGI obligatoirement"
+   ],
+   "bonne": 0,
+   "explication": "Glisser-déposer."
+  },
+  {
+   "q": "Le data analyst se concentre surtout sur :",
+   "choix": [
+    "l'analyse des données passées et les tableaux de bord",
+    "la création de capteurs",
+    "la sécurité réseau",
+    "le droit"
+   ],
+   "bonne": 0,
+   "explication": "Description et explication."
+  },
+  {
+   "q": "Les « 3 V » du big data sont :",
+   "choix": [
+    "volume, vitesse, variété",
+    "valeur, vente, vol",
+    "virus, VPN, VBA",
+    "vrai, vérifié, validé"
+   ],
+   "bonne": 0,
+   "explication": "On ajoute parfois véracité et valeur."
+  },
+  {
+   "q": "L'IA générative :",
+   "choix": [
+    "produit du contenu (texte, images)",
+    "remplace le réseau",
+    "est un capteur",
+    "est un tableur"
+   ],
+   "bonne": 0,
+   "explication": "Ex. : rédaction assistée."
+  },
+  {
+   "q": "Un risque des algorithmes d'IA est :",
+   "choix": [
+    "les biais et erreurs dans les décisions",
+    "leur lenteur absolue",
+    "l'absence de données",
+    "leur gratuité"
+   ],
+   "bonne": 0,
+   "explication": "D'où le contrôle humain."
+  },
+  {
+   "q": "La lecture automatique de factures par IA permet :",
+   "choix": [
+    "de réduire la saisie manuelle",
+    "de supprimer la comptabilité",
+    "d'éviter toute vérification",
+    "de créer des factures fictives"
+   ],
+   "bonne": 0,
+   "explication": "Gain de temps, contrôle à garder."
+  },
+  {
+   "q": "Une limite de la blockchain est :",
+   "choix": [
+    "sa consommation d'énergie (selon le mécanisme) et sa complexité",
+    "l'absence de traçabilité",
+    "la facilité de falsification",
+    "la centralisation"
+   ],
+   "bonne": 0,
+   "explication": "Certains mécanismes sont énergivores."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une coopérative agricole réunionnaise veut prouver l'origine de sa vanille aux clients. Quelle technologie proposer ?",
+   "corrige": "Une blockchain de traçabilité : chaque étape (récolte, préparation, transport, vente) est enregistrée dans un registre partagé quasi infalsifiable, consultable par le client (QR code sur l'emballage). Des capteurs IoT peuvent alimenter automatiquement les données (dates, températures)."
+  },
+  {
+   "enonce": "Une banque veut repérer les paiements frauduleux par carte. Explique le rôle du machine learning.",
+   "corrige": "On entraîne un modèle sur l'historique des transactions (frauduleuses ou non). Il apprend les profils normaux de chaque client (montant, lieu, heure) et attribue un score de risque aux nouvelles transactions. Au-delà d'un seuil, la transaction est bloquée ou soumise à vérification humaine."
+  },
+  {
+   "enonce": "Donne deux points de vigilance avant d'installer un chatbot sur le site d'une entreprise.",
+   "corrige": "1) Fiabilité des réponses : prévoir le passage à un humain et contrôler les réponses données (risque d'erreurs). 2) Données personnelles : informer les clients, respecter le RGPD et le règlement européen sur l'IA (transparence : indiquer qu'il s'agit d'une IA)."
+  }
+ ]
+}

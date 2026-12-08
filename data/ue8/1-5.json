@@ -1,0 +1,223 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-5",
+ "titre": "Comprendre les choix organisationnels liés au SI",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Audit du SI",
+    "definition": "Diagnostic de l'existant : matériels, logiciels, sécurité, adéquation aux besoins, coûts. Il débouche sur des recommandations d'évolution."
+   },
+   {
+    "terme": "Internalisation / externalisation",
+    "definition": "Internaliser : réaliser en interne (maîtrise, confidentialité, mais compétences et coûts fixes). Externaliser (infogérance) : confier à un prestataire (expertise, coûts variables, mais dépendance et risques de confidentialité)."
+   },
+   {
+    "terme": "Transition numérique",
+    "definition": "Transformation des processus, de l'organisation et des métiers grâce aux outils numériques (dématérialisation, automatisation, données)."
+   },
+   {
+    "terme": "Urbanisation du SI",
+    "definition": "Organiser le SI comme une ville : découper en zones et blocs fonctionnels cohérents, avec des échanges normalisés, pour le faire évoluer progressivement sans tout reconstruire."
+   },
+   {
+    "terme": "Contrats de prestations informatiques",
+    "definition": "Clauses clés : objet et périmètre, niveau de service (SLA : disponibilité, délais d'intervention), pénalités, confidentialité et protection des données, réversibilité (récupérer ses données et changer de prestataire), durée, propriété des développements."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Audit = diagnostic avant de décider.",
+   "Externaliser : expertise et souplesse, mais dépendance.",
+   "SLA = engagement de niveau de service.",
+   "Réversibilité : pouvoir récupérer ses données.",
+   "Urbanisation : faire évoluer le SI par blocs."
+  ]
+ },
+ "questions": [
+  {
+   "q": "L'audit du SI sert à :",
+   "choix": [
+    "installer un logiciel",
+    "diagnostiquer l'existant pour recommander des évolutions",
+    "payer un prestataire",
+    "former les salariés"
+   ],
+   "bonne": 1,
+   "explication": "Étape préalable à toute évolution."
+  },
+  {
+   "q": "L'infogérance consiste à :",
+   "choix": [
+    "tout faire en interne",
+    "confier tout ou partie de la gestion du SI à un prestataire",
+    "supprimer le SI",
+    "acheter du matériel"
+   ],
+   "bonne": 1,
+   "explication": "Forme d'externalisation."
+  },
+  {
+   "q": "Un avantage de l'externalisation est :",
+   "choix": [
+    "une dépendance accrue",
+    "l'accès à une expertise et des coûts plus variables",
+    "une maîtrise totale",
+    "aucun contrat"
+   ],
+   "bonne": 1,
+   "explication": "L'entreprise se concentre sur son métier."
+  },
+  {
+   "q": "Un risque de l'externalisation est :",
+   "choix": [
+    "la dépendance envers le prestataire",
+    "trop de compétences internes",
+    "la baisse des coûts",
+    "une meilleure sécurité automatique"
+   ],
+   "bonne": 0,
+   "explication": "D'où l'importance du contrat."
+  },
+  {
+   "q": "Le SLA désigne :",
+   "choix": [
+    "une licence",
+    "un engagement de niveau de service",
+    "une adresse IP",
+    "un langage"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : disponibilité de 99,9 %."
+  },
+  {
+   "q": "La clause de réversibilité permet :",
+   "choix": [
+    "de résilier sans préavis",
+    "de récupérer ses données et de changer de prestataire",
+    "de baisser le prix",
+    "de supprimer les sauvegardes"
+   ],
+   "bonne": 1,
+   "explication": "Essentielle en SaaS ou infogérance."
+  },
+  {
+   "q": "L'urbanisation du SI vise à :",
+   "choix": [
+    "construire des bâtiments",
+    "organiser le SI en blocs cohérents pour le faire évoluer progressivement",
+    "supprimer les données",
+    "tout externaliser"
+   ],
+   "bonne": 1,
+   "explication": "Analogie avec l'urbanisme."
+  },
+  {
+   "q": "La transition numérique concerne :",
+   "choix": [
+    "seulement le matériel",
+    "les processus, l'organisation et les métiers",
+    "uniquement les réseaux sociaux",
+    "la comptabilité papier"
+   ],
+   "bonne": 1,
+   "explication": "Transformation globale."
+  },
+  {
+   "q": "Internaliser le SI permet :",
+   "choix": [
+    "moins de maîtrise",
+    "une meilleure maîtrise et confidentialité",
+    "de supprimer les compétences internes",
+    "de ne rien payer"
+   ],
+   "bonne": 1,
+   "explication": "Mais avec des coûts fixes."
+  },
+  {
+   "q": "Des pénalités dans un contrat de prestation servent à :",
+   "choix": [
+    "récompenser le prestataire",
+    "sanctionner le non-respect des engagements de service",
+    "payer la TVA",
+    "protéger les données personnelles"
+   ],
+   "bonne": 1,
+   "explication": "Incitation au respect du SLA."
+  },
+  {
+   "q": "Une clause de confidentialité dans un contrat informatique :",
+   "choix": [
+    "est inutile",
+    "protège les données et informations de l'entreprise",
+    "fixe le prix",
+    "prévoit l'arbitrage"
+   ],
+   "bonne": 1,
+   "explication": "Surtout si le prestataire accède à des données sensibles."
+  },
+  {
+   "q": "Avant d'externaliser, il faut d'abord :",
+   "choix": [
+    "signer",
+    "analyser ses besoins et ses compétences internes",
+    "licencier",
+    "acheter des serveurs"
+   ],
+   "bonne": 1,
+   "explication": "Souvent lors d'un audit."
+  },
+  {
+   "q": "La propriété des développements spécifiques doit être prévue :",
+   "choix": [
+    "dans le contrat",
+    "nulle part",
+    "oralement",
+    "par le juge"
+   ],
+   "bonne": 0,
+   "explication": "Sinon le prestataire peut rester titulaire des droits."
+  },
+  {
+   "q": "Un taux de disponibilité de 99,9 % sur un an correspond à une indisponibilité maximale d'environ :",
+   "choix": [
+    "8,8 heures",
+    "88 heures",
+    "5 minutes",
+    "30 jours"
+   ],
+   "bonne": 0,
+   "explication": "0,1 % × 8 760 h ≈ 8,76 h."
+  },
+  {
+   "q": "La dématérialisation des notes de frais est un exemple :",
+   "choix": [
+    "de transition numérique",
+    "d'urbanisation physique",
+    "d'internalisation",
+    "de virtualisation"
+   ],
+   "bonne": 0,
+   "explication": "Processus transformé par le numérique."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une PME de 15 salariés sans informaticien subit des pannes fréquentes de son serveur. Internaliser ou externaliser ? Argumente.",
+   "corrige": "Externaliser semble adapté : pas de compétence interne, recruter un informaticien coûterait cher pour 15 postes. Un contrat d'infogérance ou un passage au cloud apporte expertise et disponibilité. Il faut prévoir dans le contrat un SLA (délai d'intervention, disponibilité), la sécurité et la confidentialité des données, la réversibilité et les pénalités."
+  },
+  {
+   "enonce": "Calcule l'indisponibilité maximale annuelle d'un service garanti à 99,5 %.",
+   "corrige": "Indisponibilité = 0,5 % × 8 760 h = 43,8 heures par an (environ 1 jour et 20 heures)."
+  },
+  {
+   "enonce": "Cite quatre clauses à vérifier avant de signer un contrat SaaS de logiciel comptable.",
+   "corrige": "1) Niveau de service (disponibilité, support, délais). 2) Sécurité et localisation des données, conformité RGPD (sous-traitance). 3) Réversibilité : export des données dans un format standard à la fin du contrat. 4) Prix, durée et conditions de résiliation ; aussi pénalités et sauvegardes."
+  }
+ ]
+}

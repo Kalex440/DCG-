@@ -1,0 +1,227 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-1",
+ "titre": "Appréhender le rôle du système d'information",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Donnée, information, connaissance",
+    "definition": "Donnée : fait brut (« 152 »). Information : donnée interprétée dans un contexte (« 152 commandes en novembre »). Connaissance : information assimilée qui permet d'agir (« les ventes doublent en novembre, il faut recruter »)."
+   },
+   {
+    "terme": "Qualité de l'information",
+    "definition": "Accessibilité, exactitude (fiabilité), actualité, pertinence, exhaustivité."
+   },
+   {
+    "terme": "Fonctions du SI",
+    "definition": "Collecter, traiter, stocker, diffuser et sécuriser l'information."
+   },
+   {
+    "terme": "Rôles du SI",
+    "definition": "Opérationnel (gérer les opérations quotidiennes), tactique (piloter et contrôler à moyen terme), stratégique (aider aux grandes décisions)."
+   },
+   {
+    "terme": "Ressources du SI",
+    "definition": "Matérielles (ordinateurs, serveurs, réseaux), logicielles (applications, systèmes), données, procédures (règles d'utilisation), et personnes."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Robert Reix",
+    "idee": "Le SI est un ensemble organisé de ressources permettant d'acquérir, traiter, stocker et communiquer des informations dans une organisation."
+   }
+  ],
+  "aRetenir": [
+   "Donnée → information → connaissance.",
+   "Qualité : accessible, exacte, actuelle, pertinente, exhaustive.",
+   "Fonctions : collecter, traiter, stocker, diffuser, sécuriser.",
+   "Le SI ≠ l'informatique : il inclut procédures et personnes."
+  ]
+ },
+ "questions": [
+  {
+   "q": "« 152 » isolé est :",
+   "choix": [
+    "une donnée",
+    "une information",
+    "une connaissance",
+    "un processus"
+   ],
+   "bonne": 0,
+   "explication": "Un fait brut sans contexte."
+  },
+  {
+   "q": "« 152 commandes en novembre » est :",
+   "choix": [
+    "une donnée",
+    "une information",
+    "un logiciel",
+    "une procédure"
+   ],
+   "bonne": 1,
+   "explication": "La donnée est mise en contexte."
+  },
+  {
+   "q": "Une information disponible au moment où on en a besoin respecte le critère :",
+   "choix": [
+    "d'exhaustivité",
+    "d'actualité / accessibilité",
+    "de pertinence",
+    "d'exactitude"
+   ],
+   "bonne": 1,
+   "explication": "Elle doit être à jour et accessible."
+  },
+  {
+   "q": "Une information qui contient tous les éléments nécessaires est :",
+   "choix": [
+    "exacte",
+    "exhaustive",
+    "pertinente",
+    "actuelle"
+   ],
+   "bonne": 1,
+   "explication": "Rien ne manque."
+  },
+  {
+   "q": "Une information utile pour la décision à prendre est :",
+   "choix": [
+    "pertinente",
+    "exhaustive",
+    "chiffrée",
+    "stockée"
+   ],
+   "bonne": 0,
+   "explication": "Adaptée au besoin."
+  },
+  {
+   "q": "Laquelle n'est PAS une fonction du SI ?",
+   "choix": [
+    "Collecter",
+    "Traiter",
+    "Stocker",
+    "Produire des biens matériels"
+   ],
+   "bonne": 3,
+   "explication": "Le SI gère l'information."
+  },
+  {
+   "q": "Le rôle stratégique du SI consiste à :",
+   "choix": [
+    "saisir les factures",
+    "aider aux décisions de long terme",
+    "réparer les ordinateurs",
+    "payer les salaires"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : tableaux de bord de direction."
+  },
+  {
+   "q": "La saisie des commandes clients relève du rôle :",
+   "choix": [
+    "stratégique",
+    "tactique",
+    "opérationnel",
+    "juridique"
+   ],
+   "bonne": 2,
+   "explication": "Activité quotidienne."
+  },
+  {
+   "q": "Une procédure, dans le SI, est :",
+   "choix": [
+    "un matériel",
+    "une règle qui décrit comment utiliser les ressources",
+    "un logiciel",
+    "une donnée"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : procédure de sauvegarde."
+  },
+  {
+   "q": "Le SI et le système informatique :",
+   "choix": [
+    "sont identiques",
+    "ne sont pas identiques : le SI inclut aussi les personnes et procédures",
+    "n'ont aucun lien",
+    "sont tous deux matériels"
+   ],
+   "bonne": 1,
+   "explication": "L'informatique est un support du SI."
+  },
+  {
+   "q": "Un tableau de bord mensuel pour un chef de service relève du rôle :",
+   "choix": [
+    "opérationnel",
+    "tactique",
+    "stratégique",
+    "technique"
+   ],
+   "bonne": 1,
+   "explication": "Pilotage à moyen terme."
+  },
+  {
+   "q": "Une donnée erronée dans la base nuit au critère :",
+   "choix": [
+    "d'actualité",
+    "d'exactitude",
+    "d'accessibilité",
+    "de pertinence"
+   ],
+   "bonne": 1,
+   "explication": "L'information doit être fiable."
+  },
+  {
+   "q": "Sécuriser l'information signifie notamment :",
+   "choix": [
+    "la rendre publique",
+    "la protéger contre la perte, l'altération et l'accès non autorisé",
+    "la supprimer",
+    "la dupliquer sans contrôle"
+   ],
+   "bonne": 1,
+   "explication": "Fonction de sécurisation."
+  },
+  {
+   "q": "La connaissance se distingue de l'information car elle :",
+   "choix": [
+    "est brute",
+    "est assimilée et permet d'agir",
+    "est stockée sur papier",
+    "est forcément chiffrée"
+   ],
+   "bonne": 1,
+   "explication": "Elle s'appuie sur l'expérience."
+  },
+  {
+   "q": "Les données font partie des ressources du SI :",
+   "choix": [
+    "vrai",
+    "faux",
+    "seulement si elles sont chiffrées",
+    "seulement dans le cloud"
+   ],
+   "bonne": 0,
+   "explication": "Avec le matériel, les logiciels, les procédures et les personnes."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Classe en donnée, information ou connaissance : a) « 38 », b) « 38 clients ont réclamé en octobre », c) « les réclamations augmentent après chaque changement de transporteur : il faut renégocier le contrat ».",
+   "corrige": "a) Donnée. b) Information. c) Connaissance (information interprétée qui guide l'action)."
+  },
+  {
+   "enonce": "Une agence immobilière publie des annonces de biens déjà vendus. Quel critère de qualité n'est pas respecté ? Conséquence ?",
+   "corrige": "L'actualité (l'information n'est pas à jour), donc aussi l'exactitude. Conséquences : perte de crédibilité, clients mécontents, temps perdu. Solution : mise à jour automatique des annonces depuis la base des ventes."
+  },
+  {
+   "enonce": "Donne un exemple de chaque rôle du SI dans un supermarché.",
+   "corrige": "Opérationnel : passage en caisse et mise à jour des stocks. Tactique : suivi hebdomadaire des ventes par rayon pour ajuster les commandes. Stratégique : analyse des ventes sur plusieurs années pour décider d'ouvrir un drive."
+  }
+ ]
+}

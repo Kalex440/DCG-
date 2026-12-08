@@ -1,0 +1,222 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-2",
+ "titre": "Identifier les acteurs du système d'information",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Acteurs internes",
+    "definition": "Utilisateurs ; direction des SI (DSI) et gestionnaires ; chefs de projet ; développeurs ; responsable des infrastructures ; data scientist ; data analyst ; responsable de la sécurité des SI (RSSI)."
+   },
+   {
+    "terme": "Acteurs externes",
+    "definition": "Partenaires, clients, fournisseurs (échanges de données), ESN (entreprises de services du numérique, ex-SSII), éditeurs de logiciels, hébergeurs."
+   },
+   {
+    "terme": "Data analyst / data scientist",
+    "definition": "Le data analyst exploite les données existantes pour produire des analyses et tableaux de bord ; le data scientist construit des modèles prédictifs (statistiques, machine learning)."
+   },
+   {
+    "terme": "RSSI",
+    "definition": "Définit et fait appliquer la politique de sécurité du SI, sensibilise les utilisateurs, gère les incidents."
+   },
+   {
+    "terme": "Interactions",
+    "definition": "Les gestionnaires du SI traduisent les besoins des métiers, pilotent les prestataires, arbitrent les priorités avec la direction."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Internes : utilisateurs, DSI, chefs de projet, développeurs, RSSI, data.",
+   "Externes : clients, fournisseurs, ESN, éditeurs.",
+   "Data analyst = analyse ; data scientist = modèles prédictifs.",
+   "RSSI = politique de sécurité."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le RSSI est responsable :",
+   "choix": [
+    "des ventes",
+    "de la sécurité du système d'information",
+    "de la paie",
+    "du marketing"
+   ],
+   "bonne": 1,
+   "explication": "Responsable de la sécurité des SI."
+  },
+  {
+   "q": "Une ESN est :",
+   "choix": [
+    "un client",
+    "une entreprise de services du numérique",
+    "une banque",
+    "un logiciel"
+   ],
+   "bonne": 1,
+   "explication": "Anciennement SSII."
+  },
+  {
+   "q": "Un éditeur de logiciel :",
+   "choix": [
+    "conçoit et commercialise des logiciels",
+    "répare les ordinateurs",
+    "saisit les factures",
+    "audite les comptes"
+   ],
+   "bonne": 0,
+   "explication": "Ex. : éditeur d'un PGI."
+  },
+  {
+   "q": "Le data scientist :",
+   "choix": [
+    "saisit les données",
+    "construit des modèles prédictifs à partir des données",
+    "installe les réseaux",
+    "rédige les contrats"
+   ],
+   "bonne": 1,
+   "explication": "Statistiques avancées, machine learning."
+  },
+  {
+   "q": "Le data analyst :",
+   "choix": [
+    "produit des analyses et tableaux de bord à partir des données",
+    "gère la sécurité",
+    "développe le système d'exploitation",
+    "vend des ordinateurs"
+   ],
+   "bonne": 0,
+   "explication": "Il aide à la décision."
+  },
+  {
+   "q": "Le directeur des SI (DSI) :",
+   "choix": [
+    "pilote l'ensemble du système d'information",
+    "est un fournisseur",
+    "est un client",
+    "est un auditeur externe"
+   ],
+   "bonne": 0,
+   "explication": "Il aligne le SI sur la stratégie."
+  },
+  {
+   "q": "Le chef de projet :",
+   "choix": [
+    "planifie et coordonne un projet",
+    "utilise seulement le logiciel",
+    "achète le matériel",
+    "est toujours externe"
+   ],
+   "bonne": 0,
+   "explication": "Délais, coûts, qualité."
+  },
+  {
+   "q": "Un client qui commande sur le site de l'entreprise est un acteur :",
+   "choix": [
+    "interne",
+    "externe",
+    "technique",
+    "juridique"
+   ],
+   "bonne": 1,
+   "explication": "Il interagit avec le SI."
+  },
+  {
+   "q": "Le responsable des infrastructures gère :",
+   "choix": [
+    "les serveurs, réseaux et matériels",
+    "les campagnes publicitaires",
+    "les recrutements",
+    "la comptabilité"
+   ],
+   "bonne": 0,
+   "explication": "La couche technique."
+  },
+  {
+   "q": "Les utilisateurs du SI sont :",
+   "choix": [
+    "seulement les informaticiens",
+    "tous les salariés qui utilisent le SI",
+    "seulement la direction",
+    "les clients uniquement"
+   ],
+   "bonne": 1,
+   "explication": "Ils sont aussi source de besoins."
+  },
+  {
+   "q": "Un développeur :",
+   "choix": [
+    "écrit et maintient des programmes",
+    "définit la stratégie",
+    "vend des produits",
+    "contrôle les comptes"
+   ],
+   "bonne": 0,
+   "explication": "Il code les applications."
+  },
+  {
+   "q": "Un hébergeur cloud est un acteur :",
+   "choix": [
+    "interne",
+    "externe",
+    "juridique",
+    "humain uniquement"
+   ],
+   "bonne": 1,
+   "explication": "Prestataire externe."
+  },
+  {
+   "q": "Les gestionnaires du SI font le lien entre :",
+   "choix": [
+    "les métiers et les solutions techniques",
+    "les clients et la banque",
+    "l'État et les salariés",
+    "les fournisseurs et les clients uniquement"
+   ],
+   "bonne": 0,
+   "explication": "Ils traduisent les besoins."
+  },
+  {
+   "q": "La sensibilisation des salariés au phishing relève surtout :",
+   "choix": [
+    "du data analyst",
+    "du RSSI",
+    "du comptable",
+    "du client"
+   ],
+   "bonne": 1,
+   "explication": "Volet humain de la sécurité."
+  },
+  {
+   "q": "Un fournisseur qui reçoit les commandes par échange de données informatisé (EDI) est :",
+   "choix": [
+    "un acteur externe du SI",
+    "un acteur interne",
+    "sans lien avec le SI",
+    "un RSSI"
+   ],
+   "bonne": 0,
+   "explication": "Le SI dépasse les frontières de l'entreprise."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une entreprise veut prévoir ses ventes de l'an prochain à partir de 5 ans d'historique et de la météo. Quel profil recruter ?",
+   "corrige": "Un data scientist : il construit un modèle prédictif (statistiques, machine learning) à partir de données historiques et externes. Un data analyst serait plutôt chargé des tableaux de bord sur les ventes passées."
+  },
+  {
+   "enonce": "Classe en acteurs internes ou externes : comptable salarié, ESN chargée de la maintenance, client, RSSI, éditeur du logiciel de paie.",
+   "corrige": "Internes : comptable salarié (utilisateur), RSSI. Externes : ESN, client, éditeur du logiciel de paie."
+  },
+  {
+   "enonce": "Après une attaque par rançongiciel, quel acteur interne doit piloter la réponse ? Donne deux de ses actions.",
+   "corrige": "Le RSSI. Actions : isoler les postes infectés et lancer la procédure de gestion d'incident (restauration à partir des sauvegardes) ; déclarer l'incident (CNIL si données personnelles touchées, dans les 72 h ; plainte) ; renforcer la sensibilisation des utilisateurs."
+  }
+ ]
+}

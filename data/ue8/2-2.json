@@ -1,0 +1,226 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-2",
+ "titre": "Manipuler des données avec SQL",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Requête de sélection",
+    "definition": "SELECT colonnes FROM table WHERE condition ORDER BY colonne [ASC|DESC]; Opérateurs : =, <>, <, >, BETWEEN, LIKE ('A%'), IN, IS NULL, AND, OR, NOT."
+   },
+   {
+    "terme": "Jointures",
+    "definition": "INNER JOIN : lignes qui ont une correspondance dans les deux tables. LEFT JOIN : toutes les lignes de la table de gauche, même sans correspondance (valeurs NULL). RIGHT JOIN : l'inverse. SELECT ... FROM COMMANDE INNER JOIN CLIENT ON COMMANDE.numClient = CLIENT.numClient."
+   },
+   {
+    "terme": "Regroupements",
+    "definition": "Fonctions : COUNT, SUM, AVG, MIN, MAX. GROUP BY regroupe les lignes ; HAVING filtre les groupes (après regroupement), WHERE filtre les lignes (avant)."
+   },
+   {
+    "terme": "Mise à jour",
+    "definition": "INSERT INTO table (colonnes) VALUES (...); UPDATE table SET colonne = valeur WHERE condition; DELETE FROM table WHERE condition; (attention : sans WHERE, toutes les lignes sont touchées)."
+   },
+   {
+    "terme": "Intégrité référentielle",
+    "definition": "Une clé étrangère doit toujours correspondre à une clé primaire existante : on ne peut pas créer une commande pour un client inexistant, ni supprimer un client qui a des commandes (sauf suppression en cascade)."
+   },
+   {
+    "terme": "Exportation",
+    "definition": "Les résultats peuvent être exportés (CSV, tableur) pour analyse."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "SELECT … FROM … WHERE … GROUP BY … HAVING … ORDER BY.",
+   "WHERE filtre les lignes, HAVING filtre les groupes.",
+   "LEFT JOIN garde toutes les lignes de gauche.",
+   "UPDATE / DELETE sans WHERE = toute la table."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Quelle clause filtre les lignes avant regroupement ?",
+   "choix": [
+    "HAVING",
+    "WHERE",
+    "ORDER BY",
+    "GROUP BY"
+   ],
+   "bonne": 1,
+   "explication": "HAVING filtre après regroupement."
+  },
+  {
+   "q": "Quelle clause trie le résultat ?",
+   "choix": [
+    "GROUP BY",
+    "ORDER BY",
+    "SORT",
+    "WHERE"
+   ],
+   "bonne": 1,
+   "explication": "ASC par défaut, DESC pour décroissant."
+  },
+  {
+   "q": "Pour compter le nombre de clients :",
+   "choix": [
+    "SELECT SUM(numClient) FROM CLIENT;",
+    "SELECT COUNT(*) FROM CLIENT;",
+    "SELECT TOTAL FROM CLIENT;",
+    "SELECT AVG(*) FROM CLIENT;"
+   ],
+   "bonne": 1,
+   "explication": "COUNT compte les lignes."
+  },
+  {
+   "q": "Pour afficher les clients dont le nom commence par « M » :",
+   "choix": [
+    "WHERE nom = 'M'",
+    "WHERE nom LIKE 'M%'",
+    "WHERE nom IN 'M'",
+    "WHERE nom > 'M'"
+   ],
+   "bonne": 1,
+   "explication": "% remplace n'importe quelle suite de caractères."
+  },
+  {
+   "q": "Un INNER JOIN entre CLIENT et COMMANDE renvoie :",
+   "choix": [
+    "tous les clients",
+    "seulement les clients ayant au moins une commande (et leurs commandes)",
+    "seulement les commandes sans client",
+    "rien"
+   ],
+   "bonne": 1,
+   "explication": "Correspondance dans les deux tables."
+  },
+  {
+   "q": "Pour lister aussi les clients sans commande, on utilise :",
+   "choix": [
+    "INNER JOIN",
+    "CLIENT LEFT JOIN COMMANDE",
+    "GROUP BY",
+    "HAVING"
+   ],
+   "bonne": 1,
+   "explication": "Les colonnes de COMMANDE seront NULL."
+  },
+  {
+   "q": "Pour afficher le chiffre d'affaires par client :",
+   "choix": [
+    "GROUP BY numClient avec SUM(montant)",
+    "ORDER BY montant",
+    "WHERE SUM(montant)",
+    "HAVING sans GROUP BY"
+   ],
+   "bonne": 0,
+   "explication": "On regroupe puis on agrège."
+  },
+  {
+   "q": "Pour garder seulement les clients dont le total dépasse 10 000 € :",
+   "choix": [
+    "WHERE SUM(montant) > 10000",
+    "HAVING SUM(montant) > 10000",
+    "ORDER BY 10000",
+    "LIKE 10000"
+   ],
+   "bonne": 1,
+   "explication": "Condition sur un agrégat → HAVING."
+  },
+  {
+   "q": "UPDATE PRODUIT SET prix = prix * 1.05; sans WHERE :",
+   "choix": [
+    "ne fait rien",
+    "augmente le prix de tous les produits de 5 %",
+    "supprime les produits",
+    "provoque une erreur"
+   ],
+   "bonne": 1,
+   "explication": "Attention aux mises à jour globales."
+  },
+  {
+   "q": "Pour supprimer le client n° 12 :",
+   "choix": [
+    "DELETE CLIENT 12;",
+    "DELETE FROM CLIENT WHERE numClient = 12;",
+    "DROP CLIENT 12;",
+    "REMOVE 12;"
+   ],
+   "bonne": 1,
+   "explication": "Syntaxe DELETE FROM … WHERE."
+  },
+  {
+   "q": "L'intégrité référentielle empêche :",
+   "choix": [
+    "de créer une commande pour un client inexistant",
+    "de trier",
+    "de compter",
+    "d'exporter"
+   ],
+   "bonne": 0,
+   "explication": "La clé étrangère doit exister."
+  },
+  {
+   "q": "Pour ajouter un produit :",
+   "choix": [
+    "INSERT INTO PRODUIT (ref, libelle, prix) VALUES ('P10', 'Stylo', 1.5);",
+    "ADD PRODUIT 'P10';",
+    "UPDATE PRODUIT 'P10';",
+    "SELECT INTO PRODUIT;"
+   ],
+   "bonne": 0,
+   "explication": "INSERT INTO … VALUES."
+  },
+  {
+   "q": "BETWEEN 100 AND 200 inclut :",
+   "choix": [
+    "les bornes 100 et 200",
+    "aucune borne",
+    "seulement 100",
+    "seulement 200"
+   ],
+   "bonne": 0,
+   "explication": "Bornes incluses."
+  },
+  {
+   "q": "Pour trouver les commandes sans date :",
+   "choix": [
+    "WHERE date = 0",
+    "WHERE date IS NULL",
+    "WHERE date = ''",
+    "WHERE NOT date"
+   ],
+   "bonne": 1,
+   "explication": "On teste NULL avec IS NULL."
+  },
+  {
+   "q": "AVG(prix) renvoie :",
+   "choix": [
+    "le prix maximal",
+    "la moyenne des prix",
+    "le nombre de prix",
+    "la somme des prix"
+   ],
+   "bonne": 1,
+   "explication": "Fonction d'agrégation moyenne."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Schéma : CLIENT(numClient, nom, ville) ; COMMANDE(numCmd, dateCmd, montant, #numClient). Écris la requête qui affiche le nom des clients et le montant de leurs commandes passées en 2026, du montant le plus élevé au plus faible.",
+   "corrige": "SELECT CLIENT.nom, COMMANDE.montant\nFROM CLIENT INNER JOIN COMMANDE ON CLIENT.numClient = COMMANDE.numClient\nWHERE COMMANDE.dateCmd BETWEEN '2026-01-01' AND '2026-12-31'\nORDER BY COMMANDE.montant DESC;"
+  },
+  {
+   "enonce": "Avec le même schéma, affiche pour chaque ville le nombre de commandes et le total des montants, seulement pour les villes dont le total dépasse 5 000 €.",
+   "corrige": "SELECT CLIENT.ville, COUNT(COMMANDE.numCmd) AS nbCommandes, SUM(COMMANDE.montant) AS total\nFROM CLIENT INNER JOIN COMMANDE ON CLIENT.numClient = COMMANDE.numClient\nGROUP BY CLIENT.ville\nHAVING SUM(COMMANDE.montant) > 5000;"
+  },
+  {
+   "enonce": "Liste les clients qui n'ont jamais passé de commande.",
+   "corrige": "SELECT CLIENT.numClient, CLIENT.nom\nFROM CLIENT LEFT JOIN COMMANDE ON CLIENT.numClient = COMMANDE.numClient\nWHERE COMMANDE.numCmd IS NULL;"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "4-1",
+ "titre": "Respecter la réglementation sur les données et les outils",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Données personnelles",
+    "definition": "Toute information se rapportant à une personne physique identifiée ou identifiable (nom, e-mail, adresse IP, photo)."
+   },
+   {
+    "terme": "Données sensibles",
+    "definition": "Origine raciale ou ethnique, opinions politiques, convictions religieuses, appartenance syndicale, santé, orientation sexuelle, données génétiques ou biométriques : traitement interdit sauf exceptions."
+   },
+   {
+    "terme": "Obligations du responsable de traitement (RGPD)",
+    "definition": "Base légale (consentement, contrat, obligation légale, intérêt légitime…), finalité déterminée, minimisation, durée de conservation limitée, sécurité, registre des traitements, information des personnes, notification des violations à la CNIL dans les 72 heures, analyse d'impact si risque élevé, désignation d'un DPO dans certains cas."
+   },
+   {
+    "terme": "Droits des personnes",
+    "definition": "Accès, rectification, effacement (droit à l'oubli), opposition, limitation, portabilité."
+   },
+   {
+    "terme": "CNIL",
+    "definition": "Autorité nationale de protection des données : conseille, contrôle et sanctionne (jusqu'à 20 millions d'euros ou 4 % du chiffre d'affaires mondial)."
+   },
+   {
+    "terme": "Licences logicielles",
+    "definition": "Propriétaire (usage contre paiement, code fermé), libre (liberté d'utiliser, étudier, modifier, redistribuer ; copyleft comme la GPL), open source permissive (MIT), gratuiciel (freeware), partagiciel (shareware)."
+   },
+   {
+    "terme": "Règlement européen sur l'IA (IA Act)",
+    "definition": "Adopté en 2024, approche par les risques : risque inacceptable (interdit, ex. notation sociale), haut risque (obligations strictes, ex. tri de CV), risque limité (obligation de transparence, ex. chatbot), risque minimal."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "RGPD : finalité, minimisation, durée limitée, sécurité.",
+   "Violation de données : notifier la CNIL sous 72 h.",
+   "Droits : accès, rectification, effacement, opposition, portabilité.",
+   "Sanction max : 20 M€ ou 4 % du CA mondial.",
+   "IA Act : approche par les risques."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Une adresse e-mail nominative est :",
+   "choix": [
+    "une donnée anonyme",
+    "une donnée personnelle",
+    "une donnée sensible",
+    "une donnée publique libre"
+   ],
+   "bonne": 1,
+   "explication": "Elle identifie une personne."
+  },
+  {
+   "q": "Une donnée de santé est :",
+   "choix": [
+    "une donnée ordinaire",
+    "une donnée sensible",
+    "une donnée anonyme",
+    "une donnée comptable"
+   ],
+   "bonne": 1,
+   "explication": "Catégorie particulière."
+  },
+  {
+   "q": "Le principe de minimisation impose :",
+   "choix": [
+    "de collecter le maximum",
+    "de ne collecter que les données nécessaires à la finalité",
+    "de tout supprimer",
+    "de vendre les données"
+   ],
+   "bonne": 1,
+   "explication": "Pas de collecte « au cas où »."
+  },
+  {
+   "q": "En cas de violation de données à risque, le responsable doit notifier la CNIL dans :",
+   "choix": [
+    "24 heures",
+    "72 heures",
+    "15 jours",
+    "1 mois"
+   ],
+   "bonne": 1,
+   "explication": "Article 33 du RGPD."
+  },
+  {
+   "q": "Le droit à la portabilité permet :",
+   "choix": [
+    "de récupérer ses données dans un format réutilisable",
+    "de supprimer la CNIL",
+    "de vendre ses données",
+    "d'accéder aux données des autres"
+   ],
+   "bonne": 0,
+   "explication": "Pour les transférer à un autre service."
+  },
+  {
+   "q": "La sanction maximale prévue par le RGPD est :",
+   "choix": [
+    "10 000 €",
+    "20 millions d'euros ou 4 % du CA mondial",
+    "1 % du bénéfice",
+    "une simple mise en demeure"
+   ],
+   "bonne": 1,
+   "explication": "Le montant le plus élevé est retenu."
+  },
+  {
+   "q": "Le registre des traitements recense :",
+   "choix": [
+    "les salariés",
+    "les traitements de données personnelles de l'organisme",
+    "les factures",
+    "les logiciels achetés"
+   ],
+   "bonne": 1,
+   "explication": "Obligation de documentation."
+  },
+  {
+   "q": "La CNIL est :",
+   "choix": [
+    "un tribunal",
+    "l'autorité française de protection des données",
+    "un éditeur de logiciel",
+    "un syndicat"
+   ],
+   "bonne": 1,
+   "explication": "Autorité administrative indépendante."
+  },
+  {
+   "q": "Une licence GPL est :",
+   "choix": [
+    "propriétaire",
+    "libre avec copyleft (les versions modifiées doivent rester libres)",
+    "un shareware",
+    "interdite en entreprise"
+   ],
+   "bonne": 1,
+   "explication": "Logiciel libre."
+  },
+  {
+   "q": "Un logiciel propriétaire :",
+   "choix": [
+    "a un code source librement modifiable",
+    "est utilisé selon les conditions fixées par l'éditeur, code fermé",
+    "est toujours gratuit",
+    "n'a pas de licence"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : la plupart des suites commerciales."
+  },
+  {
+   "q": "Selon l'IA Act, la notation sociale des citoyens est :",
+   "choix": [
+    "à risque minimal",
+    "interdite (risque inacceptable)",
+    "à risque limité",
+    "autorisée librement"
+   ],
+   "bonne": 1,
+   "explication": "Pratique prohibée."
+  },
+  {
+   "q": "Un outil d'IA de tri des CV est classé :",
+   "choix": [
+    "risque minimal",
+    "haut risque",
+    "interdit",
+    "hors champ"
+   ],
+   "bonne": 1,
+   "explication": "Emploi : domaine à haut risque."
+  },
+  {
+   "q": "Un chatbot doit au minimum :",
+   "choix": [
+    "cacher qu'il est une IA",
+    "informer l'utilisateur qu'il échange avec une IA",
+    "collecter des données sensibles",
+    "être payant"
+   ],
+   "bonne": 1,
+   "explication": "Obligation de transparence."
+  },
+  {
+   "q": "La finalité d'un traitement doit être :",
+   "choix": [
+    "vague",
+    "déterminée, explicite et légitime",
+    "secrète",
+    "modifiable librement"
+   ],
+   "bonne": 1,
+   "explication": "Principe de limitation des finalités."
+  },
+  {
+   "q": "Un DPO est :",
+   "choix": [
+    "un délégué à la protection des données",
+    "un directeur financier",
+    "un pare-feu",
+    "un logiciel"
+   ],
+   "bonne": 0,
+   "explication": "Obligatoire dans certains cas (organismes publics, suivi à grande échelle)."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Un e-commerçant veut conserver indéfiniment les données de tous ses prospects, y compris leur date de naissance et leur religion « pour mieux cibler ». Analyse au regard du RGPD.",
+   "corrige": "Plusieurs manquements : durée de conservation illimitée (il faut une durée limitée, en pratique 3 ans après le dernier contact pour un prospect selon la CNIL) ; minimisation non respectée (la date de naissance n'est utile que si justifiée) ; la religion est une donnée sensible, dont le traitement est interdit sauf exceptions qui ne s'appliquent pas ici. Il doit aussi informer les personnes et avoir une base légale (consentement pour la prospection par mail)."
+  },
+  {
+   "enonce": "Un client demande à une entreprise quelles données elle détient sur lui et veut qu'elles soient effacées. Que doit faire l'entreprise ?",
+   "corrige": "Répondre au droit d'accès (copie des données, finalités, destinataires, durée) et au droit à l'effacement, en principe dans un délai d'un mois, sauf si une obligation légale impose de conserver certaines données (ex. factures pendant 10 ans pour la comptabilité). Vérifier l'identité du demandeur."
+  },
+  {
+   "enonce": "Une entreprise veut utiliser un logiciel sous licence GPL, le modifier et le revendre. Est-ce possible ?",
+   "corrige": "Oui, la GPL autorise l'usage, la modification et la redistribution, y compris commerciale. Mais avec le copyleft, la version modifiée distribuée doit rester sous GPL, avec son code source accessible aux utilisateurs. Elle ne peut pas la transformer en logiciel propriétaire fermé."
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-1",
+ "titre": "Étudier les processus de l'organisation",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Processus",
+    "definition": "Ensemble d'activités coordonnées qui transforment des éléments d'entrée en résultats ayant de la valeur pour un client (interne ou externe)."
+   },
+   {
+    "terme": "Typologie",
+    "definition": "Processus métiers (opérationnels, créent la valeur : vendre, produire), support (aident les métiers : paie, informatique), de pilotage (orientent : stratégie, contrôle de gestion)."
+   },
+   {
+    "terme": "BPMN 2.0 (diagramme de collaboration)",
+    "definition": "Piscines (pools) = participants ; couloirs (lanes) = acteurs internes ; événements (cercles : début, intermédiaire, fin) ; activités (rectangles arrondis) ; passerelles (losanges : exclusive X, parallèle +) ; flux de séquence (trait plein, dans une piscine) ; flux de messages (pointillés, entre piscines) ; objets de données."
+   },
+   {
+    "terme": "CRUD",
+    "definition": "Actions élémentaires sur les données : Create (créer, INSERT), Read (lire, SELECT), Update (modifier, UPDATE), Delete (supprimer, DELETE)."
+   },
+   {
+    "terme": "Droits des utilisateurs",
+    "definition": "Chaque acteur reçoit les seuls droits nécessaires sur les tables (lecture, insertion, modification, suppression) : principe du moindre privilège. En SQL : GRANT et REVOKE."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Métier / support / pilotage.",
+   "Flux de séquence (plein) dans une piscine ; flux de messages (pointillés) entre piscines.",
+   "Passerelle exclusive = un seul chemin ; parallèle = tous les chemins.",
+   "CRUD = créer, lire, modifier, supprimer.",
+   "Moindre privilège."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le processus « vente » est un processus :",
+   "choix": [
+    "support",
+    "métier",
+    "de pilotage",
+    "technique"
+   ],
+   "bonne": 1,
+   "explication": "Il crée directement de la valeur pour le client."
+  },
+  {
+   "q": "La gestion de la paie est un processus :",
+   "choix": [
+    "métier",
+    "support",
+    "de pilotage",
+    "externe"
+   ],
+   "bonne": 1,
+   "explication": "Elle aide les processus métiers."
+  },
+  {
+   "q": "L'élaboration du budget est un processus :",
+   "choix": [
+    "support",
+    "métier",
+    "de pilotage",
+    "logistique"
+   ],
+   "bonne": 2,
+   "explication": "Il oriente l'organisation."
+  },
+  {
+   "q": "En BPMN, une piscine (pool) représente :",
+   "choix": [
+    "une activité",
+    "un participant (organisation ou acteur externe)",
+    "une donnée",
+    "une décision"
+   ],
+   "bonne": 1,
+   "explication": "Les couloirs subdivisent la piscine."
+  },
+  {
+   "q": "Le flux de messages en BPMN :",
+   "choix": [
+    "relie deux activités d'une même piscine",
+    "relie deux piscines (participants différents)",
+    "est un événement",
+    "remplace la passerelle"
+   ],
+   "bonne": 1,
+   "explication": "Trait en pointillés."
+  },
+  {
+   "q": "Le flux de séquence relie :",
+   "choix": [
+    "deux piscines",
+    "les éléments à l'intérieur d'une même piscine",
+    "deux bases de données",
+    "deux couloirs de piscines différentes"
+   ],
+   "bonne": 1,
+   "explication": "Trait plein avec flèche."
+  },
+  {
+   "q": "Une passerelle exclusive (X) signifie :",
+   "choix": [
+    "tous les chemins sont suivis",
+    "un seul chemin est suivi selon une condition",
+    "le processus s'arrête",
+    "un message est envoyé"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : stock suffisant ? oui / non."
+  },
+  {
+   "q": "Une passerelle parallèle (+) signifie :",
+   "choix": [
+    "un seul chemin",
+    "tous les chemins sont suivis en même temps",
+    "une erreur",
+    "la fin du processus"
+   ],
+   "bonne": 1,
+   "explication": "Activités simultanées."
+  },
+  {
+   "q": "Un événement de début est représenté par :",
+   "choix": [
+    "un rectangle",
+    "un cercle à trait fin",
+    "un losange",
+    "un cercle à trait épais"
+   ],
+   "bonne": 1,
+   "explication": "Le cercle épais est l'événement de fin."
+  },
+  {
+   "q": "Une activité est représentée par :",
+   "choix": [
+    "un rectangle aux coins arrondis",
+    "un losange",
+    "un cercle",
+    "une flèche"
+   ],
+   "bonne": 0,
+   "explication": "Une tâche réalisée par un acteur."
+  },
+  {
+   "q": "Dans CRUD, le « U » correspond à :",
+   "choix": [
+    "Use",
+    "Update (modifier)",
+    "Upload",
+    "Unique"
+   ],
+   "bonne": 1,
+   "explication": "UPDATE en SQL."
+  },
+  {
+   "q": "Lire les données correspond en SQL à :",
+   "choix": [
+    "INSERT",
+    "SELECT",
+    "DELETE",
+    "GRANT"
+   ],
+   "bonne": 1,
+   "explication": "R = Read."
+  },
+  {
+   "q": "Le principe du moindre privilège consiste à :",
+   "choix": [
+    "donner tous les droits à tous",
+    "donner à chacun uniquement les droits nécessaires",
+    "interdire toute lecture",
+    "partager les mots de passe"
+   ],
+   "bonne": 1,
+   "explication": "Limite les erreurs et fraudes."
+  },
+  {
+   "q": "En SQL, accorder un droit se fait avec :",
+   "choix": [
+    "GRANT",
+    "REVOKE",
+    "ALLOW",
+    "SELECT"
+   ],
+   "bonne": 0,
+   "explication": "REVOKE retire un droit."
+  },
+  {
+   "q": "Un couloir (lane) dans une piscine représente :",
+   "choix": [
+    "un acteur ou service interne",
+    "un client externe",
+    "une base de données",
+    "un message"
+   ],
+   "bonne": 0,
+   "explication": "Ex. : service commercial, entrepôt."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Décris en BPMN (en texte) le processus de commande : le client envoie une commande ; le service commercial vérifie le stock ; si le stock est suffisant, l'entrepôt prépare et expédie et le commercial facture ; sinon le commercial informe le client du délai.",
+   "corrige": "Piscine CLIENT et piscine ENTREPRISE (couloirs Commercial et Entrepôt). Flux de messages : commande du client vers Commercial. Commercial : événement de début (réception commande) → activité « Vérifier le stock » → passerelle exclusive « Stock suffisant ? ». Oui → passerelle parallèle : Entrepôt « Préparer et expédier » et Commercial « Facturer », puis jonction → événement de fin. Non → « Informer du délai » (flux de message vers le client) → fin."
+  },
+  {
+   "enonce": "Pour la table COMMANDE, indique les droits CRUD de : commercial, comptable, stagiaire.",
+   "corrige": "Commercial : créer, lire, modifier ses commandes (pas supprimer). Comptable : lire (et modifier le statut de paiement). Stagiaire : lecture seule. Suppression réservée à un responsable. C'est l'application du moindre privilège."
+  },
+  {
+   "enonce": "Écris l'instruction SQL qui donne au rôle comptable le droit de lire et modifier la table FACTURE.",
+   "corrige": "GRANT SELECT, UPDATE ON FACTURE TO comptable;"
+  }
+ ]
+}

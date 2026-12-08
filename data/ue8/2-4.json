@@ -1,0 +1,222 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-4",
+ "titre": "Auditer une feuille de calcul et programmer en VBA",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Outils d'audit",
+    "definition": "Repérer les antécédents et dépendants, afficher les formules, vérification des erreurs, évaluation de formule pas à pas."
+   },
+   {
+    "terme": "Jeux d'essai",
+    "definition": "Tester le modèle avec des valeurs dont on connaît le résultat, y compris les cas limites (seuils, valeurs nulles, cellules vides)."
+   },
+   {
+    "terme": "Contrôles de cohérence",
+    "definition": "Formules de vérification (ex. total des lignes = total des colonnes), validation des données (liste déroulante, bornes), mise en forme conditionnelle pour signaler les anomalies."
+   },
+   {
+    "terme": "Protection",
+    "definition": "Verrouiller les cellules de formules, protéger la feuille et le classeur par mot de passe, laisser déverrouillées les seules cellules de saisie."
+   },
+   {
+    "terme": "Macro et VBA",
+    "definition": "Une macro automatise une suite d'actions (enregistrée ou écrite en VBA). Syntaxe : Sub NomMacro() … End Sub ; variables (Dim x As Integer) ; affectation (x = 5) ; alternative (If … Then … Else … End If) ; boucles (For i = 1 To 10 … Next i, Do While … Loop)."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Jeu d'essai : tester les cas normaux et les cas limites.",
+   "Protéger les formules, déverrouiller les saisies.",
+   "Validation des données pour limiter les erreurs de saisie.",
+   "VBA : Sub/End Sub, If/End If, For/Next."
+  ]
+ },
+ "questions": [
+  {
+   "q": "« Repérer les antécédents » permet de voir :",
+   "choix": [
+    "les cellules dont dépend la formule",
+    "les macros",
+    "les fichiers liés",
+    "les graphiques"
+   ],
+   "bonne": 0,
+   "explication": "Outil d'audit des formules."
+  },
+  {
+   "q": "Un jeu d'essai sert à :",
+   "choix": [
+    "décorer la feuille",
+    "vérifier que le modèle donne les résultats attendus",
+    "protéger le classeur",
+    "importer des données"
+   ],
+   "bonne": 1,
+   "explication": "On compare avec des résultats connus."
+  },
+  {
+   "q": "Pour tester une formule à seuil de 1 000 €, il faut notamment essayer :",
+   "choix": [
+    "seulement 500",
+    "999, 1 000 et 1 001",
+    "seulement 1 000 000",
+    "aucune valeur"
+   ],
+   "bonne": 1,
+   "explication": "Cas limites autour du seuil."
+  },
+  {
+   "q": "La validation des données permet :",
+   "choix": [
+    "de limiter les saisies possibles dans une cellule",
+    "de calculer la TVA",
+    "de supprimer les doublons",
+    "de créer un graphique"
+   ],
+   "bonne": 0,
+   "explication": "Ex. : liste déroulante."
+  },
+  {
+   "q": "Pour éviter qu'un utilisateur écrase une formule :",
+   "choix": [
+    "on la colore",
+    "on verrouille la cellule et on protège la feuille",
+    "on la recopie",
+    "on l'efface"
+   ],
+   "bonne": 1,
+   "explication": "Les cellules sont verrouillées par défaut, la protection les rend effectives."
+  },
+  {
+   "q": "Une mise en forme conditionnelle peut :",
+   "choix": [
+    "signaler visuellement une anomalie",
+    "protéger la feuille",
+    "écrire une macro",
+    "trier les données"
+   ],
+   "bonne": 0,
+   "explication": "Ex. : stock négatif en rouge."
+  },
+  {
+   "q": "Une macro VBA commence par :",
+   "choix": [
+    "Begin",
+    "Sub NomMacro()",
+    "Start",
+    "Function()"
+   ],
+   "bonne": 1,
+   "explication": "Et se termine par End Sub."
+  },
+  {
+   "q": "Déclarer une variable entière :",
+   "choix": [
+    "Dim n As Integer",
+    "Var n = int",
+    "Int n",
+    "Set n Integer"
+   ],
+   "bonne": 0,
+   "explication": "Dim … As …"
+  },
+  {
+   "q": "Une structure alternative VBA se termine par :",
+   "choix": [
+    "End Sub",
+    "End If",
+    "Next",
+    "Loop"
+   ],
+   "bonne": 1,
+   "explication": "If … Then … Else … End If."
+  },
+  {
+   "q": "For i = 1 To 10 … Next i répète le bloc :",
+   "choix": [
+    "1 fois",
+    "10 fois",
+    "11 fois",
+    "indéfiniment"
+   ],
+   "bonne": 1,
+   "explication": "i prend les valeurs de 1 à 10."
+  },
+  {
+   "q": "Do While condition … Loop répète :",
+   "choix": [
+    "tant que la condition est vraie",
+    "une seule fois",
+    "jusqu'à 10",
+    "jamais"
+   ],
+   "bonne": 0,
+   "explication": "Attention aux boucles infinies."
+  },
+  {
+   "q": "En VBA, Range(\"B2\").Value = 100 :",
+   "choix": [
+    "lit B2",
+    "écrit 100 dans B2",
+    "supprime B2",
+    "colore B2"
+   ],
+   "bonne": 1,
+   "explication": "Affectation d'une valeur à une cellule."
+  },
+  {
+   "q": "Cells(i, 2) désigne :",
+   "choix": [
+    "la cellule ligne i, colonne 2 (B)",
+    "la colonne i",
+    "la feuille 2",
+    "la cellule B2 toujours"
+   ],
+   "bonne": 0,
+   "explication": "Cells(ligne, colonne)."
+  },
+  {
+   "q": "Une formule de contrôle de cohérence peut être :",
+   "choix": [
+    "=SI(SOMME(B2:B10)=B11;\"OK\";\"Erreur\")",
+    "=AUJOURDHUI()",
+    "=B2",
+    "=TEXTE(B2)"
+   ],
+   "bonne": 0,
+   "explication": "Vérifie qu'un total est juste."
+  },
+  {
+   "q": "L'enregistreur de macros :",
+   "choix": [
+    "écrit automatiquement le code VBA des actions effectuées",
+    "protège la feuille",
+    "calcule la TVA",
+    "crée un TCD"
+   ],
+   "bonne": 0,
+   "explication": "Point de départ pratique."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Propose un jeu d'essai pour la formule de remise : 0 % sous 1 000 €, 5 % de 1 000 à 4 999,99 €, 10 % à partir de 5 000 €.",
+   "corrige": "Valeurs à tester et résultats attendus : 0 € → 0 % ; 999,99 € → 0 % ; 1 000 € → 5 % ; 4 999,99 € → 5 % ; 5 000 € → 10 % ; 12 000 € → 10 % ; cellule vide → 0 % (ou message). On compare le résultat de la formule à ces valeurs."
+  },
+  {
+   "enonce": "Écris une macro VBA qui parcourt les lignes 2 à 100 et écrit « À relancer » en colonne D quand le montant dû en colonne C est supérieur à 0.",
+   "corrige": "Sub Relances()\n    Dim i As Integer\n    For i = 2 To 100\n        If Cells(i, 3).Value > 0 Then\n            Cells(i, 4).Value = \"À relancer\"\n        Else\n            Cells(i, 4).Value = \"\"\n        End If\n    Next i\nEnd Sub"
+  },
+  {
+   "enonce": "Une feuille de devis est utilisée par plusieurs commerciaux qui modifient parfois les formules par erreur. Que proposes-tu ?",
+   "corrige": "1) Déverrouiller uniquement les cellules de saisie (client, quantités), verrouiller le reste et protéger la feuille par mot de passe. 2) Ajouter une validation des données (quantités entières positives, liste des produits). 3) Mettre une formule de contrôle (total recalculé) et une mise en forme conditionnelle pour signaler les anomalies."
+  }
+ ]
+}

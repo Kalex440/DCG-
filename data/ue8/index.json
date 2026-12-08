@@ -1,0 +1,368 @@
+{
+  "ue": "ue8",
+  "titre": "Systèmes d'information de gestion",
+  "drive": "https://drive.google.com/drive/folders/1qK4PE8CMV9vBHjz5UsP6Cl20_zEEu0aI",
+  "dcg": "https://drive.google.com/drive/folders/1ItL19bvq9yClqHwbMm4q8msY2E2OwCxp",
+  "chapitres": [
+    {
+      "id": "0-0",
+      "partie": 0,
+      "titre": "Méthode de l'épreuve et ressources",
+      "drive": [
+        {
+          "titre": "109b2d_d5726112098b4040b5894cc369803fa4",
+          "url": "https://drive.google.com/file/d/1CCeFxXs2TRcLiniYyAhl3BP22jQlUyDs/view?usp=drivesdk"
+        },
+        {
+          "titre": "109b2d_fabf340873634fc48da55945c31233e6",
+          "url": "https://drive.google.com/file/d/1xB87_e-haQNgDV0tF2u3lkbHaWu_1i-r/view?usp=drivesdk"
+        },
+        {
+          "titre": "DCG_UE08_Systemes_information_gestion_Cahier_progression",
+          "url": "https://drive.google.com/file/d/1134z_XRGkXlUFtwSg5FVtFJIRKgBotsr/view?usp=drivesdk"
+        },
+        {
+          "titre": "PROGRAMME COMPLET DE L'UE 8",
+          "url": "https://drive.google.com/file/d/1eHsCO9NkjBh4CxlvoZOIAujSKVpDxEfh/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours SIG – UE8 (fiches DCG)",
+          "url": "https://docs.google.com/document/d/1T92U69-zLaix4VJNZEO6b30GcxHBuF-AtnHwqLdyBbI/edit?usp=drivesdk&ouid=103710888890379609500"
+        },
+        {
+          "titre": "186 flashcards DCG UE8 SIG",
+          "url": "https://drive.google.com/file/d/1IqkohwfVgrR2BUmn2DsM0hhPAtr_dBiz/view?usp=drivesdk"
+        },
+        {
+          "titre": "DCG UE8 - Formules Excel",
+          "url": "https://drive.google.com/file/d/12G_QK1MCn7YOZ-jW7RGUJEdOhMNesoCE/view?usp=drivesdk"
+        },
+        {
+          "titre": "Réussir l'UE8 du DCG",
+          "url": "https://drive.google.com/file/d/1Xtu2DKypysk1m1b4I1YrTJcJGJdBJXKe/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "1-1",
+      "partie": 1,
+      "titre": "Appréhender le rôle du système d'information",
+      "drive": [
+        {
+          "titre": "Cours 1 _ Rôle du SI, qualité de l’information et ressources",
+          "url": "https://drive.google.com/file/d/1--3_aHMuFS7cJIW8am-BGWkZMI36Hek8/view?usp=drivesdk"
+        },
+        {
+          "titre": "🎓 Quiz - Rôle du SI, qualité de l'information et ressources",
+          "url": "https://drive.google.com/file/d/1fEiJ1PZJcy-65fz1N4_48suPSaziIoc-/view?usp=drivesdk"
+        },
+        {
+          "titre": "S2P1C1_Role_du_SI_qualite_information_ressources",
+          "url": "https://drive.google.com/file/d/1jJtDWNSLgUyz69ZB6iu_J-Sflla4BAck/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "1-2",
+      "partie": 1,
+      "titre": "Identifier les acteurs du système d'information",
+      "drive": [
+        {
+          "titre": "Cours 1 _ Acteurs du SI, rôles & responsabilités",
+          "url": "https://drive.google.com/file/d/1HpxIkDLtqeUoJnU3W1lWQF0h-VXgxAn_/view?usp=drivesdk"
+        },
+        {
+          "titre": "S2P2C1_Acteurs_du_SI_roles_responsabilites",
+          "url": "https://drive.google.com/file/d/1H0T3L79XmQFEnM4QGrTfIf8xJYHLyn5n/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "1-3",
+      "partie": 1,
+      "titre": "Comprendre l'infrastructure technique du SI",
+      "drive": [
+        {
+          "titre": "Cours 2 _ Architecture client_serveur, composants & OS",
+          "url": "https://drive.google.com/file/d/1rgAGG-pWyzHiJ91CmQeYB0oJjKCDh4eQ/view?usp=drivesdk"
+        },
+        {
+          "titre": "🎓 Quiz - Accès, réseaux & protocoles",
+          "url": "https://drive.google.com/file/d/1d2vLg25j5-13uKuexFz5f6-QgX3dlHhP/view?usp=drivesdk"
+        },
+        {
+          "titre": "🎓 Quiz - Architecture client_serveur, composants & OS",
+          "url": "https://drive.google.com/file/d/155ih0_1MLzQPv_qHoTr-TsmYJGchWg20/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 1 _ Accès, réseaux & protocoles",
+          "url": "https://drive.google.com/file/d/1Meq9IPN4fiuKbGkkNDZBoYw1hFz4O-lu/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "1-4",
+      "partie": 1,
+      "titre": "Appréhender les solutions informatiques du SI",
+      "drive": [
+        {
+          "titre": "Cours 3 _ Interopérabilité & formats d'échange (XML)",
+          "url": "https://drive.google.com/file/d/1xAhk62ZCyD1di7hzuEpPYZqTfHprBCts/view?usp=drivesdk"
+        },
+        {
+          "titre": "🎓 Quiz - Interopérabilité & formats d'échange (XML)",
+          "url": "https://drive.google.com/file/d/1j7CvEZ-Jf7dVjoNJacKRf2kLLpxts8wf/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 4 - Documents électroniques légaux & procédures d'échanges dématérialisées",
+          "url": "https://drive.google.com/file/d/1hJJyw0gjgrjqYtWad6ovp6Rvs8go6R1e/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 1 _ Applications et services numeriques",
+          "url": "https://drive.google.com/file/d/1tsehaADNleBq0KTmaRpZC8fEUMreiRV7/view?usp=drivesdk"
+        },
+        {
+          "titre": "🎓 Quiz - Applications & services numériques",
+          "url": "https://drive.google.com/file/d/1zOahYWL5RYTU5ROL6liW8Kte_SVfhO9r/view?usp=drivesdk"
+        },
+        {
+          "titre": "🎓 Quiz - Documents électroniques légaux et dématérialisation",
+          "url": "https://drive.google.com/file/d/1TDS5bXiaLmUTes4ja4ApNYILE0m4t2DP/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 2 _ Introduction à la gestion de projet numérique",
+          "url": "https://drive.google.com/file/d/114cuoRxKX33laQxVXAdXGxIPeq4sQo4d/view?usp=drivesdk"
+        },
+        {
+          "titre": "🎓 Quiz - Introduction à la gestion de projet numérique",
+          "url": "https://drive.google.com/file/d/1IU8Wb-pcUAA3EiMGs4MPGKDNn4m_jI48/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "1-5",
+      "partie": 1,
+      "titre": "Comprendre les choix organisationnels liés au SI",
+      "drive": [
+        {
+          "titre": "🎓 Quiz - Internalisation - externalisation & contrats de prestations",
+          "url": "https://drive.google.com/file/d/1OuTYC6fRZrEXH5hpJvfsXi8tObPDkZu3/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 2 _ Internalisation _ externalisation & contrats de prestations",
+          "url": "https://drive.google.com/file/d/1Cq4blB8bqu6qz23vd_7-uskx9fiNcWZR/view?usp=drivesdk"
+        },
+        {
+          "titre": "🎓 Quiz - Diagnostic du SI, besoins d'évolution & transition numérique",
+          "url": "https://drive.google.com/file/d/1j3l0rmTLbF_SP08APYNXEZx8pNmO_UAG/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 1 _ Diagnostic du SI, besoins d'évolution & transition numérique",
+          "url": "https://drive.google.com/file/d/1H428mC5aZwz1TS-HuHhM3N3nip6zLK8K/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "partie": 2,
+      "titre": "Structurer une base de données",
+      "drive": [
+        {
+          "titre": "Cours 1 _ Modélisation des données et schéma relationnel",
+          "url": "https://drive.google.com/file/d/1Lq3dQ4Jepnbz1H5guJoYqr1k8ivOVeYm/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 2 _ Normalisation, cohérence et évolution de la base de données",
+          "url": "https://drive.google.com/file/d/1Bo0UgkrQu0tmz8DdYxcTJGxDG_RitBgu/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "2-2",
+      "partie": 2,
+      "titre": "Manipuler des données avec SQL",
+      "drive": [
+        {
+          "titre": "Cours 4 _ Requêtes SQL de mise à jour et intégrité des données",
+          "url": "https://drive.google.com/file/d/1L8wwNVcdUIRZogEXvrxCb91wglh8NzR3/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 3 _ SGBDR, tables et requêtes SQL d'extraction",
+          "url": "https://drive.google.com/file/d/1Y4jKiQUh20Ijdd9yDGj1bvvj70aMDLvC/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 5 _ Mise en pratique du SGBDR _ création de tables et requêtes SQL",
+          "url": "https://drive.google.com/file/d/1LNWngZhU5z1fAzg3Dq7lXBSzeq5RBfpm/view?usp=drivesdk"
+        },
+        {
+          "titre": "Code SQL",
+          "url": "https://drive.google.com/file/d/1vxgiKSLRcJeCErwlwY7siDjEE8UB-TsH/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "2-3",
+      "partie": 2,
+      "titre": "Automatiser des problèmes de gestion avec le tableur",
+      "drive": [
+        {
+          "titre": "Cours 9 _ Importation des données et structuration du modèle",
+          "url": "https://drive.google.com/file/d/156XIQRSpUivQe-7k-RcGcXEySfBaL1bz/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 8 _ Synthèse, tableaux croisés et aide à la décision",
+          "url": "https://drive.google.com/file/d/195sB3-k5KnXDWISIBYEjshOV_n-Oxx0c/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 1 _ Modèle tableur, structure et ergonomie",
+          "url": "https://drive.google.com/file/d/175143tKVg436Dh2JAIrf3kjs2NTf7_NL/view?usp=drivesdk"
+        },
+        {
+          "titre": "S3P2C7_Fonctions_de_texte",
+          "url": "https://drive.google.com/file/d/18V7LSRj4_ZN9-RTnGS4bU4QTeONgN9vy/view?usp=drivesdk"
+        },
+        {
+          "titre": "S3P2C6_Fonctions_de_recherche",
+          "url": "https://drive.google.com/file/d/16h-STsI7Xdub54EyqnLGU7bd52eC8kVa/view?usp=drivesdk"
+        },
+        {
+          "titre": "S3P2C8_Synthese_TCD",
+          "url": "https://drive.google.com/file/d/1zG7f73wIXsFC0qsOIHKltebPtAEy8PsN/view?usp=drivesdk"
+        },
+        {
+          "titre": "S3P2C7_Fonctions_de_texte",
+          "url": "https://drive.google.com/file/d/1wuY9uNKlCtgFm06EDFCZV4FQMxKWjOo4/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 2 _ Références de cellules et syntaxe d'une formule",
+          "url": "https://drive.google.com/file/d/1mOc4D_34pCqEf8vY42B5xDpqQHvj4-qq/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 3 _ Les fonctions logiques",
+          "url": "https://drive.google.com/file/d/1z9naZA6PGTnwtChh9w_5Am9P5pA1Wu-6/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "2-4",
+      "partie": 2,
+      "titre": "Auditer une feuille de calcul et programmer en VBA",
+      "drive": [
+        {
+          "titre": "Cours 10 _ Audit, contrôle et sécurisation d’une feuille de calcul",
+          "url": "https://drive.google.com/file/d/1FUwaW24efMI4ixpvV6W0CrvM1NbgDgNQ/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 11 _ Macros et programmation VBA dans le tableur",
+          "url": "https://drive.google.com/file/d/11yH7a9ML0obOD5jPWHVBkNdjucXcpIYp/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "partie": 3,
+      "titre": "Étudier les processus de l'organisation",
+      "drive": [
+        {
+          "titre": "S4P1C1_Processus_flux_information_v2",
+          "url": "https://drive.google.com/file/d/1fjed3IekSoypqJ-pNxUlT5GhYR-WRfvU/view?usp=drivesdk"
+        },
+        {
+          "titre": "S4P1C4_Processus_donnees_droits.pptx",
+          "url": "https://drive.google.com/file/d/1EkqEUfpamQFA4Bo6vqHkWV-fbrOsVlJf/view?usp=drivesdk"
+        },
+        {
+          "titre": "S4P1C2_BPMN",
+          "url": "https://drive.google.com/file/d/1Cay0mw2kDoN_BeaZh1NcW1lZp6O7l3uo/view?usp=drivesdk"
+        },
+        {
+          "titre": "S4P1C3_Schematiser_ameliorer",
+          "url": "https://drive.google.com/file/d/1iqbmVJ58l2eTU4LtSS2OEQgPH7DEpdoc/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "3-2",
+      "partie": 3,
+      "titre": "Comprendre la contribution des progiciels à la performance",
+      "drive": [
+        {
+          "titre": "S4P2C1_Progiciels_metier_PGI",
+          "url": "https://drive.google.com/file/d/1qHcfHlbjSKemWOsp_qP5huu5e2-SH05g/view?usp=drivesdk"
+        },
+        {
+          "titre": "S4P2C2_Workflow_Tracabilite_Qualite",
+          "url": "https://drive.google.com/file/d/1O-XwMwVZVEw6cgsk6_SwN1PLDh8SHWyT/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "3-3",
+      "partie": 3,
+      "titre": "Comprendre l'apport des technologies émergentes",
+      "drive": [
+        {
+          "titre": "S4P3C4_IoT_donnees_capteurs",
+          "url": "https://drive.google.com/file/d/1XsCy5oRnwW-1PnP5a1l0F2ToqCsOuHJm/view?usp=drivesdk"
+        },
+        {
+          "titre": "S4P3C5_Data_Analyse_Data_Science",
+          "url": "https://drive.google.com/file/d/1pa23jKF4s-lB8L_hkBrBwg9unfdeTm0P/view?usp=drivesdk"
+        },
+        {
+          "titre": "S4P3C1_IA_ML_usages_gestion",
+          "url": "https://drive.google.com/file/d/1fhHUO8cDJVzZQe9p3ma2VI8c3lMyPD3d/view?usp=drivesdk"
+        },
+        {
+          "titre": "S4P3C2_No_code_automatisation",
+          "url": "https://drive.google.com/file/d/1Dt2BnkkyJkdO2Tdavv4-v0-L6E02tCiU/view?usp=drivesdk"
+        },
+        {
+          "titre": "S4P3C3_Blockchain_apports_cas_usage",
+          "url": "https://drive.google.com/file/d/1RmAg31hjtpxdU84ehwPWVL22QqGWR2jJ/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "partie": 4,
+      "titre": "Respecter la réglementation sur les données et les outils",
+      "drive": [
+        {
+          "titre": "S5P1C1_Donnees_et_licences",
+          "url": "https://drive.google.com/file/d/1tDCmFazm9r8Q886DzUgrPn-E9wKsa6Hs/view?usp=drivesdk"
+        },
+        {
+          "titre": "S5P1C2_IA_Act_protection_donnees",
+          "url": "https://drive.google.com/file/d/1d6gT7Cn1ZCSYocBbiWeifIQ3y85HKWq0/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "4-2",
+      "partie": 4,
+      "titre": "Garantir la sécurité du SI et des échanges",
+      "drive": [
+        {
+          "titre": "S5P2C2_Securiser_echanges_sauvegarde",
+          "url": "https://drive.google.com/file/d/1Y33NSDt2Rj7Lvwd_Rh0zTXRy49dCA9lc/view?usp=drivesdk"
+        },
+        {
+          "titre": "S5P2C1_Securite_SI_principes",
+          "url": "https://drive.google.com/file/d/18Xk1Kl-Qo2PVqiCTh1E7QO1A5Xph5hwv/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "4-3",
+      "partie": 4,
+      "titre": "Découvrir la durabilité du SI",
+      "drive": [
+        {
+          "titre": "S5P3C2_Ecogestes_eco_conception",
+          "url": "https://drive.google.com/file/d/1IYBPgLWFWGoFk2NMgM6u1NXmhVdrnhWw/view?usp=drivesdk"
+        }
+      ]
+    }
+  ]
+}

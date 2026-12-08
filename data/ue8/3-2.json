@@ -1,0 +1,226 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-2",
+ "titre": "Comprendre la contribution des progiciels à la performance",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Progiciel métier",
+    "definition": "Logiciel standard dédié à une fonction (paie, comptabilité, gestion commerciale, CRM)."
+   },
+   {
+    "terme": "PGI (ERP)",
+    "definition": "Progiciel de gestion intégré : plusieurs modules (comptabilité, achats, ventes, stocks, RH, production) qui partagent une base de données unique. Une donnée est saisie une seule fois et disponible pour tous. Exemples : SAP, Odoo, Sage."
+   },
+   {
+    "terme": "Paramétrage",
+    "definition": "Adapter le progiciel à l'organisation sans le reprogrammer : plan de comptes, taux de TVA, circuits de validation, droits des utilisateurs."
+   },
+   {
+    "terme": "Workflow",
+    "definition": "Flux de travail automatisé : le document circule entre acteurs selon des règles (ex. demande d'achat → validation du responsable → commande)."
+   },
+   {
+    "terme": "Traçabilité",
+    "definition": "Possibilité de retrouver qui a fait quoi et quand (journaux, historique) : utile pour le contrôle interne et l'audit."
+   },
+   {
+    "terme": "Avantages et limites du PGI",
+    "definition": "Avantages : unicité des données, cohérence, temps réel, intégration des processus. Limites : coût, durée de mise en œuvre, rigidité, dépendance à l'éditeur, conduite du changement."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "PGI = modules + base de données unique.",
+   "Saisie unique, données cohérentes et en temps réel.",
+   "Paramétrage ≠ développement.",
+   "Workflow et traçabilité améliorent le contrôle."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Un PGI se caractérise par :",
+   "choix": [
+    "une base de données unique partagée par plusieurs modules",
+    "un seul module",
+    "l'absence de base de données",
+    "un tableur"
+   ],
+   "bonne": 0,
+   "explication": "C'est son principal intérêt."
+  },
+  {
+   "q": "PGI est la traduction de :",
+   "choix": [
+    "CRM",
+    "ERP",
+    "SQL",
+    "VPN"
+   ],
+   "bonne": 1,
+   "explication": "Enterprise Resource Planning."
+  },
+  {
+   "q": "Grâce au PGI, une commande saisie par le commercial :",
+   "choix": [
+    "doit être ressaisie en comptabilité",
+    "est disponible immédiatement pour les stocks et la comptabilité",
+    "est perdue",
+    "est imprimée seulement"
+   ],
+   "bonne": 1,
+   "explication": "Saisie unique."
+  },
+  {
+   "q": "Le paramétrage d'un PGI consiste à :",
+   "choix": [
+    "réécrire le code source",
+    "adapter le logiciel à l'organisation par des réglages",
+    "acheter un serveur",
+    "supprimer des modules"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : circuits de validation."
+  },
+  {
+   "q": "Un workflow est :",
+   "choix": [
+    "un tableur",
+    "un circuit automatisé de circulation des tâches et documents",
+    "un antivirus",
+    "une base de données"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : validation des notes de frais."
+  },
+  {
+   "q": "La traçabilité permet :",
+   "choix": [
+    "de savoir qui a fait quoi et quand",
+    "d'accélérer le réseau",
+    "de supprimer les données",
+    "de chiffrer les mails"
+   ],
+   "bonne": 0,
+   "explication": "Utile en cas de contrôle."
+  },
+  {
+   "q": "Une limite du PGI est :",
+   "choix": [
+    "la cohérence des données",
+    "un coût et une durée de mise en œuvre élevés",
+    "la saisie unique",
+    "le temps réel"
+   ],
+   "bonne": 1,
+   "explication": "Plus la conduite du changement."
+  },
+  {
+   "q": "Un CRM est un progiciel dédié :",
+   "choix": [
+    "à la paie",
+    "à la relation client",
+    "à la comptabilité",
+    "au réseau"
+   ],
+   "bonne": 1,
+   "explication": "Customer Relationship Management."
+  },
+  {
+   "q": "Le principal intérêt de la base de données unique est :",
+   "choix": [
+    "la redondance",
+    "la cohérence et l'absence de doublons",
+    "la lenteur",
+    "la complexité"
+   ],
+   "bonne": 1,
+   "explication": "Une seule version de la vérité."
+  },
+  {
+   "q": "Odoo est un exemple de :",
+   "choix": [
+    "système d'exploitation",
+    "PGI",
+    "protocole",
+    "langage"
+   ],
+   "bonne": 1,
+   "explication": "PGI open source."
+  },
+  {
+   "q": "La conduite du changement lors d'un projet PGI consiste à :",
+   "choix": [
+    "changer de fournisseur",
+    "accompagner les utilisateurs (formation, communication)",
+    "supprimer les anciens salariés",
+    "acheter du matériel"
+   ],
+   "bonne": 1,
+   "explication": "Facteur clé de réussite."
+  },
+  {
+   "q": "Un circuit de validation des achats paramétré dans le PGI améliore :",
+   "choix": [
+    "le contrôle interne",
+    "la vitesse du réseau",
+    "la TVA",
+    "le design"
+   ],
+   "bonne": 0,
+   "explication": "Séparation des tâches, autorisations."
+  },
+  {
+   "q": "Un progiciel métier est :",
+   "choix": [
+    "développé spécifiquement pour une entreprise",
+    "un logiciel standard pour une fonction donnée",
+    "un matériel",
+    "un réseau"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : logiciel de paie."
+  },
+  {
+   "q": "Les modules d'un PGI communiquent :",
+   "choix": [
+    "par mail",
+    "via la base de données commune",
+    "par papier",
+    "ils ne communiquent pas"
+   ],
+   "bonne": 1,
+   "explication": "Intégration."
+  },
+  {
+   "q": "La dépendance à l'éditeur du PGI signifie :",
+   "choix": [
+    "qu'il est facile de changer de logiciel",
+    "que l'entreprise dépend de l'éditeur pour les évolutions et la maintenance",
+    "qu'il n'y a pas de mise à jour",
+    "que l'éditeur est un client"
+   ],
+   "bonne": 1,
+   "explication": "Coût de sortie élevé."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une PME utilise un logiciel de facturation, un tableur pour les stocks et un logiciel de comptabilité séparés. Quels problèmes ? Quelle solution ?",
+   "corrige": "Problèmes : ressaisies, erreurs, données incohérentes entre stocks et factures, informations pas à jour, temps perdu. Solution : un PGI avec une base de données unique (modules ventes, stocks, comptabilité) : une vente met à jour automatiquement le stock et génère l'écriture comptable."
+  },
+  {
+   "enonce": "Décris un workflow de validation des notes de frais.",
+   "corrige": "Le salarié saisit la note et joint le justificatif → le responsable hiérarchique valide ou refuse (notification) → le service comptable contrôle et comptabilise → paiement par virement. Chaque étape est horodatée (traçabilité) ; au-delà d'un montant, une validation supplémentaire peut être paramétrée."
+  },
+  {
+   "enonce": "Donne deux avantages et deux limites d'un PGI pour un groupe de 200 salariés.",
+   "corrige": "Avantages : données uniques et cohérentes, vision en temps réel pour le pilotage, intégration des processus, traçabilité. Limites : coût d'acquisition et de paramétrage, durée du projet, résistance au changement des utilisateurs, dépendance à l'éditeur."
+  }
+ ]
+}
