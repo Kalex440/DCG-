@@ -1,0 +1,247 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "6-1",
+ "titre": "Analyser le marché du travail et ses déséquilibres",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Marché du travail",
+    "definition": "Offre de travail = ménages ; demande de travail = entreprises. Pour les néoclassiques, le salaire réel équilibre le marché."
+   },
+   {
+    "terme": "Formation du salaire",
+    "definition": "Selon les néoclassiques : productivité marginale du travail. En pratique aussi : négociations collectives, salaire minimum, conventions, rapports de force, salaire d'efficience."
+   },
+   {
+    "terme": "Chômeur au sens du BIT",
+    "definition": "Personne en âge de travailler (15 ans ou plus) sans emploi la semaine de référence, disponible dans les 15 jours et ayant cherché activement un emploi dans le mois précédent (ou en ayant trouvé un qui commence dans moins de 3 mois)."
+   },
+   {
+    "terme": "Indicateurs",
+    "definition": "Taux de chômage = chômeurs / population active. Taux d'emploi = personnes en emploi / population en âge de travailler. Taux d'activité = actifs / population en âge de travailler. Halo du chômage, sous-emploi."
+   },
+   {
+    "terme": "Chômage conjoncturel / structurel",
+    "definition": "Conjoncturel : lié à un ralentissement de l'activité. Structurel : persiste même en haut de cycle (inadéquation des qualifications, rigidités, frictionnel)."
+   },
+   {
+    "terme": "Chômage classique / keynésien",
+    "definition": "Classique : salaire réel trop élevé par rapport à la productivité (rigidités, salaire minimum). Keynésien : demande de biens insuffisante, les entreprises n'embauchent pas faute de débouchés."
+   },
+   {
+    "terme": "Révolution numérique",
+    "definition": "Destruction de certains emplois (tâches routinières), création d'autres, polarisation des emplois, nouvelles formes de travail (plateformes)."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "John Maynard Keynes",
+    "idee": "Le chômage est involontaire et vient d'une demande effective insuffisante."
+   },
+   {
+    "nom": "Edmond Malinvaud (1977)",
+    "idee": "Distingue chômage classique et chômage keynésien."
+   },
+   {
+    "nom": "Carl Shapiro et Joseph Stiglitz",
+    "idee": "Salaire d'efficience : payer au-dessus du salaire d'équilibre pour motiver et fidéliser."
+   },
+   {
+    "nom": "Alfred Sauvy",
+    "idee": "Déversement : les emplois détruits par le progrès technique se reportent vers d'autres secteurs."
+   }
+  ],
+  "aRetenir": [
+   "Taux de chômage = chômeurs / actifs.",
+   "Chômeur BIT : sans emploi, disponible, en recherche active.",
+   "Classique = coût du travail trop élevé ; keynésien = débouchés insuffisants.",
+   "Numérique : destruction, création, polarisation."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Sur le marché du travail, l'offre de travail vient :",
+   "choix": [
+    "des entreprises",
+    "des ménages",
+    "de l'État",
+    "des banques"
+   ],
+   "bonne": 1,
+   "explication": "Les ménages offrent leur travail."
+  },
+  {
+   "q": "Pour les néoclassiques, le salaire dépend :",
+   "choix": [
+    "de la productivité marginale du travail",
+    "du prix des matières premières",
+    "des impôts",
+    "de la masse monétaire"
+   ],
+   "bonne": 0,
+   "explication": "L'entreprise embauche tant que le salarié rapporte plus qu'il ne coûte."
+  },
+  {
+   "q": "Le taux de chômage se calcule :",
+   "choix": [
+    "chômeurs / population totale",
+    "chômeurs / population active",
+    "chômeurs / population en âge de travailler",
+    "chômeurs / emplois"
+   ],
+   "bonne": 1,
+   "explication": "Population active = actifs occupés + chômeurs."
+  },
+  {
+   "q": "Population active : 30 millions dont 2,1 millions de chômeurs. Le taux de chômage est :",
+   "choix": [
+    "2,1 %",
+    "7 %",
+    "14 %",
+    "21 %"
+   ],
+   "bonne": 1,
+   "explication": "2,1 / 30 = 7 %."
+  },
+  {
+   "q": "Pour être chômeur au sens du BIT, il faut notamment :",
+   "choix": [
+    "être inscrit à France Travail",
+    "avoir cherché activement un emploi et être disponible",
+    "avoir plus de 25 ans",
+    "avoir déjà travaillé"
+   ],
+   "bonne": 1,
+   "explication": "L'inscription n'est pas un critère du BIT."
+  },
+  {
+   "q": "Le halo du chômage regroupe :",
+   "choix": [
+    "les chômeurs indemnisés",
+    "des personnes sans emploi qui souhaitent travailler mais ne remplissent pas tous les critères BIT",
+    "les retraités",
+    "les intérimaires"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : non disponibles rapidement ou pas de recherche active."
+  },
+  {
+   "q": "Le chômage conjoncturel est lié :",
+   "choix": [
+    "au ralentissement de l'activité",
+    "au manque de qualifications",
+    "aux changements d'emploi",
+    "à la démographie"
+   ],
+   "bonne": 0,
+   "explication": "Il recule quand l'activité repart."
+  },
+  {
+   "q": "Le chômage frictionnel correspond :",
+   "choix": [
+    "au temps de recherche entre deux emplois",
+    "à une crise",
+    "à un salaire trop élevé",
+    "au progrès technique"
+   ],
+   "bonne": 0,
+   "explication": "Il existe même en plein emploi."
+  },
+  {
+   "q": "Le chômage classique s'explique par :",
+   "choix": [
+    "une demande trop faible",
+    "un coût du travail trop élevé par rapport à la productivité",
+    "la hausse des taux",
+    "les exportations"
+   ],
+   "bonne": 1,
+   "explication": "Rigidités salariales."
+  },
+  {
+   "q": "Le chômage keynésien s'explique par :",
+   "choix": [
+    "une demande de biens insuffisante",
+    "un salaire trop élevé",
+    "des allocations trop fortes",
+    "la mobilité"
+   ],
+   "bonne": 0,
+   "explication": "Les entreprises n'embauchent pas faute de débouchés."
+  },
+  {
+   "q": "Qui a distingué chômage classique et chômage keynésien ?",
+   "choix": [
+    "Malinvaud",
+    "Smith",
+    "Walras",
+    "Hayek"
+   ],
+   "bonne": 0,
+   "explication": "Edmond Malinvaud, 1977."
+  },
+  {
+   "q": "La théorie du salaire d'efficience explique que :",
+   "choix": [
+    "les salaires baissent toujours",
+    "les entreprises paient plus pour motiver et fidéliser",
+    "le SMIC crée du chômage",
+    "l'État fixe tous les salaires"
+   ],
+   "bonne": 1,
+   "explication": "Le salaire influence la productivité."
+  },
+  {
+   "q": "La polarisation des emplois désigne :",
+   "choix": [
+    "la hausse des emplois peu et très qualifiés au détriment des emplois intermédiaires routiniers",
+    "la hausse des emplois industriels",
+    "la baisse de tous les emplois",
+    "l'emploi dans les régions polaires"
+   ],
+   "bonne": 0,
+   "explication": "Effet de l'automatisation des tâches routinières."
+  },
+  {
+   "q": "Le déversement (Sauvy) signifie que :",
+   "choix": [
+    "le progrès technique détruit définitivement les emplois",
+    "les emplois se reportent vers d'autres secteurs",
+    "le chômage disparaît",
+    "les salaires baissent"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : de l'agriculture vers l'industrie puis les services."
+  },
+  {
+   "q": "Le taux d'emploi se calcule :",
+   "choix": [
+    "emplois / population en âge de travailler",
+    "chômeurs / actifs",
+    "actifs / population totale",
+    "emplois / chômeurs"
+   ],
+   "bonne": 0,
+   "explication": "Souvent sur les 15-64 ans."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Population de 15-64 ans : 40 M ; actifs occupés : 27 M ; chômeurs : 2,2 M. Calcule le taux d'activité, le taux d'emploi et le taux de chômage.",
+   "corrige": "Actifs = 27 + 2,2 = 29,2 M. Taux d'activité = 29,2 / 40 = 73 %. Taux d'emploi = 27 / 40 = 67,5 %. Taux de chômage = 2,2 / 29,2 ≈ 7,5 %."
+  },
+  {
+   "enonce": "Un pays connaît une récession et des carnets de commandes vides. Quel type de chômage ? Quelle politique ?",
+   "corrige": "Chômage keynésien (conjoncturel) : la demande est insuffisante. Politique adaptée : relance de la demande (dépense publique, baisse des taux, soutien au revenu)."
+  },
+  {
+   "enonce": "Des postes d'informaticiens restent vacants alors que le chômage est élevé. Analyse.",
+   "corrige": "C'est un chômage structurel d'inadéquation : les qualifications des chômeurs ne correspondent pas aux besoins des entreprises (et parfois la localisation). Réponses : formation professionnelle, orientation, mobilité géographique. Une relance de la demande serait peu efficace ici."
+  }
+ ]
+}

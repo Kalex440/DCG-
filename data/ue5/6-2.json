@@ -1,0 +1,239 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "6-2",
+ "titre": "Analyser les politiques sociales face aux déséquilibres du marché du travail",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Fondements théoriques",
+    "definition": "Libéraux : réduire les rigidités et le coût du travail. Keynésiens : soutenir la demande et donc l'emploi. Ces fondements inspirent des politiques différentes."
+   },
+   {
+    "terme": "Politiques passives de l'emploi",
+    "definition": "Elles prennent le chômage comme une donnée et en atténuent les conséquences : indemnisation (assurance chômage), préretraites."
+   },
+   {
+    "terme": "Politiques actives de l'emploi",
+    "definition": "Elles cherchent à augmenter l'emploi : formation, accompagnement des chômeurs, aides à l'embauche, contrats aidés, baisse des cotisations sur les bas salaires."
+   },
+   {
+    "terme": "Flexibilité",
+    "definition": "Capacité d'adapter le travail à l'activité. Externe quantitative (CDD, intérim, licenciements), interne quantitative (horaires, temps partiel), fonctionnelle (polyvalence), salariale (rémunération variable), externalisation."
+   },
+   {
+    "terme": "Flexicurité",
+    "definition": "Modèle (Danemark) qui combine facilité de licencier, indemnisation généreuse et politiques actives intenses."
+   },
+   {
+    "terme": "Enjeux de la flexibilité",
+    "definition": "Adaptation plus rapide des entreprises et embauches facilitées, mais risque de précarité et de dualisme du marché du travail (insiders/outsiders)."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Assar Lindbeck et Dennis Snower",
+    "idee": "Insiders / outsiders : les salariés en place protègent leurs avantages au détriment des chômeurs."
+   },
+   {
+    "nom": "Michael Piore et Peter Doeringer",
+    "idee": "Dualisme (segmentation) du marché du travail : emplois stables protégés et emplois précaires."
+   },
+   {
+    "nom": "John Maynard Keynes",
+    "idee": "La baisse des salaires réduit la demande et peut aggraver le chômage."
+   }
+  ],
+  "aRetenir": [
+   "Passives = indemniser ; actives = remettre en emploi.",
+   "Flexibilité externe, interne, fonctionnelle, salariale.",
+   "Flexicurité = flexibilité + sécurité + accompagnement.",
+   "Risque : précarité et marché du travail dual."
+  ]
+ },
+ "questions": [
+  {
+   "q": "L'indemnisation des chômeurs est une politique de l'emploi :",
+   "choix": [
+    "active",
+    "passive",
+    "monétaire",
+    "commerciale"
+   ],
+   "bonne": 1,
+   "explication": "Elle atténue les effets du chômage."
+  },
+  {
+   "q": "La formation des demandeurs d'emploi est une politique :",
+   "choix": [
+    "passive",
+    "active",
+    "conjoncturelle monétaire",
+    "fiscale"
+   ],
+   "bonne": 1,
+   "explication": "Elle vise un retour à l'emploi."
+  },
+  {
+   "q": "Les allègements de cotisations sur les bas salaires visent à :",
+   "choix": [
+    "augmenter le coût du travail",
+    "réduire le coût du travail peu qualifié pour favoriser l'embauche",
+    "augmenter les impôts",
+    "réduire la demande"
+   ],
+   "bonne": 1,
+   "explication": "Logique libérale de baisse du coût du travail."
+  },
+  {
+   "q": "Le recours aux CDD et à l'intérim relève de la flexibilité :",
+   "choix": [
+    "externe quantitative",
+    "interne fonctionnelle",
+    "salariale",
+    "interne quantitative"
+   ],
+   "bonne": 0,
+   "explication": "On ajuste le nombre de salariés."
+  },
+  {
+   "q": "Moduler les horaires de travail relève de la flexibilité :",
+   "choix": [
+    "externe",
+    "interne quantitative",
+    "salariale",
+    "fonctionnelle"
+   ],
+   "bonne": 1,
+   "explication": "On ajuste le temps de travail sans changer d'effectif."
+  },
+  {
+   "q": "La polyvalence des salariés relève de la flexibilité :",
+   "choix": [
+    "fonctionnelle",
+    "salariale",
+    "externe",
+    "quantitative"
+   ],
+   "bonne": 0,
+   "explication": "Les salariés changent de poste selon les besoins."
+  },
+  {
+   "q": "Une prime sur résultats relève de la flexibilité :",
+   "choix": [
+    "salariale",
+    "fonctionnelle",
+    "externe",
+    "interne quantitative"
+   ],
+   "bonne": 0,
+   "explication": "La rémunération varie avec l'activité."
+  },
+  {
+   "q": "La flexicurité est associée au modèle :",
+   "choix": [
+    "américain",
+    "danois",
+    "japonais",
+    "soviétique"
+   ],
+   "bonne": 1,
+   "explication": "Flexibilité + forte indemnisation + accompagnement."
+  },
+  {
+   "q": "La théorie insiders/outsiders est due à :",
+   "choix": [
+    "Lindbeck et Snower",
+    "Keynes",
+    "Smith",
+    "Laffer"
+   ],
+   "bonne": 0,
+   "explication": "Les salariés en place défendent leurs intérêts."
+  },
+  {
+   "q": "Le dualisme du marché du travail désigne :",
+   "choix": [
+    "deux syndicats",
+    "la coexistence d'emplois stables protégés et d'emplois précaires",
+    "deux salaires minimums",
+    "le travail des couples"
+   ],
+   "bonne": 1,
+   "explication": "Segmentation (Piore et Doeringer)."
+  },
+  {
+   "q": "Un risque de la flexibilité externe est :",
+   "choix": [
+    "la hausse de la précarité",
+    "la hausse des salaires",
+    "la fin des CDD",
+    "la baisse de la productivité garantie"
+   ],
+   "bonne": 0,
+   "explication": "Les contrats courts se multiplient."
+  },
+  {
+   "q": "Pour Keynes, baisser les salaires pour réduire le chômage :",
+   "choix": [
+    "est la meilleure solution",
+    "peut réduire la demande et aggraver le chômage",
+    "n'a aucun effet",
+    "augmente toujours l'emploi"
+   ],
+   "bonne": 1,
+   "explication": "Le salaire est aussi un revenu dépensé."
+  },
+  {
+   "q": "Un contrat aidé dans le secteur non marchand est une politique :",
+   "choix": [
+    "active",
+    "passive",
+    "monétaire",
+    "de change"
+   ],
+   "bonne": 0,
+   "explication": "Il crée directement des emplois."
+  },
+  {
+   "q": "Les politiques libérales de l'emploi cherchent surtout à :",
+   "choix": [
+    "réduire les rigidités et le coût du travail",
+    "augmenter la dépense publique",
+    "nationaliser les entreprises",
+    "augmenter les droits de douane"
+   ],
+   "bonne": 0,
+   "explication": "Elles visent le chômage classique."
+  },
+  {
+   "q": "Les préretraites sont une politique :",
+   "choix": [
+    "active",
+    "passive",
+    "de relance monétaire",
+    "structurelle d'offre"
+   ],
+   "bonne": 1,
+   "explication": "Elles réduisent la population active sans créer d'emplois."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Classe en politique active ou passive : a) allocation chômage, b) formation au numérique pour chômeurs, c) aide à l'embauche d'un jeune, d) préretraite.",
+   "corrige": "a) Passive. b) Active. c) Active. d) Passive."
+  },
+  {
+   "enonce": "Pour chaque cas, nomme la forme de flexibilité : a) recours à l'intérim l'été, b) annualisation du temps de travail, c) part variable du salaire, d) salarié formé à trois postes.",
+   "corrige": "a) Externe quantitative. b) Interne quantitative. c) Salariale. d) Fonctionnelle."
+  },
+  {
+   "enonce": "Présente en quelques lignes les avantages et les risques de la flexicurité.",
+   "corrige": "Avantages : les entreprises embauchent plus facilement car elles peuvent ajuster leurs effectifs ; les chômeurs sont bien indemnisés et accompagnés vers un nouvel emploi ; le chômage de longue durée est limité. Risques : coût budgétaire élevé (indemnisation et formation), efficacité qui dépend de la qualité de l'accompagnement et du dialogue social ; modèle difficile à transposer."
+  }
+ ]
+}

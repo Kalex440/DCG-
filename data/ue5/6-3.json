@@ -1,0 +1,248 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "6-3",
+ "titre": "Analyser les politiques de redistribution face aux risques et inégalités",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Répartition primaire / secondaire",
+    "definition": "Primaire : revenus issus de la production (salaires, revenus du capital, revenus mixtes). Secondaire (redistribution) : prélèvements obligatoires et prestations sociales qui modifient ces revenus. Revenu disponible = revenus primaires − prélèvements + prestations."
+   },
+   {
+    "terme": "Inégalités sociales",
+    "definition": "Écarts de revenus, de patrimoine, mais aussi d'accès à l'éducation, à la santé, au logement. Mesures : rapport interdécile (D9/D1), coefficient de Gini (0 = égalité parfaite, 1 = inégalité maximale), courbe de Lorenz."
+   },
+   {
+    "terme": "Pauvreté",
+    "definition": "Pauvreté monétaire relative : revenu inférieur à 60 % du revenu médian (convention européenne). Pauvreté en conditions de vie : privations matérielles."
+   },
+   {
+    "terme": "Risques sociaux",
+    "definition": "Événements qui réduisent les revenus ou augmentent les dépenses : maladie, vieillesse, chômage, famille, accidents du travail, logement."
+   },
+   {
+    "terme": "Logiques de protection sociale",
+    "definition": "Assurance (bismarckienne) : cotisations liées au travail, prestations contributives. Assistance : aide aux plus démunis sous condition de ressources. Universelle (beveridgienne) : prestations pour tous, financées par l'impôt."
+   },
+   {
+    "terme": "Instruments de redistribution",
+    "definition": "Prélèvements progressifs (impôt sur le revenu), prestations sociales (minima sociaux, allocations), services publics gratuits ou subventionnés (école, santé)."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Thomas Piketty",
+    "idee": "Le capital (2013) : quand le rendement du capital dépasse la croissance (r > g), les inégalités de patrimoine augmentent."
+   },
+   {
+    "nom": "John Rawls",
+    "idee": "Principe de différence : des inégalités sont justes seulement si elles profitent aux plus défavorisés."
+   },
+   {
+    "nom": "Otto von Bismarck",
+    "idee": "Assurances sociales obligatoires financées par cotisations (Allemagne, années 1880)."
+   },
+   {
+    "nom": "William Beveridge (1942)",
+    "idee": "Protection sociale universelle, unifiée, financée par l'impôt."
+   },
+   {
+    "nom": "Arthur Okun",
+    "idee": "Arbitrage entre égalité et efficacité (le « seau percé »)."
+   }
+  ],
+  "aRetenir": [
+   "Revenu disponible = revenus primaires − prélèvements + prestations.",
+   "Seuil de pauvreté : 60 % du revenu médian.",
+   "Gini : 0 = égalité, 1 = inégalité maximale.",
+   "Bismarck = assurance/cotisations ; Beveridge = universalité/impôt.",
+   "Piketty : r > g → concentration du patrimoine."
+  ]
+ },
+ "questions": [
+  {
+   "q": "La redistribution intervient lors de la répartition :",
+   "choix": [
+    "primaire",
+    "secondaire",
+    "de la valeur ajoutée",
+    "des dividendes"
+   ],
+   "bonne": 1,
+   "explication": "Par les prélèvements et les prestations."
+  },
+  {
+   "q": "Le revenu disponible est égal à :",
+   "choix": [
+    "revenus primaires + prélèvements",
+    "revenus primaires − prélèvements + prestations",
+    "salaire brut",
+    "patrimoine"
+   ],
+   "bonne": 1,
+   "explication": "C'est ce que le ménage peut consommer ou épargner."
+  },
+  {
+   "q": "Le seuil de pauvreté monétaire relative le plus utilisé en Europe est :",
+   "choix": [
+    "50 % du revenu moyen",
+    "60 % du revenu médian",
+    "1 000 €",
+    "40 % du SMIC"
+   ],
+   "bonne": 1,
+   "explication": "Convention européenne."
+  },
+  {
+   "q": "Le revenu médian est de 2 000 €. Le seuil de pauvreté à 60 % est :",
+   "choix": [
+    "1 000 €",
+    "1 200 €",
+    "1 400 €",
+    "800 €"
+   ],
+   "bonne": 1,
+   "explication": "0,6 × 2 000 = 1 200 €."
+  },
+  {
+   "q": "Un coefficient de Gini proche de 1 signifie :",
+   "choix": [
+    "une égalité parfaite",
+    "une forte inégalité",
+    "une croissance forte",
+    "un chômage faible"
+   ],
+   "bonne": 1,
+   "explication": "0 = égalité parfaite."
+  },
+  {
+   "q": "Le rapport interdécile D9/D1 compare :",
+   "choix": [
+    "le revenu plancher des 10 % les plus riches au revenu plafond des 10 % les plus pauvres",
+    "la moyenne et la médiane",
+    "les hommes et les femmes",
+    "deux pays"
+   ],
+   "bonne": 0,
+   "explication": "Plus il est élevé, plus les inégalités sont fortes."
+  },
+  {
+   "q": "Selon Piketty, les inégalités de patrimoine augmentent quand :",
+   "choix": [
+    "g > r",
+    "r > g",
+    "l'inflation est forte",
+    "le chômage baisse"
+   ],
+   "bonne": 1,
+   "explication": "Le rendement du capital dépasse la croissance."
+  },
+  {
+   "q": "La logique bismarckienne repose sur :",
+   "choix": [
+    "l'impôt et l'universalité",
+    "les cotisations liées au travail",
+    "la charité",
+    "le marché"
+   ],
+   "bonne": 1,
+   "explication": "Assurance sociale."
+  },
+  {
+   "q": "La logique beveridgienne repose sur :",
+   "choix": [
+    "l'universalité et le financement par l'impôt",
+    "les cotisations uniquement",
+    "les assurances privées",
+    "les entreprises"
+   ],
+   "bonne": 0,
+   "explication": "Rapport Beveridge, 1942."
+  },
+  {
+   "q": "Le RSA relève d'une logique :",
+   "choix": [
+    "d'assurance",
+    "d'assistance",
+    "de capitalisation",
+    "de marché"
+   ],
+   "bonne": 1,
+   "explication": "Sous condition de ressources, sans cotisation préalable."
+  },
+  {
+   "q": "Un impôt progressif est un impôt dont :",
+   "choix": [
+    "le montant est fixe",
+    "le taux augmente avec le revenu",
+    "le taux baisse avec le revenu",
+    "seuls les pauvres paient"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : impôt sur le revenu en France."
+  },
+  {
+   "q": "La TVA est généralement considérée comme :",
+   "choix": [
+    "progressive",
+    "dégressive par rapport au revenu",
+    "neutre pour tous",
+    "un impôt sur le patrimoine"
+   ],
+   "bonne": 1,
+   "explication": "Les ménages modestes consomment une plus grande part de leur revenu."
+  },
+  {
+   "q": "Pour Rawls, une inégalité est juste si :",
+   "choix": [
+    "elle résulte du marché",
+    "elle profite aux plus défavorisés",
+    "elle est faible",
+    "elle est héritée"
+   ],
+   "bonne": 1,
+   "explication": "Principe de différence."
+  },
+  {
+   "q": "Lequel n'est PAS un risque social ?",
+   "choix": [
+    "La vieillesse",
+    "La maladie",
+    "Le chômage",
+    "La hausse de la bourse"
+   ],
+   "bonne": 3,
+   "explication": "Les risques sociaux réduisent les revenus ou augmentent les besoins."
+  },
+  {
+   "q": "Le « seau percé » d'Okun illustre :",
+   "choix": [
+    "les fuites de la redistribution qui réduisent l'efficacité",
+    "la fraude fiscale uniquement",
+    "la dette publique",
+    "l'inflation"
+   ],
+   "bonne": 0,
+   "explication": "Arbitrage égalité/efficacité."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Un ménage a 2 500 € de revenus primaires, paie 450 € de prélèvements et reçoit 150 € de prestations. Calcule son revenu disponible et le taux de prélèvement.",
+   "corrige": "Revenu disponible = 2 500 − 450 + 150 = 2 200 €. Taux de prélèvement = 450 / 2 500 = 18 %."
+  },
+  {
+   "enonce": "D1 = 1 100 € et D9 = 3 850 €. Calcule et interprète le rapport interdécile.",
+   "corrige": "D9/D1 = 3 850 / 1 100 = 3,5. Les 10 % les plus aisés gagnent au moins 3,5 fois plus que le plafond des 10 % les plus modestes."
+  },
+  {
+   "enonce": "Compare les logiques bismarckienne et beveridgienne (financement, bénéficiaires, exemple français).",
+   "corrige": "Bismarck : financement par cotisations sur les salaires, prestations réservées aux cotisants et liées aux revenus (ex. retraites de base, indemnités chômage). Beveridge : financement par l'impôt, prestations universelles et uniformes (ex. remboursements de l'assurance maladie pour tous via la CSG, allocations familiales). Le système français est mixte."
+  }
+ ]
+}
