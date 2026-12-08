@@ -1,0 +1,252 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-3",
+ "titre": "Repérer les défaillances de marché et leur régulation",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Défaillance de marché",
+    "definition": "Situation où le marché laissé à lui-même n'aboutit pas à une allocation efficace des ressources : externalités, biens collectifs, asymétries d'information, pouvoir de marché."
+   },
+   {
+    "terme": "Externalité",
+    "definition": "Effet d'une activité sur un tiers sans compensation par le marché. Négative (pollution) ou positive (recherche, vaccination)."
+   },
+   {
+    "terme": "Bien collectif (public pur)",
+    "definition": "Non rival (la consommation de l'un ne réduit pas celle de l'autre) et non excluable (impossible d'exclure un usager). Ex. : éclairage public, défense. Problème du passager clandestin."
+   },
+   {
+    "terme": "Bien commun",
+    "definition": "Rival mais non excluable : ressource partagée qui risque la surexploitation (pêche, nappes d'eau)."
+   },
+   {
+    "terme": "Asymétrie d'information",
+    "definition": "Une partie en sait plus que l'autre. Sélection adverse (avant le contrat, ex. voitures d'occasion) et aléa moral (après le contrat, ex. assuré moins prudent)."
+   },
+   {
+    "terme": "Instruments de régulation",
+    "definition": "Taxe pigouvienne, subvention, norme, marché de droits à polluer, négociation entre parties (Coase), information obligatoire, production publique."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Alfred Marshall",
+    "idee": "Introduit la notion d'économies externes."
+   },
+   {
+    "nom": "Arthur Cecil Pigou (1920)",
+    "idee": "Taxer le pollueur du montant du dommage pour internaliser l'externalité."
+   },
+   {
+    "nom": "Ronald Coase (1960)",
+    "idee": "Si les droits de propriété sont bien définis et les coûts de transaction faibles, la négociation privée peut régler l'externalité."
+   },
+   {
+    "nom": "Garrett Hardin (1968)",
+    "idee": "« Tragédie des communs » : une ressource en libre accès est surexploitée."
+   },
+   {
+    "nom": "Elinor Ostrom (Nobel 2009)",
+    "idee": "Des communautés peuvent gérer durablement des communs par des règles collectives, sans privatisation ni État."
+   },
+   {
+    "nom": "George Akerlof (1970)",
+    "idee": "Le marché des voitures d'occasion (« lemons ») : la sélection adverse peut faire disparaître un marché."
+   }
+  ],
+  "aRetenir": [
+   "Externalité = effet sur un tiers non payé ni compensé.",
+   "Pigou : taxe ; Coase : négociation et droits de propriété.",
+   "Bien collectif : non rival + non excluable → passager clandestin.",
+   "Hardin : tragédie des communs ; Ostrom : gestion collective possible.",
+   "Sélection adverse (avant contrat) vs aléa moral (après contrat)."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Une usine qui pollue une rivière utilisée par des pêcheurs crée :",
+   "choix": [
+    "une externalité positive",
+    "une externalité négative",
+    "un bien collectif",
+    "une asymétrie d'information"
+   ],
+   "bonne": 1,
+   "explication": "Les pêcheurs subissent un coût non compensé."
+  },
+  {
+   "q": "Un exemple d'externalité positive est :",
+   "choix": [
+    "le bruit d'un aéroport",
+    "la vaccination",
+    "les embouteillages",
+    "les déchets"
+   ],
+   "bonne": 1,
+   "explication": "Se vacciner protège aussi les autres."
+  },
+  {
+   "q": "Qui a proposé de taxer le pollueur pour internaliser l'externalité ?",
+   "choix": [
+    "Coase",
+    "Pigou",
+    "Ostrom",
+    "Hardin"
+   ],
+   "bonne": 1,
+   "explication": "La taxe pigouvienne."
+  },
+  {
+   "q": "Pour Coase, une externalité peut être réglée par :",
+   "choix": [
+    "une taxe uniquement",
+    "la négociation entre parties si les droits de propriété sont définis",
+    "la nationalisation",
+    "l'interdiction"
+   ],
+   "bonne": 1,
+   "explication": "À condition que les coûts de transaction soient faibles."
+  },
+  {
+   "q": "Un bien collectif pur est :",
+   "choix": [
+    "rival et excluable",
+    "non rival et non excluable",
+    "rival et non excluable",
+    "non rival et excluable"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : défense nationale, phare."
+  },
+  {
+   "q": "Le comportement de « passager clandestin » consiste à :",
+   "choix": [
+    "payer deux fois",
+    "profiter d'un bien sans contribuer à son financement",
+    "polluer volontairement",
+    "frauder les impôts sur les sociétés"
+   ],
+   "bonne": 1,
+   "explication": "D'où le financement par l'impôt des biens collectifs."
+  },
+  {
+   "q": "Un bien commun est :",
+   "choix": [
+    "non rival et non excluable",
+    "rival et non excluable",
+    "rival et excluable",
+    "non rival et excluable"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : stocks de poissons en haute mer."
+  },
+  {
+   "q": "La « tragédie des communs » est associée à :",
+   "choix": [
+    "Hardin",
+    "Akerlof",
+    "Pigou",
+    "Baumol"
+   ],
+   "bonne": 0,
+   "explication": "Garrett Hardin, 1968."
+  },
+  {
+   "q": "Elinor Ostrom a montré que :",
+   "choix": [
+    "seul l'État peut gérer les communs",
+    "seule la privatisation protège les communs",
+    "des communautés peuvent gérer durablement des communs par des règles collectives",
+    "les communs n'existent pas"
+   ],
+   "bonne": 2,
+   "explication": "Prix Nobel d'économie 2009."
+  },
+  {
+   "q": "Un vendeur de voiture d'occasion connaît mieux l'état du véhicule que l'acheteur. C'est :",
+   "choix": [
+    "une externalité",
+    "une asymétrie d'information",
+    "un monopole",
+    "un bien collectif"
+   ],
+   "bonne": 1,
+   "explication": "Situation étudiée par Akerlof."
+  },
+  {
+   "q": "La sélection adverse intervient :",
+   "choix": [
+    "avant la signature du contrat",
+    "après la signature du contrat",
+    "seulement sur les marchés financiers",
+    "jamais"
+   ],
+   "bonne": 0,
+   "explication": "L'information cachée porte sur la qualité ou le risque."
+  },
+  {
+   "q": "Un assuré qui devient moins prudent une fois assuré illustre :",
+   "choix": [
+    "la sélection adverse",
+    "l'aléa moral",
+    "la destruction créatrice",
+    "le passager clandestin"
+   ],
+   "bonne": 1,
+   "explication": "Le comportement change après le contrat."
+  },
+  {
+   "q": "Le marché européen des quotas d'émission de CO2 est :",
+   "choix": [
+    "une taxe pigouvienne",
+    "un marché de droits à polluer",
+    "une norme",
+    "une subvention"
+   ],
+   "bonne": 1,
+   "explication": "On fixe un plafond total et les quotas s'échangent."
+  },
+  {
+   "q": "Une norme environnementale consiste à :",
+   "choix": [
+    "fixer un prix du carbone",
+    "imposer une limite ou une obligation réglementaire",
+    "subventionner les entreprises",
+    "négocier entre voisins"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : normes d'émission des voitures."
+  },
+  {
+   "q": "Pourquoi le marché produit-il trop d'un bien qui crée une externalité négative ?",
+   "choix": [
+    "Parce que le prix ne reflète pas le coût subi par les tiers",
+    "Parce que l'offre est trop faible",
+    "Parce que l'État le subventionne toujours",
+    "Parce que la demande est inélastique"
+   ],
+   "bonne": 0,
+   "explication": "Le coût social dépasse le coût privé."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Classe ces biens : éclairage public, poissons en haute mer, autoroute à péage peu fréquentée, pizza.",
+   "corrige": "Éclairage public : bien collectif pur (non rival, non excluable). Poissons en haute mer : bien commun (rival, non excluable). Autoroute à péage peu fréquentée : bien de club (non rival tant qu'il n'y a pas d'embouteillage, excluable). Pizza : bien privé (rival, excluable)."
+  },
+  {
+   "enonce": "Une usine cause 50 000 € de dommages par an à des agriculteurs voisins. Compare les solutions de Pigou et de Coase.",
+   "corrige": "Pigou : l'État taxe l'usine d'environ 50 000 € (le dommage), ce qui l'incite à réduire sa pollution ou à payer le coût social. Coase : si les droits sont clairs (par exemple droit des agriculteurs à une eau propre), les parties négocient ; l'usine peut payer les agriculteurs ou investir dans un filtre si c'est moins cher que 50 000 €. Cela suppose peu de parties et des coûts de transaction faibles."
+  },
+  {
+   "enonce": "Explique comment l'assurance automobile limite l'aléa moral et la sélection adverse.",
+   "corrige": "Aléa moral : franchise (l'assuré paie une partie du sinistre) et bonus-malus (la prime augmente après un accident) incitent à la prudence. Sélection adverse : questionnaire, historique de conduite, tarifs selon le profil de risque, assurance obligatoire qui oblige aussi les bons conducteurs à s'assurer."
+  }
+ ]
+}

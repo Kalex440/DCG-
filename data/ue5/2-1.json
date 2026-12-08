@@ -1,0 +1,239 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-1",
+ "titre": "Étudier les dynamiques de marché concurrentiel",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Marché",
+    "definition": "Lieu, réel ou virtuel, de rencontre entre une offre et une demande, où se forme un prix."
+   },
+   {
+    "terme": "Loi de l'offre et de la demande",
+    "definition": "La demande diminue quand le prix augmente ; l'offre augmente quand le prix augmente. Le prix d'équilibre égalise les quantités offertes et demandées."
+   },
+   {
+    "terme": "Élasticité-prix de la demande",
+    "definition": "Variation en % de la quantité demandée / variation en % du prix. Si sa valeur absolue est > 1, la demande est élastique ; < 1, inélastique."
+   },
+   {
+    "terme": "Concurrence pure et parfaite (CPP)",
+    "definition": "Cinq conditions : atomicité, homogénéité du produit, libre entrée et sortie, transparence de l'information, mobilité des facteurs. Les agents sont « preneurs de prix »."
+   },
+   {
+    "terme": "Optimum de Pareto",
+    "definition": "Situation où l'on ne peut améliorer la satisfaction d'un agent sans détériorer celle d'un autre. En CPP, l'équilibre est un optimum de Pareto."
+   },
+   {
+    "terme": "Concurrence imparfaite",
+    "definition": "Quand une condition de la CPP manque, une entreprise obtient un pouvoir de marché : elle peut fixer un prix supérieur au coût marginal (monopole, oligopole, concurrence monopolistique)."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Léon Walras",
+    "idee": "Équilibre général : tous les marchés s'équilibrent simultanément grâce aux prix (le « commissaire-priseur »)."
+   },
+   {
+    "nom": "Vilfredo Pareto",
+    "idee": "Critère d'efficacité : l'optimum de Pareto."
+   },
+   {
+    "nom": "Joseph Schumpeter",
+    "idee": "La concurrence est dynamique : l'innovation crée un monopole temporaire puis est imitée — la « destruction créatrice »."
+   }
+  ],
+  "aRetenir": [
+   "Demande ↓ quand le prix ↑ ; offre ↑ quand le prix ↑.",
+   "Équilibre : quantité offerte = quantité demandée.",
+   "CPP = 5 conditions → agents preneurs de prix → optimum de Pareto.",
+   "Schumpeter : l'innovation donne un pouvoir de marché temporaire, moteur du progrès."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Quand le prix d'un bien augmente, toutes choses égales par ailleurs, la quantité demandée :",
+   "choix": [
+    "augmente",
+    "diminue",
+    "reste stable",
+    "double"
+   ],
+   "bonne": 1,
+   "explication": "La courbe de demande est décroissante."
+  },
+  {
+   "q": "Quand le prix augmente, la quantité offerte :",
+   "choix": [
+    "augmente",
+    "diminue",
+    "ne change pas",
+    "devient nulle"
+   ],
+   "bonne": 0,
+   "explication": "Produire devient plus rentable."
+  },
+  {
+   "q": "Le prix d'équilibre est le prix pour lequel :",
+   "choix": [
+    "l'offre dépasse la demande",
+    "la quantité offerte égale la quantité demandée",
+    "l'État fixe le prix",
+    "le profit est maximal"
+   ],
+   "bonne": 1,
+   "explication": "Le marché est soldé."
+  },
+  {
+   "q": "Si le prix est au-dessus du prix d'équilibre, on observe :",
+   "choix": [
+    "une pénurie",
+    "un excédent d'offre",
+    "l'équilibre",
+    "une hausse de la demande"
+   ],
+   "bonne": 1,
+   "explication": "Les vendeurs ne trouvent pas assez d'acheteurs : le prix tend à baisser."
+  },
+  {
+   "q": "Laquelle n'est PAS une condition de la concurrence pure et parfaite ?",
+   "choix": [
+    "Atomicité",
+    "Homogénéité du produit",
+    "Barrières à l'entrée",
+    "Transparence de l'information"
+   ],
+   "bonne": 2,
+   "explication": "La CPP suppose au contraire la libre entrée."
+  },
+  {
+   "q": "L'atomicité signifie :",
+   "choix": [
+    "un seul vendeur",
+    "un grand nombre d'acheteurs et de vendeurs sans influence sur le prix",
+    "des produits différents",
+    "une information parfaite"
+   ],
+   "bonne": 1,
+   "explication": "Personne ne peut influencer seul le prix."
+  },
+  {
+   "q": "En CPP, les entreprises sont :",
+   "choix": [
+    "faiseuses de prix",
+    "preneuses de prix",
+    "en monopole",
+    "réglementées par l'État"
+   ],
+   "bonne": 1,
+   "explication": "Elles acceptent le prix du marché."
+  },
+  {
+   "q": "Qui a théorisé l'équilibre général des marchés ?",
+   "choix": [
+    "Walras",
+    "Keynes",
+    "Marx",
+    "Coase"
+   ],
+   "bonne": 0,
+   "explication": "Léon Walras, fin XIXe siècle."
+  },
+  {
+   "q": "Un optimum de Pareto est une situation où :",
+   "choix": [
+    "tout le monde a le même revenu",
+    "on ne peut améliorer le sort d'un agent sans dégrader celui d'un autre",
+    "le profit est nul",
+    "l'État fixe les prix"
+   ],
+   "bonne": 1,
+   "explication": "C'est un critère d'efficacité, pas d'équité."
+  },
+  {
+   "q": "Pour Schumpeter, la concurrence est surtout :",
+   "choix": [
+    "statique",
+    "dynamique, portée par l'innovation",
+    "inutile",
+    "organisée par l'État"
+   ],
+   "bonne": 1,
+   "explication": "La destruction créatrice renouvelle sans cesse les marchés."
+  },
+  {
+   "q": "La « destruction créatrice » désigne :",
+   "choix": [
+    "la faillite des banques",
+    "le remplacement d'activités anciennes par des innovations",
+    "la baisse des prix",
+    "le protectionnisme"
+   ],
+   "bonne": 1,
+   "explication": "Des activités disparaissent, d'autres naissent."
+  },
+  {
+   "q": "Le prix d'un bien passe de 10 € à 11 € et la quantité demandée de 100 à 90. L'élasticité-prix vaut :",
+   "choix": [
+    "−0,1",
+    "−1",
+    "−10",
+    "+1"
+   ],
+   "bonne": 1,
+   "explication": "(−10 %) / (+10 %) = −1."
+  },
+  {
+   "q": "Une demande inélastique au prix signifie que :",
+   "choix": [
+    "la quantité réagit fortement au prix",
+    "la quantité réagit peu au prix",
+    "le prix ne change jamais",
+    "la demande est nulle"
+   ],
+   "bonne": 1,
+   "explication": "Exemple : carburant, tabac à court terme."
+  },
+  {
+   "q": "Une hausse du revenu des ménages (bien normal) provoque :",
+   "choix": [
+    "un déplacement de la demande vers la droite",
+    "un mouvement le long de la courbe d'offre",
+    "une baisse de la demande",
+    "une baisse de l'offre"
+   ],
+   "bonne": 0,
+   "explication": "À chaque prix, on demande davantage : le prix et la quantité d'équilibre augmentent."
+  },
+  {
+   "q": "Un pouvoir de marché permet à une entreprise :",
+   "choix": [
+    "de subir le prix",
+    "de fixer un prix supérieur à son coût marginal",
+    "de produire à perte",
+    "d'échapper à la demande"
+   ],
+   "bonne": 1,
+   "explication": "C'est le propre de la concurrence imparfaite."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Demande : Qd = 120 − 2P. Offre : Qo = 3P − 30. Calcule le prix et la quantité d'équilibre.",
+   "corrige": "À l'équilibre Qd = Qo : 120 − 2P = 3P − 30 → 150 = 5P → P = 30 €. Q = 120 − 2×30 = 60 unités (vérif : 3×30 − 30 = 60)."
+  },
+  {
+   "enonce": "Avec ces fonctions, l'État impose un prix plafond de 20 €. Que se passe-t-il ?",
+   "corrige": "À 20 € : Qd = 120 − 40 = 80, Qo = 60 − 30 = 30. Il y a une pénurie de 50 unités : files d'attente, rationnement, risque de marché noir."
+  },
+  {
+   "enonce": "Le prix passe de 4 € à 5 € et la quantité demandée de 200 à 170. Calcule l'élasticité-prix et interprète.",
+   "corrige": "Variation du prix : +25 %. Variation de la quantité : −15 %. Élasticité = −15 / 25 = −0,6. En valeur absolue < 1 : demande inélastique ; la recette du vendeur augmente (4×200 = 800 € → 5×170 = 850 €)."
+  }
+ ]
+}

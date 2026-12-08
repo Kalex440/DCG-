@@ -1,0 +1,239 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-2",
+ "titre": "Étudier les marchés en concurrence imparfaite et leur régulation",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Monopole",
+    "definition": "Un seul vendeur face à de nombreux acheteurs. Il fixe un prix plus élevé et produit moins qu'en concurrence, ce qui crée une perte sèche de bien-être."
+   },
+   {
+    "terme": "Oligopole",
+    "definition": "Quelques vendeurs interdépendants : chacun tient compte des réactions des autres. Risque d'entente (cartel)."
+   },
+   {
+    "terme": "Concurrence monopolistique",
+    "definition": "Nombreux vendeurs qui différencient leurs produits (marque, qualité) et disposent d'un petit pouvoir de marché."
+   },
+   {
+    "terme": "Barrières à l'entrée",
+    "definition": "Obstacles qui empêchent de nouveaux concurrents d'entrer : coûts fixes élevés, brevets, réglementation, effets de réseau, économies d'échelle."
+   },
+   {
+    "terme": "Politique de la concurrence",
+    "definition": "Lutte contre les ententes, les abus de position dominante, contrôle des concentrations et des aides d'État. En France : l'Autorité de la concurrence ; dans l'UE : la Commission européenne."
+   },
+   {
+    "terme": "Marché contestable",
+    "definition": "Marché sans coûts d'entrée ni de sortie irrécupérables : la simple menace d'entrée oblige l'entreprise en place à pratiquer des prix proches de la concurrence."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "William Baumol (1982)",
+    "idee": "Théorie des marchés contestables : c'est la menace d'entrée, plus que le nombre d'entreprises, qui discipline les prix."
+   },
+   {
+    "nom": "Antoine Augustin Cournot",
+    "idee": "Premier modèle d'oligopole (duopole, 1838)."
+   },
+   {
+    "nom": "Edward Chamberlin",
+    "idee": "Concurrence monopolistique (années 1930) : différenciation des produits."
+   }
+  ],
+  "aRetenir": [
+   "Monopole : prix plus haut, quantité plus faible qu'en concurrence.",
+   "Oligopole : interdépendance, risque d'entente.",
+   "Régulation : Autorité de la concurrence (France), Commission européenne (UE).",
+   "Ententes et abus de position dominante sont interdits ; une position dominante en soi ne l'est pas."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Un marché avec un seul vendeur est :",
+   "choix": [
+    "un oligopole",
+    "un monopole",
+    "un monopsone",
+    "une CPP"
+   ],
+   "bonne": 1,
+   "explication": "Monopsone = un seul acheteur."
+  },
+  {
+   "q": "Par rapport à la concurrence, un monopole :",
+   "choix": [
+    "produit plus et vend moins cher",
+    "produit moins et vend plus cher",
+    "produit autant au même prix",
+    "vend à perte"
+   ],
+   "bonne": 1,
+   "explication": "D'où une perte de bien-être pour la collectivité."
+  },
+  {
+   "q": "Un oligopole se caractérise par :",
+   "choix": [
+    "de nombreux vendeurs sans influence",
+    "quelques vendeurs interdépendants",
+    "un seul acheteur",
+    "l'absence de prix"
+   ],
+   "bonne": 1,
+   "explication": "Exemple : téléphonie mobile, aéronautique."
+  },
+  {
+   "q": "La concurrence monopolistique repose sur :",
+   "choix": [
+    "la différenciation des produits",
+    "un produit unique homogène",
+    "un seul vendeur",
+    "des prix fixés par l'État"
+   ],
+   "bonne": 0,
+   "explication": "Chaque marque a un petit pouvoir de marché."
+  },
+  {
+   "q": "Laquelle est une barrière à l'entrée ?",
+   "choix": [
+    "Un brevet",
+    "L'atomicité",
+    "La transparence",
+    "L'homogénéité"
+   ],
+   "bonne": 0,
+   "explication": "Le brevet donne un monopole temporaire légal."
+  },
+  {
+   "q": "Un monopole naturel existe quand :",
+   "choix": [
+    "l'État l'interdit",
+    "une seule entreprise peut produire à un coût plus faible que plusieurs, grâce à de très forts coûts fixes",
+    "les produits sont différenciés",
+    "les prix sont libres"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : réseaux ferrés, distribution d'eau."
+  },
+  {
+   "q": "Qui a développé la théorie des marchés contestables ?",
+   "choix": [
+    "Baumol",
+    "Walras",
+    "Coase",
+    "Pigou"
+   ],
+   "bonne": 0,
+   "explication": "William Baumol, 1982."
+  },
+  {
+   "q": "Dans un marché contestable :",
+   "choix": [
+    "le nombre d'entreprises fixe les prix",
+    "la menace d'entrée discipline l'entreprise en place",
+    "les barrières à l'entrée sont très hautes",
+    "l'État fixe les prix"
+   ],
+   "bonne": 1,
+   "explication": "Pas de coûts irrécupérables : l'entrée et la sortie sont libres."
+  },
+  {
+   "q": "En France, l'autorité chargée de sanctionner les ententes est :",
+   "choix": [
+    "la Banque de France",
+    "l'Autorité de la concurrence",
+    "la Cour des comptes",
+    "l'INSEE"
+   ],
+   "bonne": 1,
+   "explication": "Autorité administrative indépendante."
+  },
+  {
+   "q": "Au niveau européen, la politique de la concurrence est menée par :",
+   "choix": [
+    "la BCE",
+    "la Commission européenne",
+    "le Parlement européen seul",
+    "le FMI"
+   ],
+   "bonne": 1,
+   "explication": "La Commission contrôle ententes, abus, concentrations et aides d'État."
+  },
+  {
+   "q": "Un cartel est :",
+   "choix": [
+    "une fusion autorisée",
+    "une entente entre concurrents pour fixer les prix ou partager le marché",
+    "une entreprise publique",
+    "un monopole naturel"
+   ],
+   "bonne": 1,
+   "explication": "C'est une pratique anticoncurrentielle interdite."
+  },
+  {
+   "q": "Le droit de la concurrence interdit :",
+   "choix": [
+    "d'avoir une position dominante",
+    "d'abuser d'une position dominante",
+    "de grandir",
+    "de déposer des brevets"
+   ],
+   "bonne": 1,
+   "explication": "Être dominant est permis ; en abuser ne l'est pas."
+  },
+  {
+   "q": "Le contrôle des concentrations vise à :",
+   "choix": [
+    "interdire toutes les fusions",
+    "empêcher les fusions qui réduiraient fortement la concurrence",
+    "fixer les salaires",
+    "nationaliser les entreprises"
+   ],
+   "bonne": 1,
+   "explication": "Les fusions importantes doivent être notifiées."
+  },
+  {
+   "q": "Les aides d'État sont encadrées par l'UE car elles peuvent :",
+   "choix": [
+    "réduire les impôts",
+    "fausser la concurrence entre entreprises européennes",
+    "créer de l'inflation",
+    "augmenter le chômage"
+   ],
+   "bonne": 1,
+   "explication": "Elles sont en principe interdites, sauf exceptions."
+  },
+  {
+   "q": "Le premier modèle de duopole est attribué à :",
+   "choix": [
+    "Cournot",
+    "Keynes",
+    "Smith",
+    "Ricardo"
+   ],
+   "bonne": 0,
+   "explication": "Antoine Augustin Cournot, 1838."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Classe ces marchés : a) maraîchers d'un grand marché, b) trois opérateurs de téléphonie, c) distribution d'eau d'une ville, d) restaurants d'un quartier.",
+   "corrige": "a) Proche de la CPP (nombreux vendeurs, produit assez homogène). b) Oligopole. c) Monopole (souvent naturel, réseau). d) Concurrence monopolistique (produits différenciés)."
+  },
+  {
+   "enonce": "Explique pourquoi un monopole est moins efficace qu'un marché concurrentiel pour la collectivité.",
+   "corrige": "Le monopole fixe un prix supérieur au coût marginal pour maximiser son profit. La quantité produite est plus faible qu'en concurrence : des consommateurs prêts à payer plus que le coût de production ne sont pas servis. Cette perte de surplus (perte sèche) n'est récupérée par personne."
+  },
+  {
+   "enonce": "Deux entreprises qui contrôlent 70 % d'un marché veulent fusionner. Quelles questions se pose l'autorité de la concurrence ?",
+   "corrige": "La fusion réduit-elle fortement la concurrence (hausse de prix, baisse du choix) ? De nouveaux concurrents peuvent-ils entrer (marché contestable) ? Y a-t-il des gains d'efficacité pour les consommateurs ? L'autorité peut autoriser, autoriser sous conditions (cessions d'activités) ou interdire."
+  }
+ ]
+}
