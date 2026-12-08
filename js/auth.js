@@ -2,8 +2,8 @@
 // Les identifiants sont vérifiés par leur empreinte SHA-256 (CONFIG.empreinte).
 // En plus, si un compte Supabase existe avec <utilisateur>@kalex440.github.io et le même
 // mot de passe, la connexion Supabase est ouverte et les progrès sont synchronisés.
-import { h } from './dom.js?v=1796731133';
-import { CONFIG } from './config.js?v=1796731133';
+import { h } from './dom.js?v=1796732396';
+import { CONFIG } from './config.js?v=1796732396';
 
 const CDN = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 const DEJA_CONNECTE = 'dcg.connecte';

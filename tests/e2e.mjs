@@ -33,6 +33,12 @@ const table = (t) => ({
 export function createClient() {
   return {
     from: table,
+    functions: {
+      invoke: async (nom, { body }) => {
+        const r = await fetch('/__fonctions/' + nom, { method: 'POST', body: JSON.stringify(body) });
+        return r.ok ? { data: await r.json(), error: null } : { data: null, error: { context: { status: r.status } } };
+      },
+    },
     auth: {
       getSession: async () => ({ data: { session: JSON.parse(sessionStorage.getItem('faux') || 'null') } }),
       signInWithPassword: async ({ email, password }) => {
@@ -44,7 +50,7 @@ export function createClient() {
   };
 }`;
 
-async function page({ connecte = true } = {}) {
+async function page({ connecte = true, sync = true } = {}) {
   const ctx = await navigateur.newContext({ viewport: { width: 375, height: 800 } });
   await ctx.route('**/@supabase/supabase-js@2/+esm', (r) => r.fulfill({ contentType: 'application/javascript', body: FAUX_SUPABASE }));
   // Empreinte de test (testeur / secret-test) à la place de la vraie.
@@ -53,7 +59,15 @@ async function page({ connecte = true } = {}) {
     const corps = (await reponse.text()).replace(/empreinte: '[0-9a-f]+'/, "empreinte: '4a49afe5d4a9a1adb4ee5808642c59c37487de83d01f0ae4842d91a6c2f31a48'");
     await r.fulfill({ response: reponse, body: corps });
   });
-  if (connecte) await ctx.addInitScript(() => { localStorage.setItem('dcg.connecte', '1'); sessionStorage.setItem('faux', JSON.stringify({ user: { email: 'testeur@kalex440.github.io' } })); });
+  await ctx.route('**/__fonctions/tuteur', async (r) => {
+    const corps = JSON.parse(r.request().postData());
+    const reponse = corps.mode === 'explique'
+      ? { texte: `Explication IA pour : ${corps.question.q}` }
+      : { juste: ['Bonne idée générale'], manque: ['Un exemple'], faux: [], note: 4, correction: 'Version corrigée courte.' };
+    await r.fulfill({ contentType: 'application/json', body: JSON.stringify(reponse) });
+  });
+  if (connecte) await ctx.addInitScript(() => { localStorage.setItem('dcg.connecte', '1'); });
+  if (connecte && sync) await ctx.addInitScript(() => { sessionStorage.setItem('faux', JSON.stringify({ user: { email: 'testeur@kalex440.github.io' } })); });
   const p = await ctx.newPage();
   await p.clock.setFixedTime(new Date('2026-12-10T08:00:00'));
   const erreurs = [];
@@ -155,6 +169,7 @@ test('tableau de bord : courbe, calendrier, badges après un QCM', async () => {
   await p.setViewportSize({ width: 1280, height: 900 });
   await p.goto(BASE + '#/seance/ue5/1-1');
   const q = p.locator('.question');
+  await q.first().waitFor();
   for (let i = 0; i < await q.count(); i++) await q.nth(i).locator('.choix').first().click();
   await p.goto(BASE + '#/');
   await p.getByText('Tes notes par UE').waitFor();
@@ -163,5 +178,46 @@ test('tableau de bord : courbe, calendrier, badges après un QCM', async () => {
   await p.getByText('Accomplissements').waitFor();
   await p.screenshot({ path: '/tmp/dcg-tableau.png', fullPage: true });
   for (const r of ['cours', 'badges', 'progression']) { await p.goto(BASE + '#/' + r); await p.locator('main h1').waitFor(); }
+  assert.deepEqual(p.erreurs, []);
+});
+
+async function premiereErreur(p) {
+  const q = p.locator('.question');
+  await q.first().waitFor();
+  for (let i = 0; i < await q.count(); i++) {
+    const bloc = q.nth(i);
+    await bloc.locator('.choix').first().click();
+    if (await bloc.locator('.choix.faux').count()) return bloc;
+  }
+  throw new Error('aucune erreur provoquée');
+}
+
+test('Explique-moi : explication IA après une mauvaise réponse', async () => {
+  const p = await page();
+  await p.goto(BASE + '#/seance/ue5/1-1');
+  const bloc = await premiereErreur(p);
+  await bloc.getByRole('button', { name: 'Explique-moi' }).click();
+  await bloc.getByText('Explication IA pour').waitFor();
+  assert.equal(await bloc.getByRole('button', { name: 'Explique-moi' }).count(), 0, 'une seule demande par question');
+  assert.deepEqual(p.erreurs, []);
+});
+
+test('mode Feynman : évaluation affichée', async () => {
+  const p = await page();
+  await p.goto(BASE + '#/seance/ue5/1-1');
+  await p.getByText('Explique avec tes mots').waitFor();
+  await p.getByLabel('Ton explication').fill('La rareté oblige à faire des choix entre plusieurs usages.');
+  await p.getByRole('button', { name: 'Évaluer mon explication' }).click();
+  await p.getByText('Version corrigée courte.').waitFor();
+  await p.getByText('4/5').waitFor();
+  assert.deepEqual(p.erreurs, []);
+});
+
+test('tuteur sans synchronisation : message clair', async () => {
+  const p = await page({ sync: false });
+  await p.goto(BASE + '#/seance/ue5/1-1');
+  const bloc = await premiereErreur(p);
+  await bloc.getByRole('button', { name: 'Explique-moi' }).click();
+  await bloc.getByText('nécessite la synchronisation').waitFor();
   assert.deepEqual(p.erreurs, []);
 });

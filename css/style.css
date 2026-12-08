@@ -101,3 +101,12 @@ body.verrouille .lateral,body.verrouille .haut{display:none}
   .grille-accueil,.cours-ue,.suggestions{grid-template-columns:1fr}
   .en-cours{flex-direction:column;align-items:stretch}.vignette{width:100%;height:90px}
 }
+.bouton.petit{padding:8px 12px;font-size:.9rem;margin-top:10px}
+.reponse-ia:not(:empty){margin-top:10px;padding:12px;border-radius:12px;background:#f5f3ff;border-left:3px solid #8b5cf6;white-space:pre-line}
+.feynman label{display:block;margin:12px 0 4px;font-weight:600}
+.feynman select,.feynman textarea{width:100%;padding:10px;border-radius:12px;border:1px solid #cbd5e1;font:inherit}
+.feynman .bouton{margin-top:12px}
+.note-feynman{font-size:1.3rem;font-weight:800;margin:14px 0 6px}
+.retour{padding:10px 12px;border-radius:12px;background:#f8fafc;margin:8px 0}
+.retour.ok{background:#dcfce7}.retour.manque{background:#fef9c3}.retour.faux{background:#fee2e2}
+.retour ul{margin:.3em 0 0}

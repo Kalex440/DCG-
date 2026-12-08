@@ -1,11 +1,11 @@
-import { h, aujourdhui } from '../dom.js?v=1796731133';
-import { cle, chargerQuestions } from '../donnees.js?v=1796731133';
-import { chapitrePourDate } from '../plan.js?v=1796731133';
-import { choisirRevision } from '../srs.js?v=1796731133';
-import { CONFIG } from '../config.js?v=1796731133';
-import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796731133';
-import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796731133';
-import { courbeNotes, anneau, illustration } from './graphique.js?v=1796731133';
+import { h, aujourdhui } from '../dom.js?v=1796732396';
+import { cle, chargerQuestions } from '../donnees.js?v=1796732396';
+import { chapitrePourDate } from '../plan.js?v=1796732396';
+import { choisirRevision } from '../srs.js?v=1796732396';
+import { CONFIG } from '../config.js?v=1796732396';
+import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796732396';
+import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796732396';
+import { courbeNotes, anneau, illustration } from './graphique.js?v=1796732396';
 
 export async function accueil({ store, auth }) {
   const [ues, { tentatives, chapitres }] = await Promise.all([chargerTout(), store.lireTout()]);
