@@ -17,9 +17,10 @@ export async function accueil({ store, auth }) {
     const chap = index.chapitres.find((c) => c.id === id);
     const st = chap && chapitres[cle(u.id, chap.id)];
     cartes.push(h('div', { class: 'carte' },
-      h('p', { class: 'muted' }, `${index.titre} · ${statut === 'libre' ? 'révision libre' : statut === 'avance' ? 'le plan commence bientôt' : 'Chapitre du jour'}`),
+      h('h2', { style: 'margin-top:0' }, index.titre),
+      h('p', { class: 'muted' }, statut === 'libre' ? 'Révision libre' : statut === 'avance' ? 'Le plan commence bientôt' : 'Chapitre du jour'),
       chap
-        ? [h('h2', {}, `${chap.id} · ${chap.titre}`),
+        ? [h('p', { style: 'font-size:1.1rem;margin:.2em 0 .8em' }, `${chap.id} · ${chap.titre}`),
            st ? h('p', { class: 'muted' }, `${st.statut} · meilleur score ${st.meilleur_score} %`) : null,
            h('a', { class: 'bouton', href: `#/seance/${u.id}/${chap.id}` }, 'Commencer la séance')]
         : h('p', {}, 'Plan terminé : place aux annales.'),
