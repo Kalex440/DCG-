@@ -1,0 +1,251 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "4-2",
+ "titre": "Expliquer les déterminants de la croissance économique",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Facteurs de production",
+    "definition": "Le travail (quantité et qualité) et le capital (physique, humain). La croissance extensive vient de l'augmentation des quantités de facteurs ; la croissance intensive, de leur meilleure efficacité."
+   },
+   {
+    "terme": "Productivité",
+    "definition": "Production par unité de facteur. Productivité du travail = production / heures travaillées (ou emplois)."
+   },
+   {
+    "terme": "Productivité globale des facteurs (PGF)",
+    "definition": "Part de la croissance qui ne s'explique pas par la hausse des quantités de travail et de capital : progrès technique, organisation, qualité de la main-d'œuvre. On l'appelle aussi « résidu de Solow »."
+   },
+   {
+    "terme": "Progrès technique",
+    "definition": "Innovations de produit, de procédé, d'organisation, de commercialisation. Il améliore l'efficacité de la production."
+   },
+   {
+    "terme": "Croissance endogène",
+    "definition": "Le progrès technique est produit par l'économie elle-même : investissements en recherche, capital humain, infrastructures publiques. Ces investissements ont des externalités positives, ce qui justifie l'intervention de l'État."
+   },
+   {
+    "terme": "Capital humain",
+    "definition": "Ensemble des connaissances et compétences d'un individu, accumulées par la formation et l'expérience."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Robert Solow (1956)",
+    "idee": "Modèle néoclassique : sans progrès technique, la croissance s'essouffle (rendements décroissants du capital) ; le progrès technique est exogène."
+   },
+   {
+    "nom": "Joseph Schumpeter",
+    "idee": "Les innovations arrivent en grappes et entraînent la destruction créatrice ; l'entrepreneur innovateur est le moteur."
+   },
+   {
+    "nom": "Paul Romer (1986)",
+    "idee": "Croissance endogène par les idées et la recherche."
+   },
+   {
+    "nom": "Robert Lucas (1988)",
+    "idee": "Croissance endogène par le capital humain."
+   },
+   {
+    "nom": "Robert Barro (1990)",
+    "idee": "Croissance endogène par les infrastructures publiques."
+   },
+   {
+    "nom": "Gary Becker",
+    "idee": "Théorie du capital humain."
+   }
+  ],
+  "aRetenir": [
+   "Extensive = plus de facteurs ; intensive = meilleure productivité.",
+   "Solow : progrès technique exogène, « résidu ».",
+   "Croissance endogène : Romer (recherche), Lucas (capital humain), Barro (infrastructures).",
+   "Schumpeter : innovations en grappes, destruction créatrice."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Une croissance due à l'augmentation du nombre de travailleurs est :",
+   "choix": [
+    "intensive",
+    "extensive",
+    "endogène",
+    "négative"
+   ],
+   "bonne": 1,
+   "explication": "On utilise davantage de facteurs."
+  },
+  {
+   "q": "Une croissance due à l'amélioration de la productivité est :",
+   "choix": [
+    "extensive",
+    "intensive",
+    "nulle",
+    "conjoncturelle"
+   ],
+   "bonne": 1,
+   "explication": "On produit plus avec autant de facteurs."
+  },
+  {
+   "q": "La productivité du travail se calcule :",
+   "choix": [
+    "production / nombre d'heures travaillées",
+    "salaires / production",
+    "capital / travail",
+    "production / capital uniquement"
+   ],
+   "bonne": 0,
+   "explication": "Ou production par emploi."
+  },
+  {
+   "q": "Une usine produit 12 000 pièces avec 400 heures de travail. Sa productivité horaire est :",
+   "choix": [
+    "3 pièces/h",
+    "30 pièces/h",
+    "300 pièces/h",
+    "0,03 pièce/h"
+   ],
+   "bonne": 1,
+   "explication": "12 000 / 400 = 30."
+  },
+  {
+   "q": "Le « résidu de Solow » correspond :",
+   "choix": [
+    "à la croissance due au travail",
+    "à la part de la croissance non expliquée par la quantité de facteurs",
+    "à l'inflation",
+    "au chômage"
+   ],
+   "bonne": 1,
+   "explication": "On l'attribue au progrès technique (PGF)."
+  },
+  {
+   "q": "Dans le modèle de Solow, le progrès technique est :",
+   "choix": [
+    "endogène",
+    "exogène",
+    "inexistant",
+    "négatif"
+   ],
+   "bonne": 1,
+   "explication": "Il tombe du ciel, il n'est pas expliqué par le modèle."
+  },
+  {
+   "q": "Sans progrès technique, selon Solow, la croissance par habitant :",
+   "choix": [
+    "s'accélère",
+    "s'essouffle à cause des rendements décroissants du capital",
+    "reste infinie",
+    "devient négative immédiatement"
+   ],
+   "bonne": 1,
+   "explication": "Chaque machine supplémentaire rapporte moins."
+  },
+  {
+   "q": "Les théories de la croissance endogène apparaissent dans les années :",
+   "choix": [
+    "1930",
+    "1950",
+    "1980",
+    "2010"
+   ],
+   "bonne": 2,
+   "explication": "Romer 1986, Lucas 1988, Barro 1990."
+  },
+  {
+   "q": "Quel auteur relie la croissance endogène au capital humain ?",
+   "choix": [
+    "Romer",
+    "Lucas",
+    "Barro",
+    "Solow"
+   ],
+   "bonne": 1,
+   "explication": "Robert Lucas, 1988."
+  },
+  {
+   "q": "Quel auteur relie la croissance endogène aux infrastructures publiques ?",
+   "choix": [
+    "Barro",
+    "Lucas",
+    "Keynes",
+    "Ricardo"
+   ],
+   "bonne": 0,
+   "explication": "Robert Barro, 1990."
+  },
+  {
+   "q": "Pourquoi la croissance endogène justifie-t-elle une intervention de l'État ?",
+   "choix": [
+    "Parce que l'État produit mieux",
+    "Parce que la recherche et l'éducation ont des externalités positives sous-produites par le marché",
+    "Parce que le marché n'existe pas",
+    "Pour augmenter les impôts"
+   ],
+   "bonne": 1,
+   "explication": "Le marché investit trop peu dans ce qui profite aussi aux autres."
+  },
+  {
+   "q": "Pour Schumpeter, les innovations arrivent :",
+   "choix": [
+    "de façon régulière",
+    "en grappes",
+    "jamais",
+    "seulement dans l'agriculture"
+   ],
+   "bonne": 1,
+   "explication": "Elles se diffusent par vagues, ce qui crée des cycles."
+  },
+  {
+   "q": "Une innovation de procédé concerne :",
+   "choix": [
+    "un nouveau produit",
+    "une nouvelle façon de produire",
+    "une nouvelle publicité",
+    "un nouveau marché"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : chaîne de montage, robotisation."
+  },
+  {
+   "q": "Le capital humain désigne :",
+   "choix": [
+    "les machines",
+    "les connaissances et compétences des individus",
+    "les salariés en nombre",
+    "l'épargne"
+   ],
+   "bonne": 1,
+   "explication": "Concept développé par Becker."
+  },
+  {
+   "q": "Un brevet favorise l'innovation car il :",
+   "choix": [
+    "rend l'innovation gratuite",
+    "donne à l'innovateur un monopole temporaire sur son invention",
+    "interdit la recherche",
+    "baisse les prix"
+   ],
+   "bonne": 1,
+   "explication": "Il permet de rentabiliser la recherche."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une économie croît de 2 % par an. La contribution du travail est de 0,5 point et celle du capital de 0,7 point. Quelle est la contribution de la PGF ? Interprète.",
+   "corrige": "PGF = 2 − 0,5 − 0,7 = 0,8 point. Cela représente 40 % de la croissance : une part importante vient de l'efficacité (progrès technique, organisation, qualifications) et non de l'accumulation de facteurs."
+  },
+  {
+   "enonce": "Productivité : en année 1, 50 000 unités produites avec 25 000 heures ; en année 2, 54 000 unités avec 25 000 heures. Calcule la productivité horaire et son évolution.",
+   "corrige": "Année 1 : 50 000 / 25 000 = 2 unités/h. Année 2 : 54 000 / 25 000 = 2,16 unités/h. Hausse = 0,16 / 2 = 8 %. La croissance de la production est ici entièrement intensive."
+  },
+  {
+   "enonce": "Explique en quoi la théorie de la croissance endogène modifie le rôle de l'État par rapport au modèle de Solow.",
+   "corrige": "Chez Solow, le progrès technique est exogène : l'État a peu de prise sur la croissance de long terme. Dans la croissance endogène, le progrès naît d'investissements (recherche, éducation, infrastructures) qui ont des effets positifs sur toute l'économie. Le marché en produit trop peu : l'État doit financer la recherche, l'éducation, les infrastructures et protéger l'innovation (brevets)."
+  }
+ ]
+}

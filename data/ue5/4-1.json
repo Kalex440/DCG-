@@ -1,0 +1,239 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "4-1",
+ "titre": "Mesurer la croissance économique et ses limites",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Croissance économique",
+    "definition": "Augmentation durable de la production de biens et services d'un pays, mesurée par le taux de variation du PIB en volume."
+   },
+   {
+    "terme": "PIB : trois approches",
+    "definition": "Production : somme des valeurs ajoutées + impôts sur les produits − subventions. Dépenses : consommation finale + FBCF + variation de stocks + exportations − importations. Revenus : rémunérations des salariés + EBE et revenus mixtes + impôts sur la production et les importations − subventions."
+   },
+   {
+    "terme": "PIB en valeur / en volume",
+    "definition": "En valeur (nominal) : aux prix courants. En volume (réel) : aux prix d'une année de référence, donc corrigé de l'inflation."
+   },
+   {
+    "terme": "Taux de croissance",
+    "definition": "(Valeur d'arrivée − valeur de départ) / valeur de départ × 100. Croissance en volume ≈ croissance en valeur − inflation."
+   },
+   {
+    "terme": "Limites du PIB",
+    "definition": "Ne mesure pas le travail domestique, le bénévolat, une partie de l'économie souterraine, les inégalités, les dégâts environnementaux ; compte comme richesse des activités réparatrices (dépollution, accidents)."
+   },
+   {
+    "terme": "Indicateurs alternatifs",
+    "definition": "IDH (PNUD, 1990) : santé (espérance de vie), éducation (durée de scolarisation) et niveau de vie (RNB par habitant). Aussi : empreinte écologique, indicateurs de bien-être, PIB vert."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Simon Kuznets",
+    "idee": "Contribue à la construction de la comptabilité nationale et met en garde contre l'usage du PIB comme mesure du bien-être."
+   },
+   {
+    "nom": "Amartya Sen",
+    "idee": "Approche par les « capabilités » ; inspire l'IDH avec Mahbub ul Haq."
+   },
+   {
+    "nom": "Rapport Stiglitz-Sen-Fitoussi (2009)",
+    "idee": "Propose de dépasser le PIB pour mesurer le bien-être et la soutenabilité."
+   }
+  ],
+  "aRetenir": [
+   "Croissance = hausse du PIB en volume.",
+   "Volume ≈ valeur − inflation.",
+   "PIB par les dépenses : C + I + ΔS + X − M.",
+   "L'IDH combine santé, éducation et niveau de vie."
+  ]
+ },
+ "questions": [
+  {
+   "q": "La croissance économique se mesure par la variation :",
+   "choix": [
+    "du PIB en valeur",
+    "du PIB en volume",
+    "de la masse monétaire",
+    "de l'emploi"
+   ],
+   "bonne": 1,
+   "explication": "Le volume neutralise l'effet des prix."
+  },
+  {
+   "q": "Le PIB en volume est :",
+   "choix": [
+    "aux prix courants",
+    "corrigé de la hausse des prix",
+    "mesuré en devises",
+    "égal aux exportations"
+   ],
+   "bonne": 1,
+   "explication": "On l'appelle aussi PIB réel."
+  },
+  {
+   "q": "Le PIB passe de 2 000 à 2 080 Md€. Le taux de croissance est :",
+   "choix": [
+    "8 %",
+    "4 %",
+    "80 %",
+    "2 %"
+   ],
+   "bonne": 1,
+   "explication": "80 / 2 000 = 4 %."
+  },
+  {
+   "q": "Le PIB en valeur augmente de 5 % et les prix de 3 %. La croissance en volume est d'environ :",
+   "choix": [
+    "8 %",
+    "2 %",
+    "15 %",
+    "−2 %"
+   ],
+   "bonne": 1,
+   "explication": "≈ 5 − 3 = 2 %."
+  },
+  {
+   "q": "Dans l'approche par les dépenses, le PIB est égal à :",
+   "choix": [
+    "C + I + ΔS + X − M",
+    "C + I − X",
+    "Somme des salaires",
+    "VA − impôts"
+   ],
+   "bonne": 0,
+   "explication": "Consommation, investissement, stocks et solde extérieur."
+  },
+  {
+   "q": "Dans l'approche par la production, on additionne :",
+   "choix": [
+    "les chiffres d'affaires",
+    "les valeurs ajoutées (+ impôts sur les produits − subventions)",
+    "les salaires",
+    "les exportations"
+   ],
+   "bonne": 1,
+   "explication": "Additionner les chiffres d'affaires compterait plusieurs fois les mêmes biens."
+  },
+  {
+   "q": "Pourquoi ne pas additionner les chiffres d'affaires ?",
+   "choix": [
+    "Ils sont secrets",
+    "On compterait plusieurs fois les consommations intermédiaires",
+    "Ils sont trop faibles",
+    "Ils excluent les services"
+   ],
+   "bonne": 1,
+   "explication": "C'est le problème du double compte."
+  },
+  {
+   "q": "Lequel n'est PAS pris en compte dans le PIB ?",
+   "choix": [
+    "Les services marchands",
+    "Le travail domestique",
+    "La production des administrations",
+    "L'investissement"
+   ],
+   "bonne": 1,
+   "explication": "Le travail domestique n'est pas marchand ni comptabilisé."
+  },
+  {
+   "q": "Une marée noire puis sa dépollution peut :",
+   "choix": [
+    "diminuer le PIB",
+    "augmenter le PIB",
+    "n'avoir aucun effet",
+    "annuler le PIB"
+   ],
+   "bonne": 1,
+   "explication": "Les activités de dépollution sont comptées comme production."
+  },
+  {
+   "q": "L'IDH a été créé par :",
+   "choix": [
+    "le FMI",
+    "le PNUD",
+    "l'OCDE",
+    "l'INSEE"
+   ],
+   "bonne": 1,
+   "explication": "Programme des Nations unies pour le développement, 1990."
+  },
+  {
+   "q": "L'IDH combine :",
+   "choix": [
+    "PIB, inflation, chômage",
+    "santé, éducation, niveau de vie",
+    "exportations, importations, dette",
+    "pollution, énergie, eau"
+   ],
+   "bonne": 1,
+   "explication": "Espérance de vie, scolarisation, RNB par habitant."
+  },
+  {
+   "q": "L'économiste associé à l'approche par les capabilités est :",
+   "choix": [
+    "Amartya Sen",
+    "Robert Solow",
+    "Adam Smith",
+    "Milton Friedman"
+   ],
+   "bonne": 0,
+   "explication": "Prix Nobel 1998."
+  },
+  {
+   "q": "Le PIB par habitant permet surtout de comparer :",
+   "choix": [
+    "les inégalités internes",
+    "le niveau de vie moyen entre pays",
+    "la qualité de l'environnement",
+    "le bonheur"
+   ],
+   "bonne": 1,
+   "explication": "Mais il ne dit rien de la répartition."
+  },
+  {
+   "q": "Le rapport Stiglitz-Sen-Fitoussi (2009) recommande :",
+   "choix": [
+    "d'abandonner toute mesure",
+    "de compléter le PIB par des indicateurs de bien-être et de soutenabilité",
+    "de mesurer seulement la croissance",
+    "de supprimer l'IDH"
+   ],
+   "bonne": 1,
+   "explication": "Commandé par le gouvernement français."
+  },
+  {
+   "q": "Une récession désigne en général :",
+   "choix": [
+    "une hausse des prix",
+    "au moins deux trimestres consécutifs de baisse du PIB",
+    "une baisse du chômage",
+    "une hausse de la dette"
+   ],
+   "bonne": 1,
+   "explication": "Définition conventionnelle."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Calcule le PIB : consommation finale 1 500, FBCF 450, variation de stocks 10, exportations 600, importations 620 (en Md€).",
+   "corrige": "PIB = 1 500 + 450 + 10 + 600 − 620 = 1 940 Md€."
+  },
+  {
+   "enonce": "Le PIB en valeur passe de 2 500 à 2 600 Md€ ; l'inflation est de 2,5 %. Calcule la croissance en valeur puis, approximativement, en volume.",
+   "corrige": "Croissance en valeur = 100 / 2 500 = 4 %. Croissance en volume ≈ 4 − 2,5 = 1,5 % (calcul exact : 1,04 / 1,025 − 1 ≈ 1,46 %)."
+  },
+  {
+   "enonce": "Donne trois raisons pour lesquelles un PIB par habitant élevé ne garantit pas un bien-être élevé.",
+   "corrige": "1) Il ne dit rien des inégalités : la moyenne peut cacher une forte pauvreté. 2) Il ignore les dégradations de l'environnement et l'épuisement des ressources. 3) Il ne mesure ni la santé, ni l'éducation, ni le temps libre, ni le travail domestique et bénévole."
+  }
+ ]
+}

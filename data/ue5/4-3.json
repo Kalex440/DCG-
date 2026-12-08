@@ -1,0 +1,247 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "4-3",
+ "titre": "Présenter les finalités, limites et enjeux de la croissance",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Finalités de la croissance",
+    "definition": "Hausse du niveau de vie, création d'emplois, financement de la protection sociale et des services publics, réduction de la pauvreté."
+   },
+   {
+    "terme": "Limites de la croissance",
+    "definition": "Épuisement des ressources, pollution, réchauffement climatique, inégalités possibles, croissance qui ne garantit pas le bien-être."
+   },
+   {
+    "terme": "Développement durable",
+    "definition": "« Un développement qui répond aux besoins du présent sans compromettre la capacité des générations futures de répondre aux leurs » (rapport Brundtland, 1987). Trois piliers : économique, social, environnemental."
+   },
+   {
+    "terme": "Soutenabilité faible",
+    "definition": "Le capital naturel peut être remplacé par du capital physique ou humain : le progrès technique compensera. Il suffit de maintenir le stock total de capital."
+   },
+   {
+    "terme": "Soutenabilité forte",
+    "definition": "Le capital naturel n'est pas substituable : certaines ressources doivent être préservées en tant que telles. Peut conduire à une croissance faible ou à la décroissance."
+   },
+   {
+    "terme": "Nouveaux modèles économiques",
+    "definition": "Économie circulaire (réduire, réutiliser, recycler), économie sociale et solidaire (associations, coopératives, mutuelles : utilité sociale, gouvernance démocratique), économie de la fonctionnalité (vendre l'usage plutôt que le bien)."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Rapport Meadows (1972)",
+    "idee": "« Les limites à la croissance » (Club de Rome) : une croissance infinie est impossible dans un monde fini."
+   },
+   {
+    "nom": "Rapport Brundtland (1987)",
+    "idee": "Définit le développement durable."
+   },
+   {
+    "nom": "Robert Solow",
+    "idee": "Défend une soutenabilité faible : substituabilité des capitaux."
+   },
+   {
+    "nom": "Herman Daly",
+    "idee": "Défend une soutenabilité forte et une économie stationnaire."
+   },
+   {
+    "nom": "Nicholas Stern (2006)",
+    "idee": "Le coût de l'inaction climatique dépasse largement celui de l'action."
+   }
+  ],
+  "aRetenir": [
+   "Brundtland 1987 : besoins présents sans compromettre les générations futures.",
+   "Faible = capitaux substituables ; forte = capital naturel à préserver.",
+   "Économie circulaire, ESS, économie de la fonctionnalité.",
+   "Meadows 1972 : limites physiques à la croissance."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le rapport Brundtland date de :",
+   "choix": [
+    "1972",
+    "1987",
+    "1992",
+    "2015"
+   ],
+   "bonne": 1,
+   "explication": "Notre avenir à tous, 1987."
+  },
+  {
+   "q": "Les trois piliers du développement durable sont :",
+   "choix": [
+    "économique, social, environnemental",
+    "monétaire, fiscal, budgétaire",
+    "local, national, mondial",
+    "travail, capital, terre"
+   ],
+   "bonne": 0,
+   "explication": "Ils doivent être conciliés."
+  },
+  {
+   "q": "Le rapport Meadows (1972) a été commandé par :",
+   "choix": [
+    "l'ONU",
+    "le Club de Rome",
+    "le FMI",
+    "l'Union européenne"
+   ],
+   "bonne": 1,
+   "explication": "« Les limites à la croissance »."
+  },
+  {
+   "q": "La soutenabilité faible suppose que :",
+   "choix": [
+    "le capital naturel est irremplaçable",
+    "le capital naturel peut être remplacé par d'autres capitaux",
+    "la croissance doit cesser",
+    "seul le capital humain compte"
+   ],
+   "bonne": 1,
+   "explication": "Le progrès technique peut compenser."
+  },
+  {
+   "q": "La soutenabilité forte affirme que :",
+   "choix": [
+    "tous les capitaux sont substituables",
+    "certaines ressources naturelles doivent être préservées en tant que telles",
+    "la croissance est sans limite",
+    "le marché suffit"
+   ],
+   "bonne": 1,
+   "explication": "Le capital naturel critique n'a pas de substitut."
+  },
+  {
+   "q": "Quel auteur est associé à la soutenabilité forte ?",
+   "choix": [
+    "Herman Daly",
+    "Robert Solow",
+    "Adam Smith",
+    "Paul Romer"
+   ],
+   "bonne": 0,
+   "explication": "Il défend une économie stationnaire."
+  },
+  {
+   "q": "L'économie circulaire vise à :",
+   "choix": [
+    "produire, consommer, jeter",
+    "réduire, réutiliser, recycler",
+    "augmenter les importations",
+    "supprimer l'industrie"
+   ],
+   "bonne": 1,
+   "explication": "Elle rompt avec le modèle linéaire."
+  },
+  {
+   "q": "L'économie de la fonctionnalité consiste à :",
+   "choix": [
+    "vendre plus de biens",
+    "vendre l'usage d'un bien plutôt que le bien lui-même",
+    "produire à l'étranger",
+    "interdire la publicité"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : location de pneus au kilomètre."
+  },
+  {
+   "q": "L'économie sociale et solidaire regroupe notamment :",
+   "choix": [
+    "les sociétés cotées",
+    "associations, coopératives, mutuelles, fondations",
+    "les banques centrales",
+    "les multinationales"
+   ],
+   "bonne": 1,
+   "explication": "Utilité sociale et gouvernance démocratique."
+  },
+  {
+   "q": "Le rapport Stern (2006) conclut que :",
+   "choix": [
+    "le climat n'est pas un enjeu économique",
+    "agir contre le réchauffement coûte moins cher que ne rien faire",
+    "la croissance doit s'arrêter immédiatement",
+    "les taxes carbone sont inutiles"
+   ],
+   "bonne": 1,
+   "explication": "Le coût de l'inaction est bien plus élevé."
+  },
+  {
+   "q": "Une finalité de la croissance est :",
+   "choix": [
+    "l'augmentation des inégalités",
+    "l'élévation du niveau de vie",
+    "la hausse de la pollution",
+    "la baisse de l'emploi"
+   ],
+   "bonne": 1,
+   "explication": "Elle permet aussi de financer les services publics."
+  },
+  {
+   "q": "Le découplage désigne :",
+   "choix": [
+    "la séparation des marchés",
+    "une croissance du PIB avec moins d'émissions ou de ressources",
+    "la fin du commerce",
+    "la baisse du PIB"
+   ],
+   "bonne": 1,
+   "explication": "Il peut être relatif ou absolu."
+  },
+  {
+   "q": "Un bien environnemental comme le climat stable est souvent analysé comme :",
+   "choix": [
+    "un bien privé",
+    "un bien commun ou collectif mondial",
+    "un bien de luxe",
+    "une marchandise"
+   ],
+   "bonne": 1,
+   "explication": "Personne ne peut en être exclu."
+  },
+  {
+   "q": "Les partisans de la décroissance considèrent que :",
+   "choix": [
+    "la croissance verte suffit",
+    "il faut réduire la production et la consommation dans les pays riches",
+    "le PIB doit augmenter plus vite",
+    "le progrès technique résout tout"
+   ],
+   "bonne": 1,
+   "explication": "Position proche de la soutenabilité forte."
+  },
+  {
+   "q": "La « croissance verte » repose surtout sur :",
+   "choix": [
+    "l'arrêt de la production",
+    "l'innovation et la transition énergétique pour concilier croissance et environnement",
+    "la hausse des énergies fossiles",
+    "la fin du commerce"
+   ],
+   "bonne": 1,
+   "explication": "Logique de soutenabilité faible."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Classe ces positions : a) « Les énergies renouvelables et l'innovation permettront de continuer à croître. » b) « Certaines forêts et espèces doivent être protégées quoi qu'il en coûte. »",
+   "corrige": "a) Soutenabilité faible (substituabilité, confiance dans le progrès technique). b) Soutenabilité forte (le capital naturel critique n'est pas remplaçable)."
+  },
+  {
+   "enonce": "Donne un exemple concret pour chacun : économie circulaire, ESS, économie de la fonctionnalité.",
+   "corrige": "Circulaire : reconditionnement de smartphones, recyclage des emballages, compostage. ESS : une coopérative agricole, une mutuelle santé, une association d'insertion. Fonctionnalité : location de vélos en libre-service, impression facturée à la page plutôt que vente de photocopieurs."
+  },
+  {
+   "enonce": "Construis un plan en deux parties : « La croissance économique est-elle compatible avec la préservation de l'environnement ? »",
+   "corrige": "I. Oui, sous conditions : innovation et progrès technique, découplage, transition énergétique, instruments économiques (taxe carbone, quotas), nouveaux modèles (économie circulaire). II. Mais des limites fortes : effet rebond, découplage surtout relatif, ressources non substituables, irréversibilités climatiques ; d'où les débats autour de la soutenabilité forte et de la sobriété."
+  }
+ ]
+}
