@@ -1,7 +1,7 @@
-import { h, aujourdhui } from '../dom.js?v=1796734277';
-import { chargerQuestions } from '../donnees.js?v=1796734277';
-import { choisirRevision } from '../srs.js?v=1796734277';
-import { quiz } from './quiz.js?v=1796734277';
+import { h, aujourdhui } from '../dom.js?v=1796734692';
+import { chargerQuestions } from '../donnees.js?v=1796734692';
+import { choisirRevision } from '../srs.js?v=1796734692';
+import { quiz } from './quiz.js?v=1796734692';
 
 export async function revision({ store }) {
   const { tentatives } = await store.lireTout();

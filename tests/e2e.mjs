@@ -250,3 +250,20 @@ test('panda IA : absent de l\'écran de connexion', async () => {
   await p.getByRole('button', { name: 'Se connecter' }).waitFor();
   assert.equal(await p.getByRole('button', { name: 'Ouvrir le tuteur IA' }).count(), 0);
 });
+
+test('mode sombre : bouton, fond sombre, choix gardé après rechargement', async () => {
+  const p = await page();
+  await p.emulateMedia({ colorScheme: 'light' });
+  await p.goto(BASE);
+  await p.getByText('Chapitre du jour').first().waitFor();
+  await p.getByRole('button', { name: 'Passer en mode sombre' }).click();
+  assert.equal(await p.locator('html').getAttribute('data-theme'), 'sombre');
+  const fond = () => p.evaluate(() => getComputedStyle(document.body).backgroundColor);
+  const [r] = (await fond()).match(/\d+/g).map(Number);
+  assert.ok(r < 60, 'fond sombre');
+  await p.screenshot({ path: '/tmp/dcg-sombre.png', fullPage: true });
+  await p.reload();
+  await p.getByRole('button', { name: 'Passer en mode clair' }).waitFor();
+  assert.equal(await p.locator('html').getAttribute('data-theme'), 'sombre');
+  assert.deepEqual(p.erreurs, []);
+});

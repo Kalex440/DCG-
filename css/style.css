@@ -135,3 +135,26 @@ body.verrouille .lateral,body.verrouille .haut{display:none}
 .chat-ia form{display:flex;gap:8px;padding:10px;border-top:1px solid #e2e8f0}
 .chat-ia textarea{flex:1;resize:none;padding:8px 10px;border-radius:12px;border:1px solid #cbd5e1;font:inherit}
 .cache{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Mode sombre */
+.theme{width:38px;height:38px;border-radius:50%;border:1px solid #cbd5e1;background:none;cursor:pointer;font-size:1.05rem;display:grid;place-items:center}
+[data-theme=sombre]{color-scheme:dark;--fond:#0b1020;--texte:#e2e8f0;--gris:#94a3b8;--bleu-clair:#1e2a4a;--bleu-fonce:#93c5fd;--nuit:#0f1733}
+[data-theme=sombre] .carte,[data-theme=sombre] .chat-ia{background:#141c33;box-shadow:0 1px 3px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.25)}
+[data-theme=sombre] .hero{background:linear-gradient(120deg,#1a2550,#221d4f 60%,#2a1b4f)}
+[data-theme=sombre] .puce{background:#0b1020;color:#93c5fd}
+[data-theme=sombre] .encouragement{background:#18224a}
+[data-theme=sombre] .barre-prog,[data-theme=sombre] .moyennes .jauge{background:#273352}
+[data-theme=sombre] .moyennes .jauge b{background:#cbd5e1}
+[data-theme=sombre] .suggestion,[data-theme=sombre] .ligne-chap{background:#1a2340;border-color:#273352}
+[data-theme=sombre] .ligne-chap:hover{background:#1f2c52}
+[data-theme=sombre] .choix,[data-theme=sombre] .connexion input,[data-theme=sombre] .feynman select,[data-theme=sombre] .feynman textarea,[data-theme=sombre] .chat-ia textarea{background:#0f172a;border-color:#334155;color:var(--texte)}
+[data-theme=sombre] .choix.juste{background:#0f3a24}[data-theme=sombre] .choix.faux{background:#4a1616}
+[data-theme=sombre] .alerte{background:#3a3210}
+[data-theme=sombre] .badge span{background:#3a2f0f}[data-theme=sombre] .badge.verrou span{background:#1e293b}
+[data-theme=sombre] .etiquette.ok{background:#0f3a24;color:#4ade80}[data-theme=sombre] .etiquette.ko{background:#43230d;color:#fdba74}[data-theme=sombre] .etiquette.neutre{background:#1e293b}
+[data-theme=sombre] .reponse-ia:not(:empty),[data-theme=sombre] .bulle.ia{background:#241c45;color:var(--texte)}
+[data-theme=sombre] .chat-ia form{border-color:#273352}
+[data-theme=sombre] .deconnexion,[data-theme=sombre] .theme{border-color:#334155}
+[data-theme=sombre] svg line[stroke="#e2e8f0"],[data-theme=sombre] svg circle[stroke="#e2e8f0"]{stroke:#273352}
+[data-theme=sombre] svg text[fill="#0f172a"],[data-theme=sombre] svg text[fill="#334155"]{fill:#e2e8f0}
+[data-theme=sombre] .icone{color:#0f172a}
