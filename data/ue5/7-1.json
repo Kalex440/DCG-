@@ -1,0 +1,239 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "7-1",
+ "titre": "Apprécier les transformations du commerce mondial",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Mondialisation",
+    "definition": "Intégration croissante des économies par les échanges de biens et services, les mouvements de capitaux, la circulation de l'information et des personnes. Première vague (1870-1914), recul entre les deux guerres, nouvelle accélération depuis 1945 puis surtout depuis les années 1980-1990."
+   },
+   {
+    "terme": "Firme multinationale (FMN)",
+    "definition": "Entreprise qui possède au moins une filiale à l'étranger, créée ou contrôlée par un investissement direct à l'étranger (IDE : au moins 10 % du capital d'une société étrangère)."
+   },
+   {
+    "terme": "Chaînes de valeur mondiales",
+    "definition": "Décomposition internationale du processus productif (DIPP) : les étapes de production sont réparties entre pays selon leurs avantages ; une grande partie du commerce porte sur des biens intermédiaires."
+   },
+   {
+    "terme": "Indicateurs extérieurs",
+    "definition": "Balance commerciale (exportations − importations de biens), taux de couverture (X / M × 100), balance des paiements (transactions courantes, compte financier), taux d'ouverture ((X + M) / 2 / PIB × 100)."
+   },
+   {
+    "terme": "Régionalisation des échanges",
+    "definition": "Concentration des échanges à l'intérieur de zones (UE, ACEUM/USMCA, ASEAN, Mercosur) grâce à la proximité et aux accords régionaux."
+   },
+   {
+    "terme": "Démondialisation / fragmentation",
+    "definition": "Depuis 2008 et plus encore après 2020 : ralentissement du commerce, relocalisations, sécurisation des approvisionnements, tensions commerciales."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Suzanne Berger",
+    "idee": "« Notre première mondialisation » : la mondialisation d'avant 1914 était déjà très avancée."
+   },
+   {
+    "nom": "Charles-Albert Michalet",
+    "idee": "Mondialisation à trois dimensions : échanges, investissements, finance."
+   },
+   {
+    "nom": "John Dunning",
+    "idee": "Paradigme OLI : une firme s'implante à l'étranger pour des avantages de propriété, de localisation et d'internalisation."
+   }
+  ],
+  "aRetenir": [
+   "IDE = au moins 10 % du capital d'une société étrangère.",
+   "Taux de couverture = X / M × 100.",
+   "DIPP : chaînes de valeur mondiales, échanges de biens intermédiaires.",
+   "Régionalisation : UE, ACEUM, ASEAN, Mercosur."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Un investissement direct à l'étranger correspond à la détention d'au moins :",
+   "choix": [
+    "1 % du capital",
+    "10 % du capital",
+    "50 % du capital",
+    "100 % du capital"
+   ],
+   "bonne": 1,
+   "explication": "Seuil retenu par le FMI et l'OCDE."
+  },
+  {
+   "q": "Une firme multinationale possède :",
+   "choix": [
+    "uniquement des clients étrangers",
+    "au moins une filiale à l'étranger",
+    "un monopole mondial",
+    "des actions cotées à l'étranger"
+   ],
+   "bonne": 1,
+   "explication": "Elle produit dans plusieurs pays."
+  },
+  {
+   "q": "La première mondialisation se situe :",
+   "choix": [
+    "1870-1914",
+    "1945-1975",
+    "1990-2008",
+    "2010-2020"
+   ],
+   "bonne": 0,
+   "explication": "Étudiée notamment par Suzanne Berger."
+  },
+  {
+   "q": "Le taux de couverture se calcule :",
+   "choix": [
+    "X / M × 100",
+    "M / X × 100",
+    "(X − M) / PIB",
+    "X + M"
+   ],
+   "bonne": 0,
+   "explication": "Au-dessus de 100 : excédent commercial."
+  },
+  {
+   "q": "Exportations 600 Md€, importations 680 Md€. Le taux de couverture est d'environ :",
+   "choix": [
+    "113 %",
+    "88 %",
+    "80 %",
+    "-80 %"
+   ],
+   "bonne": 1,
+   "explication": "600 / 680 ≈ 88 %."
+  },
+  {
+   "q": "Un solde commercial négatif signifie :",
+   "choix": [
+    "un excédent",
+    "un déficit commercial",
+    "une croissance négative",
+    "une dévaluation"
+   ],
+   "bonne": 1,
+   "explication": "On importe plus de biens qu'on n'exporte."
+  },
+  {
+   "q": "La DIPP désigne :",
+   "choix": [
+    "la division internationale du processus productif",
+    "une organisation internationale",
+    "un impôt",
+    "une monnaie"
+   ],
+   "bonne": 0,
+   "explication": "Les étapes de production sont réparties entre pays."
+  },
+  {
+   "q": "Le paradigme OLI est dû à :",
+   "choix": [
+    "Dunning",
+    "Ricardo",
+    "Krugman",
+    "Smith"
+   ],
+   "bonne": 0,
+   "explication": "Propriété, localisation, internalisation."
+  },
+  {
+   "q": "Une FMN s'implante dans un pays à bas salaires pour réduire ses coûts : c'est une stratégie :",
+   "choix": [
+    "de marché",
+    "de rationalisation (verticale)",
+    "de diversification",
+    "de concentration"
+   ],
+   "bonne": 1,
+   "explication": "Elle découpe la chaîne de valeur selon les coûts."
+  },
+  {
+   "q": "Une FMN s'implante près de ses clients pour contourner des barrières : c'est une stratégie :",
+   "choix": [
+    "horizontale (de marché)",
+    "verticale",
+    "de délocalisation",
+    "financière"
+   ],
+   "bonne": 0,
+   "explication": "Elle produit sur place ce qu'elle vend sur place."
+  },
+  {
+   "q": "La régionalisation des échanges désigne :",
+   "choix": [
+    "la baisse du commerce",
+    "la concentration des échanges au sein de zones géographiques",
+    "la décentralisation",
+    "le commerce entre régions françaises uniquement"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : l'Union européenne."
+  },
+  {
+   "q": "L'ACEUM (ou USMCA) concerne :",
+   "choix": [
+    "l'UE",
+    "États-Unis, Canada, Mexique",
+    "Asie du Sud-Est",
+    "Amérique du Sud"
+   ],
+   "bonne": 1,
+   "explication": "Remplaçant de l'ALENA depuis 2020."
+  },
+  {
+   "q": "Une grande partie du commerce mondial porte aujourd'hui sur :",
+   "choix": [
+    "les biens finis uniquement",
+    "les biens intermédiaires",
+    "l'or",
+    "la monnaie"
+   ],
+   "bonne": 1,
+   "explication": "Effet des chaînes de valeur mondiales."
+  },
+  {
+   "q": "Depuis 2008, le commerce mondial :",
+   "choix": [
+    "accélère sans cesse",
+    "progresse plus lentement, on parle parfois de « slowbalisation »",
+    "disparaît",
+    "double chaque année"
+   ],
+   "bonne": 1,
+   "explication": "Puis tensions et relocalisations après 2020."
+  },
+  {
+   "q": "Le taux d'ouverture mesure :",
+   "choix": [
+    "le poids des échanges extérieurs dans le PIB",
+    "le nombre de frontières",
+    "les flux migratoires",
+    "le chômage"
+   ],
+   "bonne": 0,
+   "explication": "(X + M) / 2 rapporté au PIB."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Exportations : 720 Md€ ; importations : 800 Md€ ; PIB : 2 800 Md€. Calcule le solde commercial, le taux de couverture et le taux d'ouverture.",
+   "corrige": "Solde = 720 − 800 = −80 Md€ (déficit). Taux de couverture = 720 / 800 × 100 = 90 %. Taux d'ouverture = ((720 + 800) / 2) / 2 800 × 100 ≈ 27,1 %."
+  },
+  {
+   "enonce": "Un smartphone conçu aux États-Unis, avec des composants coréens et japonais, est assemblé en Chine. Analyse.",
+   "corrige": "C'est un exemple de DIPP et de chaîne de valeur mondiale : chaque étape est localisée là où elle est la plus avantageuse (conception et marque aux États-Unis, composants à forte technologie en Asie, assemblage dans un pays à coûts plus faibles). La plus grande part de la valeur ajoutée revient à la conception et à la marque, pas à l'assemblage."
+  },
+  {
+   "enonce": "Donne deux raisons des relocalisations récentes.",
+   "corrige": "1) Sécuriser les approvisionnements après les ruptures de la crise sanitaire et les tensions géopolitiques. 2) Hausse des coûts dans certains pays émergents, automatisation qui réduit l'avantage des bas salaires, et préoccupations environnementales (coût du transport, empreinte carbone)."
+  }
+ ]
+}

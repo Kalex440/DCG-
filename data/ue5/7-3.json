@@ -1,0 +1,240 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "7-3",
+ "titre": "Comprendre la gouvernance mondiale et ses limites",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Biens publics mondiaux",
+    "definition": "Biens dont les bénéfices dépassent les frontières : climat stable, stabilité financière, santé mondiale, paix. Leur fourniture exige la coopération internationale, menacée par les comportements de passager clandestin."
+   },
+   {
+    "terme": "OMC",
+    "definition": "Organisation mondiale du commerce, créée en 1995 (successeur du GATT de 1947). Principes : non-discrimination (clause de la nation la plus favorisée, traitement national), réciprocité, transparence. Exceptions : accords régionaux, traitement spécial des pays en développement, mesures de sauvegarde."
+   },
+   {
+    "terme": "Organe de règlement des différends (ORD)",
+    "definition": "Tranche les conflits commerciaux entre membres. Son Organe d'appel est bloqué depuis fin 2019, faute de nomination de juges (opposition des États-Unis)."
+   },
+   {
+    "terme": "Blocages de l'OMC",
+    "definition": "Échec du cycle de Doha (lancé en 2001), règle du consensus entre plus de 160 membres, désaccords Nord-Sud, montée des tensions entre grandes puissances."
+   },
+   {
+    "terme": "Bilatéralisme et régionalisme",
+    "definition": "Multiplication des accords commerciaux préférentiels et régionaux (ex. UE-Canada CETA, RCEP en Asie), qui contournent un multilatéralisme bloqué."
+   },
+   {
+    "terme": "Gouvernance financière et environnementale",
+    "definition": "Financière : FMI, Banque mondiale, Comité de Bâle (règles prudentielles), G20, face aux risques systémiques (crise de 2008). Environnementale : COP, accord de Paris (2015) visant à limiter le réchauffement bien en dessous de 2 °C."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Charles Kindleberger",
+    "idee": "La stabilité de l'économie mondiale nécessite un « hégémon » capable de fournir des biens publics mondiaux."
+   },
+   {
+    "nom": "Inge Kaul",
+    "idee": "Développe la notion de biens publics mondiaux (PNUD, 1999)."
+   },
+   {
+    "nom": "Joseph Stiglitz",
+    "idee": "Critique de la gouvernance du FMI et des effets de la mondialisation sur les pays en développement."
+   }
+  ],
+  "aRetenir": [
+   "OMC : 1995, succède au GATT (1947).",
+   "Clause NPF : avantage accordé à un membre = accordé à tous.",
+   "ORD : Organe d'appel bloqué depuis 2019.",
+   "Cycle de Doha (2001) : enlisé → essor des accords bilatéraux et régionaux.",
+   "Accord de Paris 2015 ; Comité de Bâle pour les banques."
+  ]
+ },
+ "questions": [
+  {
+   "q": "L'OMC a été créée en :",
+   "choix": [
+    "1947",
+    "1995",
+    "2001",
+    "2008"
+   ],
+   "bonne": 1,
+   "explication": "Elle succède au GATT."
+  },
+  {
+   "q": "Le GATT a été signé en :",
+   "choix": [
+    "1944",
+    "1947",
+    "1971",
+    "1995"
+   ],
+   "bonne": 1,
+   "explication": "Accord général sur les tarifs douaniers et le commerce."
+  },
+  {
+   "q": "La clause de la nation la plus favorisée signifie :",
+   "choix": [
+    "chaque pays choisit ses partenaires préférés",
+    "un avantage accordé à un membre doit l'être à tous",
+    "les pays riches sont favorisés",
+    "les pays pauvres paient moins"
+   ],
+   "bonne": 1,
+   "explication": "Principe de non-discrimination."
+  },
+  {
+   "q": "Le traitement national impose :",
+   "choix": [
+    "de taxer plus les produits étrangers",
+    "de traiter les produits importés comme les produits nationaux une fois entrés",
+    "de fermer les frontières",
+    "de subventionner les exportations"
+   ],
+   "bonne": 1,
+   "explication": "Autre volet de la non-discrimination."
+  },
+  {
+   "q": "L'Organe de règlement des différends sert à :",
+   "choix": [
+    "fixer les taux de change",
+    "trancher les conflits commerciaux",
+    "prêter aux États",
+    "réguler les banques"
+   ],
+   "bonne": 1,
+   "explication": "Il juge si une mesure respecte les règles de l'OMC."
+  },
+  {
+   "q": "Depuis fin 2019, l'Organe d'appel de l'OMC :",
+   "choix": [
+    "fonctionne normalement",
+    "est bloqué faute de juges",
+    "a été remplacé par le FMI",
+    "a été supprimé par traité"
+   ],
+   "bonne": 1,
+   "explication": "Les États-Unis bloquent les nominations."
+  },
+  {
+   "q": "Le cycle de Doha a été lancé en :",
+   "choix": [
+    "1995",
+    "2001",
+    "2015",
+    "2020"
+   ],
+   "bonne": 1,
+   "explication": "Il n'a jamais abouti dans son ensemble."
+  },
+  {
+   "q": "Un bien public mondial est par exemple :",
+   "choix": [
+    "une voiture",
+    "la stabilité du climat",
+    "un brevet",
+    "une action"
+   ],
+   "bonne": 1,
+   "explication": "Tout le monde en profite, personne ne peut en être exclu."
+  },
+  {
+   "q": "Le principal obstacle à la fourniture de biens publics mondiaux est :",
+   "choix": [
+    "l'inflation",
+    "le comportement de passager clandestin des États",
+    "la monnaie unique",
+    "le progrès technique"
+   ],
+   "bonne": 1,
+   "explication": "Chacun espère que les autres feront l'effort."
+  },
+  {
+   "q": "La multiplication des accords commerciaux bilatéraux traduit :",
+   "choix": [
+    "le renforcement de l'OMC",
+    "le contournement d'un multilatéralisme bloqué",
+    "la fin du commerce",
+    "le retour au troc"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : CETA entre l'UE et le Canada."
+  },
+  {
+   "q": "Le Comité de Bâle élabore :",
+   "choix": [
+    "des règles prudentielles pour les banques",
+    "des normes environnementales",
+    "les règles de l'OMC",
+    "les taux directeurs"
+   ],
+   "bonne": 0,
+   "explication": "Accords de Bâle I, II, III."
+  },
+  {
+   "q": "Le risque systémique désigne :",
+   "choix": [
+    "le risque d'une seule entreprise",
+    "le risque qu'une défaillance se propage à tout le système financier",
+    "le risque de change",
+    "le risque climatique local"
+   ],
+   "bonne": 1,
+   "explication": "Exemple : faillite de Lehman Brothers en 2008."
+  },
+  {
+   "q": "L'accord de Paris (2015) vise à :",
+   "choix": [
+    "supprimer les droits de douane",
+    "limiter le réchauffement nettement en dessous de 2 °C",
+    "créer une monnaie mondiale",
+    "réguler les banques"
+   ],
+   "bonne": 1,
+   "explication": "Adopté lors de la COP21."
+  },
+  {
+   "q": "Kindleberger estime que la stabilité mondiale nécessite :",
+   "choix": [
+    "l'absence d'État",
+    "une puissance hégémonique qui fournit les biens publics mondiaux",
+    "le protectionnisme",
+    "une monnaie unique"
+   ],
+   "bonne": 1,
+   "explication": "Théorie de la stabilité hégémonique."
+  },
+  {
+   "q": "Une exception aux règles de l'OMC concerne :",
+   "choix": [
+    "les accords d'intégration régionale",
+    "les droits de douane nuls",
+    "la clause NPF",
+    "le traitement national"
+   ],
+   "bonne": 0,
+   "explication": "Les zones de libre-échange sont autorisées sous conditions."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Explique pourquoi la lutte contre le réchauffement climatique est difficile à organiser au niveau mondial.",
+   "corrige": "Le climat est un bien public mondial : chaque pays profite des efforts des autres sans en payer le coût (passager clandestin). Les coûts de la transition sont immédiats et nationaux, les bénéfices lointains et partagés. Il n'existe pas d'autorité mondiale capable d'imposer des sanctions : l'accord de Paris repose sur des engagements nationaux volontaires."
+  },
+  {
+   "enonce": "Un pays accorde une baisse de droits de douane au seul pays B, alors que A, C et D sont aussi membres de l'OMC. Quel principe est en jeu ? Dans quel cas est-ce autorisé ?",
+   "corrige": "Cela viole la clause de la nation la plus favorisée : l'avantage devrait être étendu à tous les membres. C'est toutefois autorisé si le pays et B forment une zone de libre-échange ou une union douanière couvrant l'essentiel des échanges, ou dans le cadre du traitement préférentiel accordé aux pays en développement."
+  },
+  {
+   "enonce": "Construis un plan en deux parties : « L'OMC est-elle encore capable de réguler le commerce mondial ? »",
+   "corrige": "I. L'OMC reste un cadre utile : règles communes (NPF, traitement national), forte baisse des droits de douane depuis le GATT, règlement des différends en première instance, transparence. II. Mais elle est fortement affaiblie : cycle de Doha enlisé, Organe d'appel bloqué depuis 2019, règle du consensus, tensions entre États-Unis et Chine, contournement par les accords bilatéraux et régionaux, nouveaux enjeux mal couverts (numérique, environnement, subventions)."
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "7-2",
+ "titre": "Analyser les politiques commerciales et d'attractivité",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Libre-échange",
+    "definition": "Absence d'obstacles (tarifaires ou non) aux échanges internationaux."
+   },
+   {
+    "terme": "Avantages comparatifs (Ricardo)",
+    "definition": "Un pays a intérêt à se spécialiser dans la production où il est relativement le plus efficace, même s'il est moins efficace partout."
+   },
+   {
+    "terme": "HOS",
+    "definition": "Heckscher, Ohlin, Samuelson : un pays se spécialise dans les productions qui utilisent intensivement le facteur dont il est abondamment doté."
+   },
+   {
+    "terme": "Demande de différence et nouvelles théories",
+    "definition": "Lassudrie-Duchêne : les consommateurs recherchent la variété, d'où un commerce croisé de produits similaires. Krugman : rendements croissants et concurrence imparfaite expliquent le commerce intra-branche entre pays proches."
+   },
+   {
+    "terme": "Protectionnisme",
+    "definition": "Ensemble des mesures qui limitent les importations : droits de douane, quotas, normes, subventions, dévaluation, préférence nationale dans les marchés publics."
+   },
+   {
+    "terme": "Attractivité et compétitivité",
+    "definition": "Attractivité : capacité d'un territoire à attirer entreprises et capitaux (fiscalité, infrastructures, main-d'œuvre qualifiée). Compétitivité-prix (coûts, change) et hors-prix (qualité, innovation, image)."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "David Ricardo (1817)",
+    "idee": "Avantages comparatifs."
+   },
+   {
+    "nom": "Heckscher, Ohlin, Samuelson",
+    "idee": "Dotations factorielles."
+   },
+   {
+    "nom": "Bernard Lassudrie-Duchêne",
+    "idee": "Demande de différence."
+   },
+   {
+    "nom": "Paul Krugman",
+    "idee": "Nouvelle théorie du commerce international : rendements croissants ; aussi protectionnisme stratégique dans certains secteurs."
+   },
+   {
+    "nom": "Friedrich List (1841)",
+    "idee": "Protectionnisme éducateur : protéger temporairement les industries naissantes."
+   },
+   {
+    "nom": "Nicholas Kaldor",
+    "idee": "Protéger l'industrie pour bénéficier de rendements croissants."
+   },
+   {
+    "nom": "Samir Amin",
+    "idee": "L'échange inégal : le libre-échange entretient la dépendance des pays du Sud."
+   }
+  ],
+  "aRetenir": [
+   "Ricardo : spécialisation selon les avantages comparatifs.",
+   "HOS : selon les dotations en facteurs.",
+   "Krugman : commerce intra-branche et rendements croissants.",
+   "List : protectionnisme éducateur et temporaire.",
+   "Compétitivité-prix vs hors-prix."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Qui a formulé la théorie des avantages comparatifs ?",
+   "choix": [
+    "Adam Smith",
+    "David Ricardo",
+    "Friedrich List",
+    "Paul Krugman"
+   ],
+   "bonne": 1,
+   "explication": "Exemple du vin et du drap entre Angleterre et Portugal."
+  },
+  {
+   "q": "Selon Ricardo, un pays moins efficace partout :",
+   "choix": [
+    "ne doit pas échanger",
+    "a quand même intérêt à se spécialiser dans son avantage relatif",
+    "doit fermer ses frontières",
+    "doit dévaluer"
+   ],
+   "bonne": 1,
+   "explication": "C'est l'apport essentiel de l'avantage comparatif."
+  },
+  {
+   "q": "Le modèle HOS explique la spécialisation par :",
+   "choix": [
+    "les goûts des consommateurs",
+    "les dotations en facteurs de production",
+    "les rendements croissants",
+    "le climat uniquement"
+   ],
+   "bonne": 1,
+   "explication": "Heckscher-Ohlin-Samuelson."
+  },
+  {
+   "q": "Un pays abondant en main-d'œuvre peu qualifiée se spécialise, selon HOS, dans :",
+   "choix": [
+    "les produits intensifs en travail peu qualifié",
+    "l'aéronautique",
+    "la recherche",
+    "la finance"
+   ],
+   "bonne": 0,
+   "explication": "Il utilise son facteur abondant."
+  },
+  {
+   "q": "Le commerce intra-branche désigne :",
+   "choix": [
+    "l'échange de produits similaires entre pays proches",
+    "l'échange de matières premières contre des produits finis",
+    "le commerce intérieur",
+    "le troc"
+   ],
+   "bonne": 0,
+   "explication": "Ex. : voitures françaises contre voitures allemandes."
+  },
+  {
+   "q": "La demande de différence est une idée de :",
+   "choix": [
+    "Lassudrie-Duchêne",
+    "Ricardo",
+    "List",
+    "Smith"
+   ],
+   "bonne": 0,
+   "explication": "Les consommateurs veulent de la variété."
+  },
+  {
+   "q": "Krugman explique le commerce entre pays similaires par :",
+   "choix": [
+    "les dotations factorielles",
+    "les rendements croissants et la différenciation",
+    "le hasard",
+    "les taux de change"
+   ],
+   "bonne": 1,
+   "explication": "Nouvelle théorie du commerce international."
+  },
+  {
+   "q": "Le protectionnisme éducateur a été défendu par :",
+   "choix": [
+    "Ricardo",
+    "Friedrich List",
+    "Smith",
+    "Say"
+   ],
+   "bonne": 1,
+   "explication": "Protéger temporairement les industries naissantes."
+  },
+  {
+   "q": "Un droit de douane est :",
+   "choix": [
+    "une barrière non tarifaire",
+    "une taxe sur les importations",
+    "une subvention",
+    "un quota"
+   ],
+   "bonne": 1,
+   "explication": "C'est une barrière tarifaire."
+  },
+  {
+   "q": "Un quota d'importation est :",
+   "choix": [
+    "une taxe",
+    "une limite en quantité des importations",
+    "une norme sanitaire",
+    "une subvention"
+   ],
+   "bonne": 1,
+   "explication": "Barrière non tarifaire."
+  },
+  {
+   "q": "Une norme technique très exigeante peut servir de :",
+   "choix": [
+    "barrière non tarifaire",
+    "subvention",
+    "droit de douane",
+    "monnaie"
+   ],
+   "bonne": 0,
+   "explication": "Protectionnisme déguisé."
+  },
+  {
+   "q": "La compétitivité hors-prix repose sur :",
+   "choix": [
+    "les coûts salariaux",
+    "la qualité, l'innovation, l'image de marque",
+    "le taux de change",
+    "les impôts"
+   ],
+   "bonne": 1,
+   "explication": "Exemple : le luxe."
+  },
+  {
+   "q": "Une dépréciation de la monnaie améliore à court terme :",
+   "choix": [
+    "la compétitivité-prix des exportations",
+    "la compétitivité hors-prix",
+    "le pouvoir d'achat des importations",
+    "la qualité"
+   ],
+   "bonne": 0,
+   "explication": "Les produits nationaux deviennent moins chers à l'étranger."
+  },
+  {
+   "q": "L'« échange inégal » est une thèse de :",
+   "choix": [
+    "Samir Amin",
+    "Krugman",
+    "Ricardo",
+    "Heckscher"
+   ],
+   "bonne": 0,
+   "explication": "Les pays du Sud seraient désavantagés."
+  },
+  {
+   "q": "Un risque du protectionnisme est :",
+   "choix": [
+    "les représailles commerciales",
+    "la baisse des prix pour les consommateurs",
+    "la hausse de la concurrence",
+    "la fin des monopoles"
+   ],
+   "bonne": 0,
+   "explication": "Guerre commerciale et hausse des prix."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Pour produire une unité : Pays A — blé 2 h, tissu 4 h ; Pays B — blé 6 h, tissu 8 h. Qui a un avantage absolu ? Dans quoi chacun doit-il se spécialiser ?",
+   "corrige": "A est plus efficace dans les deux productions (avantage absolu). Coûts relatifs : chez A, 1 tissu = 2 blé ; chez B, 1 tissu = 8/6 ≈ 1,33 blé. A a l'avantage comparatif dans le blé (2/4 = 0,5 contre 6/8 = 0,75 tissu par blé), B dans le tissu. A se spécialise en blé, B en tissu."
+  },
+  {
+   "enonce": "Les États-Unis taxent fortement l'acier importé. Donne deux effets attendus et deux effets pervers.",
+   "corrige": "Effets attendus : protéger les producteurs et les emplois de l'acier, réduire les importations. Effets pervers : hausse du prix de l'acier pour les industries qui l'utilisent (automobile, bâtiment), ce qui peut détruire des emplois ailleurs ; représailles des partenaires sur d'autres exportations."
+  },
+  {
+   "enonce": "Cite deux leviers d'attractivité d'un territoire et une limite d'une course à l'attractivité fiscale.",
+   "corrige": "Leviers : infrastructures et transport de qualité, main-d'œuvre qualifiée, stabilité juridique, fiscalité attractive, taille du marché. Limite : la concurrence fiscale entre pays réduit les recettes publiques et peut favoriser l'optimisation fiscale des grandes entreprises (d'où l'impôt minimum mondial de 15 % négocié à l'OCDE)."
+  }
+ ]
+}
