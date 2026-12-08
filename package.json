@@ -2,5 +2,9 @@
   "name": "dcg",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node --test tests/*.test.mjs", "valider": "node scripts/valider.mjs data/ue5" }
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "valider": "node scripts/valider.mjs data/ue5",
+    "e2e": "PLAYWRIGHT_PATH=playwright node --test tests/e2e.mjs"
+  }
 }

@@ -1,1 +1,34 @@
-// Point d'entrée (complété en tâche 6)
+import { h } from './dom.js';
+import { creerStore } from './store.js';
+import { initAuth } from './auth.js';
+import { accueil } from './vues/accueil.js';
+import { seance } from './vues/seance.js';
+import { revision } from './vues/revision.js';
+import { progression } from './vues/progression.js';
+import { drive } from './vues/drive.js';
+
+const app = document.getElementById('app');
+const auth = await initAuth();
+const store = creerStore({ client: auth.client, storage: localStorage });
+const ctx = { store, auth };
+store.synchroniser();
+
+async function afficher() {
+  const [, route, param] = (location.hash || '#/').split('/');
+  app.replaceChildren(h('p', { class: 'muted' }, 'Chargement…'));
+  try {
+    const vue = route === 'seance' && param ? await seance(ctx, param)
+      : route === 'revision' ? await revision(ctx)
+      : route === 'progression' ? await progression(ctx)
+      : route === 'drive' ? await drive(ctx)
+      : await accueil(ctx);
+    app.replaceChildren(vue);
+    window.scrollTo(0, 0);
+  } catch (e) {
+    app.replaceChildren(h('div', { class: 'alerte' }, 'Oups, cette page n\'a pas pu se charger. ', h('a', { href: '#/' }, 'Retour à l\'accueil')));
+    console.error(e);
+  }
+}
+addEventListener('hashchange', afficher);
+addEventListener('online', () => store.synchroniser());
+afficher();
