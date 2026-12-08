@@ -113,7 +113,7 @@ test('sans connexion : écran de connexion, accueil masqué', async () => {
   await p.goto(BASE);
   await p.getByRole('button', { name: 'Se connecter' }).waitFor();
   assert.equal(await p.getByText('Chapitre du jour').count(), 0);
-  assert.equal(await p.locator('header nav').isVisible(), false);
+  assert.equal(await p.locator('.lateral').isVisible(), false);
   assert.deepEqual(p.erreurs, []);
 });
 
@@ -147,5 +147,21 @@ test('bons identifiants mais Supabase refuse : accès quand même, progrès en l
   await p.getByRole('button', { name: 'Se connecter' }).click();
   await p.getByText('Chapitre du jour').first().waitFor();
   await p.getByText('Progrès enregistrés sur cet appareil').waitFor();
+  assert.deepEqual(p.erreurs, []);
+});
+
+test('tableau de bord : courbe, calendrier, badges après un QCM', async () => {
+  const p = await page();
+  await p.setViewportSize({ width: 1280, height: 900 });
+  await p.goto(BASE + '#/seance/ue5/1-1');
+  const q = p.locator('.question');
+  for (let i = 0; i < await q.count(); i++) await q.nth(i).locator('.choix').first().click();
+  await p.goto(BASE + '#/');
+  await p.getByText('Tes notes par UE').waitFor();
+  await p.locator('svg[aria-label="Courbe des notes par UE"] circle').first().waitFor();
+  await p.getByText('Ton calendrier').waitFor();
+  await p.getByText('Accomplissements').waitFor();
+  await p.screenshot({ path: '/tmp/dcg-tableau.png', fullPage: true });
+  for (const r of ['cours', 'badges', 'progression']) { await p.goto(BASE + '#/' + r); await p.locator('main h1').waitFor(); }
   assert.deepEqual(p.erreurs, []);
 });

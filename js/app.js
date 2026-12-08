@@ -1,25 +1,28 @@
-import { h } from './dom.js?v=1796730011';
-import { creerStore } from './store.js?v=1796730011';
-import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796730011';
-import { accueil } from './vues/accueil.js?v=1796730011';
-import { seance } from './vues/seance.js?v=1796730011';
-import { revision } from './vues/revision.js?v=1796730011';
-import { progression } from './vues/progression.js?v=1796730011';
-import { drive } from './vues/drive.js?v=1796730011';
+import { h } from './dom.js?v=1796731115';
+import { creerStore } from './store.js?v=1796731115';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796731115';
+import { accueil } from './vues/accueil.js?v=1796731115';
+import { seance } from './vues/seance.js?v=1796731115';
+import { revision } from './vues/revision.js?v=1796731115';
+import { progression } from './vues/progression.js?v=1796731115';
+import { drive } from './vues/drive.js?v=1796731115';
+import { cours } from './vues/cours.js?v=1796731115';
+import { badges } from './vues/badges.js?v=1796731115';
 
 const app = document.getElementById('app');
-const nav = document.querySelector('header nav');
 const auth = await initAuth();
 
 if (auth.mode === 'deconnecte') {
-  nav.hidden = true;
+  document.body.classList.add('verrouille');
   app.replaceChildren(ecranConnexion(auth.client));
 } else {
   demarrer();
 }
 
 function demarrer() {
-document.querySelector('header').append(h('button', { class: 'deconnexion', type: 'button', onclick: () => deconnecter(auth.client) }, 'Déconnexion'));
+document.getElementById('haut-droite').append(
+  h('button', { class: 'deconnexion', type: 'button', onclick: () => deconnecter(auth.client) }, 'Déconnexion'),
+  h('span', { class: 'avatar', 'aria-label': 'Kendji' }, 'K'));
 const store = creerStore({ client: auth.session ? auth.client : null, storage: localStorage });
 const ctx = { store, auth };
 store.synchroniser();
@@ -32,8 +35,11 @@ async function afficher() {
       : route === 'revision' ? await revision(ctx)
       : route === 'progression' ? await progression(ctx)
       : route === 'drive' ? await drive(ctx)
+      : route === 'cours' ? await cours(ctx)
+      : route === 'badges' ? await badges(ctx)
       : await accueil(ctx);
     app.replaceChildren(vue);
+    for (const a of document.querySelectorAll('#menu a')) a.classList.toggle('actif', a.dataset.route === (route || ''));
     window.scrollTo(0, 0);
   } catch (e) {
     app.replaceChildren(h('div', { class: 'alerte' }, 'Oups, cette page n\'a pas pu se charger. ', h('a', { href: '#/' }, 'Retour à l\'accueil')));

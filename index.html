@@ -3,21 +3,38 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DCG · Révisions de Kendji</title>
-  <meta name="theme-color" content="#1d4ed8">
-  <link rel="stylesheet" href="css/style.css">
+  <title>DCG 2027 · Espace de révision</title>
+  <meta name="theme-color" content="#101d42">
+  <link rel="stylesheet" href="css/style.css?v=1796731115">
 </head>
 <body>
-  <header class="barre">
-    <a href="#/" class="logo">DCG</a>
-    <nav>
-      <a href="#/">Accueil</a>
-      <a href="#/revision">Révision</a>
-      <a href="#/progression">Progrès</a>
-      <a href="#/drive">Drive</a>
+  <aside class="lateral" id="lateral">
+    <a href="#/" class="marque">
+      <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="#60a5fa" d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-7 9.2v4L12 20l7-3.8v-4L12 16l-7-3.8z"/></svg>
+      <span><strong>DCG 2027</strong><small>Espace de révision</small></span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#/" data-route="">Accueil</a>
+      <a href="#/cours" data-route="cours">Mes cours</a>
+      <a href="#/progression" data-route="progression">Mes progrès</a>
+      <a href="#/revision" data-route="revision">Révision</a>
+      <a href="#/badges" data-route="badges">Badges</a>
+      <p class="menu-titre">Liens</p>
+      <a href="#/drive" data-route="drive">Mes cours Drive</a>
     </nav>
-  </header>
-  <main id="app"><h1>Révisions DCG</h1></main>
-  <script type="module" src="js/app.js?v=1796730011"></script>
+    <div class="encouragement" id="encouragement">
+      <div aria-hidden="true">🌱</div>
+      <strong>Tu progresses !</strong>
+      <p>Une séance d'une heure par jour, et le DCG 2027 se rapproche.</p>
+    </div>
+  </aside>
+  <div class="contenu">
+    <header class="haut" id="haut">
+      <span class="fil"><strong>DCG 2027</strong> · objectif le 15/02</span>
+      <span class="haut-droite" id="haut-droite"></span>
+    </header>
+    <main id="app"><p class="muted">Chargement…</p></main>
+  </div>
+  <script type="module" src="js/app.js?v=1796731115"></script>
 </body>
 </html>
