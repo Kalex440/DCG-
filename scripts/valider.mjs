@@ -29,7 +29,7 @@ export function validerChapitre(c) {
   return e;
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const dossier = process.argv[2] || 'data/ue5';
   const index = JSON.parse(readFileSync(join(dossier, 'index.json'), 'utf8'));
   const presents = new Set(readdirSync(dossier));

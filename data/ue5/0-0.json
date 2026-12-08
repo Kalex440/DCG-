@@ -1,0 +1,226 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "0-0",
+ "titre": "Méthode de l'épreuve et ressources",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "L'épreuve",
+    "definition": "Épreuve écrite de 4 heures. Le sujet associe en général l'analyse d'un dossier documentaire et une réflexion argumentée (question problématisée) qui demande de construire un raisonnement structuré."
+   },
+   {
+    "terme": "Problématique",
+    "definition": "Question centrale qui fait apparaître une tension ou un débat dans le sujet. Elle guide tout le développement et ne se contente pas de reformuler le sujet."
+   },
+   {
+    "terme": "Introduction",
+    "definition": "Accroche (fait, chiffre, actualité), définition des termes clés, contexte, problématique, annonce du plan."
+   },
+   {
+    "terme": "Développement",
+    "definition": "2 ou 3 parties équilibrées, chacune avec des sous-parties. Chaque idée = un argument, une explication, une illustration (auteur, fait, chiffre, document)."
+   },
+   {
+    "terme": "Conclusion",
+    "definition": "Réponse claire à la problématique, synthèse du raisonnement, ouverture sur une question liée."
+   },
+   {
+    "terme": "Exploiter un document",
+    "definition": "Citer la source, extraire l'information utile, la relier au cours. Ne jamais paraphraser un document sans l'analyser."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Définir les termes du sujet avant de chercher la problématique.",
+   "Un argument = idée + explication + illustration.",
+   "Mobiliser auteurs, faits et chiffres du programme, sans réciter le cours.",
+   "Gérer son temps : lire tout le sujet, faire un brouillon de plan, garder du temps pour relire."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Quelle est la durée de l'épreuve d'économie contemporaine (UE 5) ?",
+   "choix": [
+    "2 heures",
+    "3 heures",
+    "4 heures",
+    "5 heures"
+   ],
+   "bonne": 2,
+   "explication": "L'épreuve écrite de l'UE 5 dure 4 heures."
+  },
+  {
+   "q": "Quelle est la première étape quand on découvre un sujet de réflexion ?",
+   "choix": [
+    "Écrire l'introduction",
+    "Définir les termes clés du sujet",
+    "Choisir les auteurs à citer",
+    "Rédiger la conclusion"
+   ],
+   "bonne": 1,
+   "explication": "Les définitions délimitent le sujet et font souvent apparaître la problématique."
+  },
+  {
+   "q": "Une bonne problématique…",
+   "choix": [
+    "reprend mot pour mot le sujet",
+    "fait apparaître une tension ou un débat",
+    "annonce le plan",
+    "donne directement la réponse"
+   ],
+   "bonne": 1,
+   "explication": "Elle pose une vraie question qui oblige à argumenter."
+  },
+  {
+   "q": "Que contient une introduction complète ?",
+   "choix": [
+    "Accroche, définitions, problématique, annonce du plan",
+    "Uniquement la problématique",
+    "Un résumé des documents",
+    "La réponse finale au sujet"
+   ],
+   "bonne": 0,
+   "explication": "Ce sont les quatre éléments attendus, avec si besoin une mise en contexte."
+  },
+  {
+   "q": "Un argument bien construit comprend :",
+   "choix": [
+    "une idée seule",
+    "une idée, une explication et une illustration",
+    "une citation longue d'un document",
+    "une liste d'auteurs"
+   ],
+   "bonne": 1,
+   "explication": "L'illustration (fait, chiffre, auteur) prouve l'idée expliquée."
+  },
+  {
+   "q": "Combien de parties compte en général le développement ?",
+   "choix": [
+    "1",
+    "2 ou 3",
+    "5",
+    "Autant que de documents"
+   ],
+   "bonne": 1,
+   "explication": "Deux ou trois parties équilibrées donnent un raisonnement lisible."
+  },
+  {
+   "q": "Dans un dossier documentaire, il faut :",
+   "choix": [
+    "recopier les documents",
+    "extraire l'information utile et la relier au cours",
+    "ignorer les sources",
+    "commenter chaque document dans l'ordre sans lien"
+   ],
+   "bonne": 1,
+   "explication": "Le correcteur attend une analyse, pas une paraphrase."
+  },
+  {
+   "q": "La conclusion doit :",
+   "choix": [
+    "ajouter de nouveaux arguments",
+    "répondre à la problématique et ouvrir",
+    "recopier l'introduction",
+    "citer de nouveaux documents"
+   ],
+   "bonne": 1,
+   "explication": "Elle synthétise et répond, puis ouvre sur une question voisine."
+  },
+  {
+   "q": "Pourquoi faire un plan au brouillon ?",
+   "choix": [
+    "Pour écrire plus vite sans réfléchir",
+    "Pour vérifier la cohérence et l'équilibre avant de rédiger",
+    "Parce que le brouillon est noté",
+    "Pour réduire le nombre de parties"
+   ],
+   "bonne": 1,
+   "explication": "Le plan au brouillon évite les répétitions et les hors-sujets."
+  },
+  {
+   "q": "Citer un auteur sert à :",
+   "choix": [
+    "montrer qu'on a appris une liste",
+    "appuyer un argument par une analyse reconnue",
+    "remplacer l'explication",
+    "allonger la copie"
+   ],
+   "bonne": 1,
+   "explication": "L'auteur doit servir le raisonnement, pas le remplacer."
+  },
+  {
+   "q": "Une accroche efficace peut être :",
+   "choix": [
+    "une généralité du type « depuis toujours »",
+    "un fait d'actualité ou un chiffre lié au sujet",
+    "une question sans lien",
+    "le titre du sujet recopié"
+   ],
+   "bonne": 1,
+   "explication": "Une accroche précise et datée montre la culture économique."
+  },
+  {
+   "q": "Un hors-sujet arrive souvent quand on :",
+   "choix": [
+    "définit les termes",
+    "récite un chapitre sans répondre à la question posée",
+    "utilise les documents",
+    "fait des transitions"
+   ],
+   "bonne": 1,
+   "explication": "Il faut toujours répondre au sujet précis, pas au thème général."
+  },
+  {
+   "q": "Les transitions entre parties servent à :",
+   "choix": [
+    "remplir la copie",
+    "montrer la logique du raisonnement",
+    "annoncer la conclusion",
+    "résumer les documents"
+   ],
+   "bonne": 1,
+   "explication": "Elles relient les parties et rendent l'argumentation fluide."
+  },
+  {
+   "q": "Un chiffre utilisé dans la copie doit être :",
+   "choix": [
+    "inventé si on ne s'en souvient plus",
+    "daté et sourcé autant que possible",
+    "arrondi au millier",
+    "évité"
+   ],
+   "bonne": 1,
+   "explication": "Un chiffre précis, daté, issu d'un document ou du cours, renforce l'argument."
+  },
+  {
+   "q": "Pour gérer les 4 heures, une bonne répartition est :",
+   "choix": [
+    "tout rédiger directement",
+    "lecture et brouillon, puis rédaction, puis relecture",
+    "passer 3 heures au brouillon",
+    "commencer par la conclusion"
+   ],
+   "bonne": 1,
+   "explication": "Garder du temps pour relire évite les fautes et les oublis."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Définis les termes du sujet : « La croissance économique est-elle soutenable ? »",
+   "corrige": "Croissance économique : augmentation durable de la production de biens et services, mesurée par le taux de variation du PIB en volume. Soutenable : qui peut se poursuivre sans compromettre la capacité des générations futures à répondre à leurs besoins (rapport Brundtland, 1987), donc sans épuiser les ressources ni dégrader l'environnement de façon irréversible."
+  },
+  {
+   "enonce": "Propose une problématique pour : « L'État doit-il intervenir dans l'économie ? »",
+   "corrige": "Exemple : « Dans quelle mesure l'intervention de l'État corrige-t-elle les défaillances du marché sans créer de nouvelles inefficacités ? » Elle oppose les justifications (défaillances de marché, stabilisation, redistribution) aux limites (coût de la dette, effets d'éviction, défaillances de l'État)."
+  },
+  {
+   "enonce": "Construis un plan en deux parties pour : « Le libre-échange est-il favorable à la croissance ? »",
+   "corrige": "I. Le libre-échange favorise la croissance : spécialisation et avantages comparatifs (Ricardo), économies d'échelle et concurrence (Krugman), diffusion des technologies. II. Mais ses gains sont inégalement répartis et peuvent justifier des protections : industries naissantes (List), pertes d'emplois dans certains secteurs, dépendances stratégiques. Conclusion : favorable globalement, à condition d'accompagner les perdants et d'encadrer les échanges."
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-2",
+ "titre": "Expliquer les grands faits de l'histoire économique à partir des courants de pensée",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Révolutions industrielles",
+    "definition": "Première (fin XVIIIe, Royaume-Uni : machine à vapeur, textile, charbon), deuxième (fin XIXe : électricité, pétrole, chimie, moteur à explosion), troisième (après 1970 : électronique, informatique). On parle aussi d'une révolution numérique en cours."
+   },
+   {
+    "terme": "Courant classique",
+    "definition": "Smith, Ricardo, Say : le marché s'autorégule, l'État se limite aux fonctions régaliennes, l'offre crée sa propre demande (loi de Say)."
+   },
+   {
+    "terme": "Courant néoclassique",
+    "definition": "Fin XIXe (Walras, Jevons, Menger) : raisonnement à la marge, agents rationnels, équilibre général des marchés."
+   },
+   {
+    "terme": "Courant marxiste",
+    "definition": "Marx : le profit vient de l'exploitation du travail (plus-value) ; le capitalisme connaît des crises liées à ses contradictions."
+   },
+   {
+    "terme": "Courant keynésien",
+    "definition": "Keynes (1936) : la demande effective détermine la production ; un chômage involontaire durable est possible ; l'État doit relancer la demande."
+   },
+   {
+    "terme": "Crise de 1929 et Trente Glorieuses",
+    "definition": "1929 : krach boursier puis dépression mondiale. Après 1945 : forte croissance, État-providence, politiques keynésiennes. Après les chocs pétroliers (1973, 1979) : stagflation et retour du libéralisme (monétaristes, économie de l'offre)."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Adam Smith (1776)",
+    "idee": "La « main invisible » : l'intérêt personnel, via le marché, sert l'intérêt général ; la division du travail augmente la productivité."
+   },
+   {
+    "nom": "David Ricardo (1817)",
+    "idee": "Avantages comparatifs : chaque pays gagne à se spécialiser."
+   },
+   {
+    "nom": "Karl Marx (1867)",
+    "idee": "Exploitation du travail, plus-value, crises du capitalisme."
+   },
+   {
+    "nom": "John Maynard Keynes (1936)",
+    "idee": "Demande effective, intervention de l'État, multiplicateur."
+   },
+   {
+    "nom": "Milton Friedman",
+    "idee": "Monétarisme : l'inflation est un phénomène monétaire ; méfiance envers la relance."
+   },
+   {
+    "nom": "Friedrich Hayek",
+    "idee": "Défense du marché et méfiance envers la planification."
+   }
+  ],
+  "aRetenir": [
+   "Classiques : marché autorégulé, loi de Say.",
+   "Keynes : la demande pilote la production ; l'État relance.",
+   "1929 → keynésianisme ; années 1970 (stagflation) → retour du libéralisme.",
+   "Associer chaque grand fait historique au courant qui l'explique."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Où commence la première révolution industrielle ?",
+   "choix": [
+    "En France",
+    "Au Royaume-Uni",
+    "Aux États-Unis",
+    "En Allemagne"
+   ],
+   "bonne": 1,
+   "explication": "Fin du XVIIIe siècle, au Royaume-Uni."
+  },
+  {
+   "q": "Quelle innovation symbolise la première révolution industrielle ?",
+   "choix": [
+    "L'électricité",
+    "La machine à vapeur",
+    "Internet",
+    "Le moteur électrique"
+   ],
+   "bonne": 1,
+   "explication": "Machine à vapeur, charbon et textile."
+  },
+  {
+   "q": "La deuxième révolution industrielle repose notamment sur :",
+   "choix": [
+    "la vapeur et le charbon",
+    "l'électricité et le pétrole",
+    "l'informatique",
+    "l'intelligence artificielle"
+   ],
+   "bonne": 1,
+   "explication": "Fin du XIXe siècle."
+  },
+  {
+   "q": "Qui est l'auteur de la « main invisible » ?",
+   "choix": [
+    "Karl Marx",
+    "Adam Smith",
+    "Keynes",
+    "Walras"
+   ],
+   "bonne": 1,
+   "explication": "Adam Smith, La Richesse des nations, 1776."
+  },
+  {
+   "q": "La loi de Say affirme que :",
+   "choix": [
+    "la demande crée l'offre",
+    "l'offre crée sa propre demande",
+    "la monnaie crée l'inflation",
+    "le chômage est volontaire"
+   ],
+   "bonne": 1,
+   "explication": "Pour les classiques, toute production génère les revenus pour l'acheter."
+  },
+  {
+   "q": "Pour Marx, le profit provient :",
+   "choix": [
+    "de la main invisible",
+    "de la plus-value tirée du travail",
+    "de la rareté du capital",
+    "des impôts"
+   ],
+   "bonne": 1,
+   "explication": "Le travailleur produit plus de valeur qu'il n'en reçoit."
+  },
+  {
+   "q": "Pour Keynes, le niveau de production dépend surtout :",
+   "choix": [
+    "de l'offre",
+    "de la demande effective",
+    "de la masse monétaire",
+    "des exportations seulement"
+   ],
+   "bonne": 1,
+   "explication": "Les entreprises produisent selon la demande anticipée."
+  },
+  {
+   "q": "Quel ouvrage de Keynes est publié en 1936 ?",
+   "choix": [
+    "La Richesse des nations",
+    "Le Capital",
+    "Théorie générale de l'emploi, de l'intérêt et de la monnaie",
+    "La Route de la servitude"
+   ],
+   "bonne": 2,
+   "explication": "La Théorie générale, après la crise de 1929."
+  },
+  {
+   "q": "Le chômage involontaire durable est possible selon :",
+   "choix": [
+    "les classiques",
+    "Keynes",
+    "Say",
+    "Walras"
+   ],
+   "bonne": 1,
+   "explication": "Pour les classiques, le marché du travail s'équilibre ; pas pour Keynes."
+  },
+  {
+   "q": "Les néoclassiques raisonnent principalement :",
+   "choix": [
+    "en termes de lutte des classes",
+    "à la marge, avec des agents rationnels",
+    "en termes de demande globale",
+    "sans modèle"
+   ],
+   "bonne": 1,
+   "explication": "Utilité marginale, équilibre général (Walras)."
+  },
+  {
+   "q": "Quelle crise conduit à la Grande Dépression ?",
+   "choix": [
+    "Le choc pétrolier de 1973",
+    "Le krach de 1929",
+    "La crise de 2008",
+    "La crise de la dette de 2010"
+   ],
+   "bonne": 1,
+   "explication": "Le krach d'octobre 1929 à Wall Street."
+  },
+  {
+   "q": "Les Trente Glorieuses désignent :",
+   "choix": [
+    "1945–1975 environ, forte croissance",
+    "1918–1948, reconstruction",
+    "1975–2005, stagnation",
+    "1990–2020, numérique"
+   ],
+   "bonne": 0,
+   "explication": "Période de forte croissance en France après 1945 (Fourastié)."
+  },
+  {
+   "q": "La stagflation des années 1970 combine :",
+   "choix": [
+    "croissance forte et inflation",
+    "stagnation et inflation",
+    "déflation et chômage nul",
+    "croissance et chômage nul"
+   ],
+   "bonne": 1,
+   "explication": "Elle met en difficulté les politiques keynésiennes."
+  },
+  {
+   "q": "Qui associe l'inflation à un phénomène monétaire ?",
+   "choix": [
+    "Keynes",
+    "Milton Friedman",
+    "Marx",
+    "Schumpeter"
+   ],
+   "bonne": 1,
+   "explication": "Le monétarisme de Friedman."
+  },
+  {
+   "q": "Le retour du libéralisme dans les années 1980 est illustré par :",
+   "choix": [
+    "les politiques de Reagan et Thatcher",
+    "le New Deal",
+    "le plan Marshall",
+    "la planification soviétique"
+   ],
+   "bonne": 0,
+   "explication": "Déréglementation, baisse d'impôts, privatisations."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Associe chaque fait au courant qui l'éclaire le mieux : a) New Deal (1933), b) privatisations des années 1980, c) crises de surproduction du XIXe siècle.",
+   "corrige": "a) New Deal → keynésien (relance par la dépense publique, même si Keynes publie en 1936). b) Privatisations → libéral / néoclassique (retour au marché, Friedman, Hayek). c) Crises de surproduction → marxiste (contradictions du capitalisme), aussi analysées par Keynes (insuffisance de la demande)."
+  },
+  {
+   "enonce": "En 5 lignes, explique pourquoi la crise de 1929 a remis en cause la pensée classique.",
+   "corrige": "Pour les classiques, le marché s'autorégule et le chômage durable est impossible (loi de Say, flexibilité des salaires). Or après 1929, chômage et baisse de la production durent des années. Keynes montre qu'une insuffisance de demande peut bloquer l'économie dans un équilibre de sous-emploi, et que l'État doit relancer la demande."
+  },
+  {
+   "enonce": "Compare en un tableau mental classiques et keynésiens sur : rôle de l'État, origine du chômage, moteur de l'économie.",
+   "corrige": "Rôle de l'État : classiques = minimal (régalien) / Keynes = interventionniste (relance). Chômage : classiques = volontaire ou dû aux rigidités / Keynes = involontaire, dû à une demande insuffisante. Moteur : classiques = l'offre / Keynes = la demande effective."
+  }
+ ]
+}

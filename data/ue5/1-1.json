@@ -1,0 +1,239 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-1",
+ "titre": "Identifier l'objet de la science économique",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Science économique",
+    "definition": "Étude de la façon dont les sociétés utilisent des ressources rares pour produire, répartir et consommer des biens et services afin de satisfaire des besoins illimités."
+   },
+   {
+    "terme": "Rareté et choix",
+    "definition": "Les ressources étant limitées, chaque agent doit arbitrer. Le coût d'opportunité est la valeur de la meilleure option à laquelle on renonce."
+   },
+   {
+    "terme": "Agents économiques",
+    "definition": "Ménages (consomment, épargnent, offrent du travail), sociétés non financières (produisent des biens et services marchands), sociétés financières (financent), administrations publiques (services non marchands, redistribution), institutions sans but lucratif au service des ménages, reste du monde."
+   },
+   {
+    "terme": "Valeur ajoutée",
+    "definition": "Richesse créée par une entreprise : valeur de la production (ou chiffre d'affaires) moins les consommations intermédiaires. La somme des valeurs ajoutées forme l'essentiel du PIB."
+   },
+   {
+    "terme": "Répartition primaire",
+    "definition": "Partage de la valeur ajoutée entre les facteurs de production : salaires et cotisations (travail), excédent brut d'exploitation (capital), impôts sur la production (État)."
+   },
+   {
+    "terme": "Tertiarisation et désindustrialisation",
+    "definition": "Hausse de la part des services dans l'emploi et la production, et baisse relative de l'industrie, liée aux gains de productivité industriels, à l'évolution de la demande et à l'externalisation."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Lionel Robbins (1932)",
+    "idee": "L'économie étudie le comportement humain comme relation entre des fins et des moyens rares à usages alternatifs."
+   },
+   {
+    "nom": "Colin Clark (1940)",
+    "idee": "Classement en trois secteurs (primaire, secondaire, tertiaire) et déplacement progressif des emplois vers le tertiaire."
+   },
+   {
+    "nom": "Jean Fourastié",
+    "idee": "Le « grand espoir du XXe siècle » : les gains de productivité font passer la population active vers le tertiaire."
+   }
+  ],
+  "aRetenir": [
+   "Rareté → choix → coût d'opportunité.",
+   "VA = production − consommations intermédiaires.",
+   "La VA se partage entre salaires, EBE et impôts sur la production.",
+   "Les services représentent aujourd'hui la grande majorité des emplois en France."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Quel problème est au cœur de la science économique ?",
+   "choix": [
+    "L'abondance des ressources",
+    "La rareté des ressources face à des besoins illimités",
+    "La fixation des prix par l'État",
+    "La monnaie"
+   ],
+   "bonne": 1,
+   "explication": "Sans rareté, il n'y aurait pas de choix à faire."
+  },
+  {
+   "q": "Le coût d'opportunité d'un choix correspond à :",
+   "choix": [
+    "son prix en euros",
+    "la valeur de la meilleure option abandonnée",
+    "la somme de toutes les options",
+    "le coût de production"
+   ],
+   "bonne": 1,
+   "explication": "C'est ce à quoi on renonce en choisissant."
+  },
+  {
+   "q": "Qui a défini l'économie comme la relation entre des fins et des moyens rares ?",
+   "choix": [
+    "Adam Smith",
+    "Lionel Robbins",
+    "John Maynard Keynes",
+    "Karl Marx"
+   ],
+   "bonne": 1,
+   "explication": "Lionel Robbins, en 1932."
+  },
+  {
+   "q": "Quelle est la fonction principale des sociétés non financières ?",
+   "choix": [
+    "Produire des biens et services marchands",
+    "Financer l'économie",
+    "Redistribuer les revenus",
+    "Consommer"
+   ],
+   "bonne": 0,
+   "explication": "Les SNF produisent pour le marché."
+  },
+  {
+   "q": "Quelle est la fonction principale des ménages ?",
+   "choix": [
+    "Produire des services non marchands",
+    "Consommer",
+    "Créer de la monnaie",
+    "Prélever des impôts"
+   ],
+   "bonne": 1,
+   "explication": "Ils consomment, et aussi épargnent et offrent leur travail."
+  },
+  {
+   "q": "Les administrations publiques produisent principalement :",
+   "choix": [
+    "des biens marchands",
+    "des services non marchands",
+    "de la monnaie",
+    "des matières premières"
+   ],
+   "bonne": 1,
+   "explication": "Éducation, santé, sécurité… fournis gratuitement ou presque."
+  },
+  {
+   "q": "Une entreprise vend pour 500 000 € et achète 200 000 € de consommations intermédiaires. Sa valeur ajoutée est :",
+   "choix": [
+    "700 000 €",
+    "500 000 €",
+    "300 000 €",
+    "200 000 €"
+   ],
+   "bonne": 2,
+   "explication": "VA = 500 000 − 200 000 = 300 000 €."
+  },
+  {
+   "q": "Les consommations intermédiaires sont :",
+   "choix": [
+    "les biens durables achetés",
+    "les biens et services détruits ou transformés dans la production",
+    "les salaires versés",
+    "les impôts"
+   ],
+   "bonne": 1,
+   "explication": "Matières premières, énergie, services achetés…"
+  },
+  {
+   "q": "L'excédent brut d'exploitation (EBE) rémunère :",
+   "choix": [
+    "le travail",
+    "le capital",
+    "l'État",
+    "les ménages consommateurs"
+   ],
+   "bonne": 1,
+   "explication": "C'est ce qui reste pour l'entreprise après salaires et impôts sur la production."
+  },
+  {
+   "q": "La répartition primaire des revenus se fait entre :",
+   "choix": [
+    "ménages et entreprises uniquement",
+    "travail, capital et État (impôts sur la production)",
+    "États et banques",
+    "consommation et épargne"
+   ],
+   "bonne": 1,
+   "explication": "La VA rémunère les facteurs de production et l'État."
+  },
+  {
+   "q": "Qui a popularisé la classification en trois secteurs d'activité ?",
+   "choix": [
+    "Colin Clark",
+    "Robert Solow",
+    "Joseph Schumpeter",
+    "Léon Walras"
+   ],
+   "bonne": 0,
+   "explication": "Colin Clark, 1940."
+  },
+  {
+   "q": "La tertiarisation désigne :",
+   "choix": [
+    "la hausse de la part des services",
+    "la baisse de l'agriculture uniquement",
+    "la hausse de l'industrie",
+    "la mondialisation"
+   ],
+   "bonne": 0,
+   "explication": "Les services deviennent dominants dans l'emploi et la production."
+  },
+  {
+   "q": "Une cause de la désindustrialisation est :",
+   "choix": [
+    "la baisse des gains de productivité industriels",
+    "les gains de productivité industriels et l'externalisation de services",
+    "la disparition des services",
+    "la hausse des droits de douane"
+   ],
+   "bonne": 1,
+   "explication": "Plus de productivité = moins d'emplois industriels pour une même production ; une partie des tâches est externalisée vers les services."
+  },
+  {
+   "q": "Quel agent a pour fonction principale de financer l'économie ?",
+   "choix": [
+    "Les ménages",
+    "Les sociétés financières",
+    "Les administrations publiques",
+    "Le reste du monde"
+   ],
+   "bonne": 1,
+   "explication": "Banques, assurances, fonds collectent et prêtent."
+  },
+  {
+   "q": "La somme des valeurs ajoutées des producteurs résidents permet de calculer :",
+   "choix": [
+    "l'inflation",
+    "le PIB (avec les impôts sur les produits moins les subventions)",
+    "le chômage",
+    "la balance commerciale"
+   ],
+   "bonne": 1,
+   "explication": "C'est l'approche par la production du PIB."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une boulangerie réalise 180 000 € de ventes. Elle achète 60 000 € de farine, beurre et énergie. Elle verse 70 000 € de salaires et cotisations et 5 000 € d'impôts sur la production. Calcule la valeur ajoutée et l'EBE.",
+   "corrige": "VA = 180 000 − 60 000 = 120 000 €. EBE = VA − salaires et cotisations − impôts sur la production = 120 000 − 70 000 − 5 000 = 45 000 €."
+  },
+  {
+   "enonce": "Avec les chiffres précédents, calcule la part des salaires dans la valeur ajoutée.",
+   "corrige": "Part des salaires = 70 000 / 120 000 × 100 ≈ 58,3 %."
+  },
+  {
+   "enonce": "Explique en quelques lignes pourquoi la désindustrialisation n'est pas forcément une perte de richesse.",
+   "corrige": "Une partie de la baisse de l'emploi industriel vient des gains de productivité : on produit autant avec moins de travailleurs. Une autre vient de l'externalisation de services (nettoyage, informatique) autrefois comptés dans l'industrie. Enfin la demande se déplace vers les services quand le revenu augmente (Fourastié). Le risque réel concerne la perte de savoir-faire, les déficits commerciaux et les territoires touchés."
+  }
+ ]
+}
