@@ -1,0 +1,49 @@
+# Tuteur IA : « Explique-moi » et mode Feynman
+
+Spécification pour une nouvelle conversation Claude. Site : https://kalex440.github.io/DCG-/ — dépôt `Kalex440/DCG-`, branche `main`. Lire aussi `docs/ajouter-une-ue.md` (structure du site, tests, `scripts/version.sh`).
+
+## Objectif
+
+Ajouter deux aides IA aux séances, sans exposer de clé secrète :
+
+1. **« Explique-moi »** : sous chaque question de QCM ratée, un bouton demande à l'IA une explication différente de celle de la fiche (pourquoi la bonne réponse est juste, pourquoi la réponse choisie est fausse, un exemple concret).
+2. **Mode Feynman** : dans chaque séance, une carte « Explique avec tes mots » : Kendji choisit une notion de la fiche, écrit son explication, et l'IA répond avec : ce qui est juste, ce qui manque, ce qui est faux, une note sur 5 et une version corrigée courte.
+
+Réponses en français, tutoiement, niveau DCG, courtes (moins de 200 mots), sans inventer d'articles de loi ni de chiffres. L'IA s'appuie sur le contenu du chapitre (fiche + question) envoyé avec la demande.
+
+## Architecture
+
+Site (navigateur) → **Supabase Edge Function `tuteur`** (garde la clé API secrète) → **API Claude** (modèle `claude-haiku-5-5`, petit et peu coûteux).
+
+- La clé API n'apparaît jamais dans le dépôt : elle est stockée comme secret Supabase (`ANTHROPIC_API_KEY`).
+- La fonction n'accepte que les utilisateurs connectés à Supabase (JWT vérifié). Le compte Supabase `kalex420@kalex440.github.io` doit exister avec le même mot de passe que l'écran de connexion du site (voir `js/auth.js` : la connexion Supabase est tentée automatiquement).
+- Si l'utilisateur n'a pas de session Supabase, les boutons IA affichent : « Connecte la synchronisation pour utiliser le tuteur IA ».
+
+## Fonction `supabase/functions/tuteur/index.ts`
+
+- Entrée JSON : `{ mode: "explique" | "feynman", chapitre: { ue, id, titre, fiche }, question?: { q, choix, bonne, choisie, explication }, notion?: string, texte?: string }`.
+- Vérifier : utilisateur authentifié ; `mode` valide ; `texte` ≤ 2 000 caractères ; refuser sinon (400/401).
+- Limite d'usage : au plus 30 appels par jour et par utilisateur (table `usage_ia(user_id, jour, nb)` avec RLS ; incrément dans la fonction ; 429 au-delà).
+- Appel à l'API Messages d'Anthropic (`max_tokens` 500), avec un prompt système qui fixe le rôle (tuteur DCG), la langue, la longueur, et l'interdiction d'inventer des références. Pour le mode Feynman, demander une sortie JSON `{ juste: string[], manque: string[], faux: string[], note: 0-5, correction: string }`.
+- Renvoyer `{ texte }` (explique) ou l'objet JSON (feynman). En cas d'erreur de l'API : message clair, jamais la clé ni la réponse brute.
+- CORS : autoriser uniquement `https://kalex440.github.io`.
+
+## Interface
+
+- `js/ia.js` : `demanderExplication(...)` et `evaluerFeynman(...)` via `client.functions.invoke('tuteur', { body })`.
+- `js/vues/quiz.js` : après une mauvaise réponse, bouton « Explique-moi » → zone de réponse avec chargement, puis texte ; une seule demande par question.
+- `js/vues/seance.js` : carte « Mode Feynman » après la fiche : liste déroulante des notions de la fiche, zone de texte, bouton « Évaluer mon explication », affichage juste / manque / faux / note / correction.
+- Ne rien afficher de cassé si l'IA est indisponible (message simple).
+
+## Tests
+
+- Unitaires (`node --test`) : construction de la requête, validation des entrées, lecture de la réponse Feynman (JSON valide, invalide).
+- e2e (`tests/e2e.mjs`) : intercepter l'appel à la fonction et renvoyer une réponse factice ; vérifier le bouton « Explique-moi » après une erreur, l'affichage du résultat Feynman, et le message quand il n'y a pas de session.
+- Lancer `sh scripts/version.sh` avant de publier.
+
+## À faire par Kendji (guidé pas à pas)
+
+1. Créer un compte sur console.anthropic.com, ajouter un moyen de paiement, fixer un **plafond de dépense mensuel** (par exemple 5 €), créer une clé API.
+2. Dans Supabase : créer l'utilisateur `kalex420@kalex440.github.io` (Auto Confirm) avec le même mot de passe que le site.
+3. Dans Supabase : ajouter le secret `ANTHROPIC_API_KEY` (Edge Functions › Secrets), puis déployer la fonction `tuteur` (éditeur en ligne de Supabase, en collant le code fourni) et exécuter le SQL de la table `usage_ia`.
+4. Se déconnecter puis se reconnecter sur le site pour ouvrir la session Supabase, et tester les deux boutons.
