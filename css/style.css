@@ -5,7 +5,7 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;b
 a{color:var(--bleu)}
 [hidden]{display:none!important}
 /* Menu latéral */
-.lateral{position:sticky;top:0;height:100vh;width:240px;flex:none;background:var(--nuit);color:#fff;display:flex;flex-direction:column;padding:20px 14px;gap:20px}
+.lateral{position:sticky;top:0;height:100vh;width:240px;flex:none;background:var(--nuit);color:#fff;display:flex;flex-direction:column;padding:20px 14px 100px;gap:20px}
 .marque{display:flex;gap:10px;align-items:center;color:#fff;text-decoration:none;padding:0 8px}
 .marque strong{display:block;font-size:1.15rem}.marque small{color:#93c5fd;font-size:.8rem}
 .menu{display:flex;flex-direction:column;gap:4px}
@@ -110,3 +110,20 @@ body.verrouille .lateral,body.verrouille .haut{display:none}
 .retour{padding:10px 12px;border-radius:12px;background:#f8fafc;margin:8px 0}
 .retour.ok{background:#dcfce7}.retour.manque{background:#fef9c3}.retour.faux{background:#fee2e2}
 .retour ul{margin:.3em 0 0}
+
+/* Robot tuteur IA */
+.robot-ia{position:fixed;left:20px;bottom:20px;z-index:50;width:64px;height:64px;padding:0;border:3px solid #fff;border-radius:50%;background:#e2e8f0;box-shadow:0 8px 24px rgba(16,29,66,.35);cursor:pointer;transition:transform .15s}
+.robot-ia:hover{transform:scale(1.08)}
+.robot-ia img{width:100%;height:100%;border-radius:50%;display:block}
+.chat-ia{position:fixed;left:20px;bottom:96px;z-index:50;width:min(360px,calc(100vw - 40px));max-height:min(520px,calc(100vh - 130px));display:flex;flex-direction:column;background:#fff;border-radius:18px;box-shadow:0 16px 40px rgba(16,29,66,.3);overflow:hidden}
+.chat-ia header{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--nuit);color:#fff}
+.chat-ia header img{width:34px;height:34px;border-radius:50%}
+.chat-ia .fermer{margin-left:auto;background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;line-height:1}
+.fil-ia{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.bulle{margin:0;padding:9px 12px;border-radius:14px;max-width:88%;white-space:pre-line;line-height:1.4}
+.bulle.ia{background:#f5f3ff;align-self:flex-start}
+.bulle.moi{background:var(--ue1);color:#fff;align-self:flex-end}
+.bulle.attente{opacity:.6;font-style:italic}
+.chat-ia form{display:flex;gap:8px;padding:10px;border-top:1px solid #e2e8f0}
+.chat-ia textarea{flex:1;resize:none;padding:8px 10px;border-radius:12px;border:1px solid #cbd5e1;font:inherit}
+.cache{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}

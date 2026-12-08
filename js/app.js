@@ -1,13 +1,14 @@
-import { h } from './dom.js?v=1796732396';
-import { creerStore } from './store.js?v=1796732396';
-import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796732396';
-import { accueil } from './vues/accueil.js?v=1796732396';
-import { seance } from './vues/seance.js?v=1796732396';
-import { revision } from './vues/revision.js?v=1796732396';
-import { progression } from './vues/progression.js?v=1796732396';
-import { drive } from './vues/drive.js?v=1796732396';
-import { cours } from './vues/cours.js?v=1796732396';
-import { badges } from './vues/badges.js?v=1796732396';
+import { h } from './dom.js?v=1796733163';
+import { creerStore } from './store.js?v=1796733163';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796733163';
+import { accueil } from './vues/accueil.js?v=1796733163';
+import { seance } from './vues/seance.js?v=1796733163';
+import { revision } from './vues/revision.js?v=1796733163';
+import { progression } from './vues/progression.js?v=1796733163';
+import { drive } from './vues/drive.js?v=1796733163';
+import { cours } from './vues/cours.js?v=1796733163';
+import { badges } from './vues/badges.js?v=1796733163';
+import { robot } from './vues/robot.js?v=1796733163';
 
 const app = document.getElementById('app');
 const auth = await initAuth();
@@ -23,6 +24,7 @@ function demarrer() {
 document.getElementById('haut-droite').append(
   h('button', { class: 'deconnexion', type: 'button', onclick: () => deconnecter(auth.client) }, 'Déconnexion'),
   h('span', { class: 'avatar', 'aria-label': 'Kendji' }, 'K'));
+document.body.append(...robot(auth));
 const store = creerStore({ client: auth.session ? auth.client : null, storage: localStorage });
 const ctx = { store, auth };
 store.synchroniser();

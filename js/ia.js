@@ -18,6 +18,16 @@ export function demandeFeynman(chapitre, terme, texte) {
   return { mode: 'feynman', chapitre: resumeChapitre(chapitre), notion, texte: String(texte).slice(0, MAX_TEXTE) };
 }
 
+export function demandeLibre(chapitre, question) {
+  return { mode: 'libre', chapitre: chapitre ? resumeChapitre(chapitre) : null, question: String(question).slice(0, MAX_TEXTE) };
+}
+
+export function chapitreDepuisHash(hash) {
+  const [, route, a, b] = String(hash || '').split('/');
+  if (route !== 'seance' || !a) return null;
+  return b ? { ue: a, id: b } : { ue: 'ue5', id: a };
+}
+
 const liste = (x) => (Array.isArray(x) ? x.filter((e) => typeof e === 'string') : []);
 
 export function lireFeynman(r) {

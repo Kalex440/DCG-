@@ -63,6 +63,8 @@ async function page({ connecte = true, sync = true } = {}) {
     const corps = JSON.parse(r.request().postData());
     const reponse = corps.mode === 'explique'
       ? { texte: `Explication IA pour : ${corps.question.q}` }
+      : corps.mode === 'libre'
+      ? { texte: `Réponse libre (${corps.chapitre ? corps.chapitre.titre : 'sans chapitre'}) : ${corps.question}` }
       : { juste: ['Bonne idée générale'], manque: ['Un exemple'], faux: [], note: 4, correction: 'Version corrigée courte.' };
     await r.fulfill({ contentType: 'application/json', body: JSON.stringify(reponse) });
   });
@@ -220,4 +222,30 @@ test('tuteur sans synchronisation : message clair', async () => {
   await bloc.getByRole('button', { name: 'Explique-moi' }).click();
   await bloc.getByText('nécessite la synchronisation').waitFor();
   assert.deepEqual(p.erreurs, []);
+});
+
+test('robot IA : bouton flottant, panneau de discussion avec le chapitre en cours', async () => {
+  const p = await page();
+  await p.goto(BASE + '#/seance/ue5/1-1');
+  await p.locator('.question').first().waitFor();
+  const bouton = p.getByRole('button', { name: 'Ouvrir le tuteur IA' });
+  await bouton.waitFor();
+  const boite = await bouton.boundingBox();
+  assert.ok(boite.x < 100, 'en bas à gauche');
+  await bouton.click();
+  await p.getByLabel('Ta question').fill('C\'est quoi la valeur ajoutée ?');
+  await p.getByRole('button', { name: 'Envoyer' }).click();
+  await p.getByText(/Réponse libre \(.+\) : C'est quoi la valeur ajoutée/).waitFor();
+  assert.doesNotMatch(await p.locator('.chat-ia').innerText(), /sans chapitre/);
+  await p.screenshot({ path: '/tmp/dcg-robot.png' });
+  await p.getByRole('button', { name: 'Fermer le tuteur' }).click();
+  assert.equal(await p.locator('.chat-ia').isVisible(), false);
+  assert.deepEqual(p.erreurs, []);
+});
+
+test('robot IA : absent de l\'écran de connexion', async () => {
+  const p = await page({ connecte: false });
+  await p.goto(BASE);
+  await p.getByRole('button', { name: 'Se connecter' }).waitFor();
+  assert.equal(await p.getByRole('button', { name: 'Ouvrir le tuteur IA' }).count(), 0);
 });

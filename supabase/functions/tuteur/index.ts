@@ -31,6 +31,10 @@ function prompt(b: any): string | null {
   if (b?.mode === 'feynman' && typeof b.texte === 'string' && b.texte.trim().length >= 20 && b.texte.length <= 2000 && b.notion?.terme) {
     return `${texteChapitre(b.chapitre)}\n\nNotion à expliquer : ${b.notion.terme} (définition de référence : ${b.notion.definition})\nExplication de Kendji (méthode Feynman) :\n"""${b.texte}"""\n\nÉvalue son explication. Réponds UNIQUEMENT avec un objet JSON, sans texte autour :\n{"juste": [phrases], "manque": [phrases], "faux": [phrases], "note": entier de 0 à 5, "correction": "explication corrigée en 3 à 5 phrases simples"}`;
   }
+  if (b?.mode === 'libre' && typeof b.question === 'string' && b.question.trim().length >= 2 && b.question.length <= 2000) {
+    const contexte = b.chapitre ? `${texteChapitre(b.chapitre)}\n\n` : '';
+    return `${contexte}Question de Kendji :\n"""${b.question}"""\n\nRéponds à sa question sur le DCG. Si elle n'a rien à voir avec ses révisions, ramène-le gentiment vers le DCG.`;
+  }
   return null;
 }
 
@@ -71,7 +75,7 @@ Deno.serve(async (req) => {
   const texte: string = parts.filter((p: any) => typeof p.text === 'string' && !p.thought).map((p: any) => p.text).join('');
   if (!texte) return repondre({ erreur: 'Réponse vide' }, 502);
 
-  if (corps.mode === 'explique') return repondre({ texte: texte.trim() });
+  if (corps.mode !== 'feynman') return repondre({ texte: texte.trim() });
   try {
     return repondre(JSON.parse(texte.slice(texte.indexOf('{'), texte.lastIndexOf('}') + 1)));
   } catch {

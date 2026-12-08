@@ -47,3 +47,8 @@ Site (navigateur) → **Supabase Edge Function `tuteur`** (garde la clé API sec
 2. Dans Supabase : créer l'utilisateur `kalex420@kalex440.github.io` (Auto Confirm) avec le même mot de passe que le site.
 3. Dans Supabase : ajouter le secret `GEMINI_API_KEY` (Edge Functions › Secrets), puis déployer la fonction `tuteur` (éditeur en ligne de Supabase, en collant le code fourni) et exécuter le SQL de la table `usage_ia`.
 4. Se déconnecter puis se reconnecter sur le site pour ouvrir la session Supabase, et tester les deux boutons.
+
+## Robot tuteur (question libre)
+
+Le robot en bas à gauche envoie des demandes en mode `libre` (question ≤ 2000 caractères, avec le chapitre en cours sur une page de séance).
+Après toute modification de `supabase/functions/tuteur/index.ts`, redéploie la fonction dans Supabase (Edge Functions → tuteur → coller le nouveau code → Deploy).

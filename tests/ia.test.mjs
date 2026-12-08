@@ -37,3 +37,19 @@ test('messageErreur : limite et connexion expliquées simplement', () => {
   assert.match(messageErreur({ context: { status: 401 } }), /connect/i);
   assert.match(messageErreur({}), /indisponible/i);
 });
+
+test('demandeLibre : question coupée à 2000 caractères, chapitre facultatif', async () => {
+  const { demandeLibre } = await import('../js/ia.js');
+  const d = demandeLibre(chapitre, 'y'.repeat(2500));
+  assert.equal(d.mode, 'libre');
+  assert.equal(d.question.length, 2000);
+  assert.equal(d.chapitre.titre, 'Objet');
+  assert.equal(demandeLibre(null, 'Bonjour ?').chapitre, null);
+});
+
+test('chapitreDepuisHash : reconnaît la page de séance', async () => {
+  const { chapitreDepuisHash } = await import('../js/ia.js');
+  assert.deepEqual(chapitreDepuisHash('#/seance/ue1/2-3'), { ue: 'ue1', id: '2-3' });
+  assert.deepEqual(chapitreDepuisHash('#/seance/1-1'), { ue: 'ue5', id: '1-1' });
+  assert.equal(chapitreDepuisHash('#/cours'), null);
+});
