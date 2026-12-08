@@ -49,7 +49,7 @@ npm run valider     # format de tous les chapitres : doit afficher 0 erreur(s)
 PLAYWRIGHT_PATH=<chemin de playwright> node --test tests/e2e.mjs
 ```
 
-Un commit par partie du programme (`content: UE1 partie 2`), puis `git push origin main`. Le site se met à jour en une à deux minutes.
+Avant de publier une modification du code JS, lance `sh scripts/version.sh` (force le rechargement chez l'utilisateur). Un commit par partie du programme (`content: UE1 partie 2`), puis `git push origin main`. Le site se met à jour en une à deux minutes.
 
 ## Fonctionnement utile à connaître
 

@@ -1,8 +1,8 @@
-import { h, aujourdhui } from '../dom.js';
-import { chargerUes, chargerIndex, chargerQuestions, cle } from '../donnees.js';
-import { chapitrePourDate } from '../plan.js';
-import { choisirRevision } from '../srs.js';
-import { CONFIG } from '../config.js';
+import { h, aujourdhui } from '../dom.js?v=1796730011';
+import { chargerUes, chargerIndex, chargerQuestions, cle } from '../donnees.js?v=1796730011';
+import { chapitrePourDate } from '../plan.js?v=1796730011';
+import { choisirRevision } from '../srs.js?v=1796730011';
+import { CONFIG } from '../config.js?v=1796730011';
 
 export async function accueil({ store, auth }) {
   const ues = await chargerUes();

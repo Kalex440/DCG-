@@ -1,5 +1,5 @@
-import { h } from '../dom.js';
-import { chargerUes, chargerIndex, cle } from '../donnees.js';
+import { h } from '../dom.js?v=1796730011';
+import { chargerUes, chargerIndex, cle } from '../donnees.js?v=1796730011';
 
 export async function progression({ store }) {
   const ues = await chargerUes();

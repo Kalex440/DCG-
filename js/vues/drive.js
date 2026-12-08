@@ -1,5 +1,5 @@
-import { h } from '../dom.js';
-import { chargerUes, chargerIndex } from '../donnees.js';
+import { h } from '../dom.js?v=1796730011';
+import { chargerUes, chargerIndex } from '../donnees.js?v=1796730011';
 
 export async function drive() {
   const ues = await chargerUes();

@@ -1,6 +1,6 @@
-import { h, aujourdhui } from '../dom.js';
-import { chargerIndex, chargerChapitre, idQuestion, cle } from '../donnees.js';
-import { quiz } from './quiz.js';
+import { h, aujourdhui } from '../dom.js?v=1796730011';
+import { chargerIndex, chargerChapitre, idQuestion, cle } from '../donnees.js?v=1796730011';
+import { quiz } from './quiz.js?v=1796730011';
 
 export async function seance({ store }, ue, id) {
   const [index, c] = await Promise.all([chargerIndex(ue), chargerChapitre(id, ue)]);

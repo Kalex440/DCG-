@@ -1,11 +1,11 @@
-import { h } from './dom.js';
-import { creerStore } from './store.js';
-import { initAuth, ecranConnexion, deconnecter } from './auth.js';
-import { accueil } from './vues/accueil.js';
-import { seance } from './vues/seance.js';
-import { revision } from './vues/revision.js';
-import { progression } from './vues/progression.js';
-import { drive } from './vues/drive.js';
+import { h } from './dom.js?v=1796730011';
+import { creerStore } from './store.js?v=1796730011';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796730011';
+import { accueil } from './vues/accueil.js?v=1796730011';
+import { seance } from './vues/seance.js?v=1796730011';
+import { revision } from './vues/revision.js?v=1796730011';
+import { progression } from './vues/progression.js?v=1796730011';
+import { drive } from './vues/drive.js?v=1796730011';
 
 const app = document.getElementById('app');
 const nav = document.querySelector('header nav');

@@ -48,7 +48,7 @@ async function page({ connecte = true } = {}) {
   const ctx = await navigateur.newContext({ viewport: { width: 375, height: 800 } });
   await ctx.route('**/@supabase/supabase-js@2/+esm', (r) => r.fulfill({ contentType: 'application/javascript', body: FAUX_SUPABASE }));
   // Empreinte de test (testeur / secret-test) à la place de la vraie.
-  await ctx.route('**/js/config.js', async (r) => {
+  await ctx.route('**/js/config.js*', async (r) => {
     const reponse = await r.fetch();
     const corps = (await reponse.text()).replace(/empreinte: '[0-9a-f]+'/, "empreinte: '4a49afe5d4a9a1adb4ee5808642c59c37487de83d01f0ae4842d91a6c2f31a48'");
     await r.fulfill({ response: reponse, body: corps });
