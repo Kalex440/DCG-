@@ -15,7 +15,7 @@ const faux = ({ echoue = false } = {}) => {
     from: (t) => ({
       insert: async (rows) => (echoue ? { error: { message: 'réseau' } } : (tables[t].push(...rows), { error: null })),
       upsert: async (rows) => (echoue ? { error: { message: 'réseau' } } : (tables[t].push(...rows), { error: null })),
-      select: async () => (echoue ? { data: null, error: { message: 'réseau' } } : { data: tables[t], error: null }),
+      select: () => ({ range: async (a, b) => (echoue ? { data: null, error: { message: 'réseau' } } : { data: tables[t].slice(a, b + 1), error: null }) }),
     }),
   };
 };
@@ -71,4 +71,21 @@ test('lireTout fusionne le serveur et la file locale sans doublon', async () => 
   await s2.enregistrerTentative(T);
   const { tentatives } = await s2.lireTout();
   assert.equal(tentatives.length, 1 + 1);
+});
+
+test('lireTout récupère toutes les tentatives du serveur, au-delà de 1000 lignes', async () => {
+  const lignes = Array.from({ length: 2500 }, (_, i) => ({ ...T, question: `1-1#${i}` }));
+  const client = {
+    from: () => ({
+      insert: async () => ({ error: null }),
+      upsert: async () => ({ error: null }),
+      // comme PostgREST : au plus 1000 lignes par requête
+      select: () => ({
+        range: async (a, b) => ({ data: lignes.slice(a, Math.min(b + 1, a + 1000)), error: null }),
+        then: (ok) => ok({ data: lignes.slice(0, 1000), error: null }),
+      }),
+    }),
+  };
+  const s = creerStore({ client, storage: memoire() });
+  assert.equal((await s.lireTout()).tentatives.length, 2500);
 });

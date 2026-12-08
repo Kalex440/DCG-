@@ -20,6 +20,17 @@ export function creerStore({ client = null, storage }) {
     };
   };
 
+  // PostgREST renvoie au plus 1000 lignes par requête : on lit page par page.
+  async function toutLire(table) {
+    const lignes = [];
+    for (let debut = 0; ; debut += 1000) {
+      const { data, error } = await client.from(table).select().range(debut, debut + 999);
+      if (error || !Array.isArray(data)) return null;
+      lignes.push(...data);
+      if (data.length < 1000) return lignes;
+    }
+  }
+
   async function synchroniser() {
     if (!client) return 0;
     const file = lire(CLES.file, []);
@@ -60,11 +71,11 @@ export function creerStore({ client = null, storage }) {
       let tentatives = lire(CLES.hist, []);
       const chapitres = lire(CLES.chap, {});
       if (client) {
-        const t = await client.from('tentatives').select();
-        if (!t.error && Array.isArray(t.data)) tentatives = [...t.data, ...lire(CLES.file, [])];
-        const c = await client.from('chapitres').select();
-        if (!c.error && Array.isArray(c.data)) {
-          for (const ligne of c.data) chapitres[ligne.chapitre] = fusionnerChapitre(chapitres[ligne.chapitre], ligne);
+        const t = await toutLire('tentatives');
+        if (t) tentatives = [...t, ...lire(CLES.file, [])];
+        const c = await toutLire('chapitres');
+        if (c) {
+          for (const ligne of c) chapitres[ligne.chapitre] = fusionnerChapitre(chapitres[ligne.chapitre], ligne);
           ecrire(CLES.chap, chapitres);
         }
       }
