@@ -1,0 +1,239 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "5-3",
+ "titre": "Analyser les politiques conjoncturelles et structurelles dans le cadre européen",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Soutenabilité de la dette",
+    "definition": "Capacité de l'État à honorer sa dette sans rupture. La dette se stabilise en % du PIB si le solde primaire compense l'écart entre taux d'intérêt et taux de croissance (effet « boule de neige » quand le taux dépasse la croissance)."
+   },
+   {
+    "terme": "Encadrement budgétaire européen",
+    "definition": "Pacte de stabilité et de croissance : références 3 % de déficit et 60 % de dette. Réformé en 2024 : trajectoires de dépenses nettes pluriannuelles propres à chaque pays, procédure pour déficit excessif."
+   },
+   {
+    "terme": "BCE et SEBC",
+    "definition": "La Banque centrale européenne, indépendante, mène la politique monétaire de la zone euro. Le SEBC réunit la BCE et les banques centrales nationales de l'UE ; l'Eurosystème réunit la BCE et celles de la zone euro. Objectif principal : stabilité des prix (inflation proche de 2 % à moyen terme)."
+   },
+   {
+    "terme": "Taux directeurs",
+    "definition": "Taux auxquels la BCE prête aux banques ou rémunère leurs dépôts. Les baisser rend le crédit moins cher et soutient l'activité ; les relever freine l'inflation."
+   },
+   {
+    "terme": "Assouplissement quantitatif (QE)",
+    "definition": "Achat massif de titres (dettes publiques et privées) par la banque centrale pour faire baisser les taux longs et injecter des liquidités quand les taux directeurs sont déjà proches de zéro."
+   },
+   {
+    "terme": "Politiques structurelles",
+    "definition": "Nationales (marché du travail, formation, fiscalité) et européennes (marché unique, politique de la concurrence, politique de cohésion, plan de relance NextGenerationEU, Pacte vert)."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Robert Mundell",
+    "idee": "Théorie des zones monétaires optimales : une monnaie unique suppose mobilité des facteurs et mécanismes d'ajustement face aux chocs."
+   },
+   {
+    "nom": "Milton Friedman",
+    "idee": "Recommande une règle monétaire stable plutôt qu'une politique discrétionnaire."
+   },
+   {
+    "nom": "Finn Kydland et Edward Prescott",
+    "idee": "Crédibilité et incohérence temporelle : arguments en faveur de l'indépendance des banques centrales."
+   }
+  ],
+  "aRetenir": [
+   "Zone euro : politique monétaire unique (BCE), politiques budgétaires nationales encadrées.",
+   "Objectif BCE : inflation de 2 % à moyen terme.",
+   "Taux directeurs ↑ = lutte contre l'inflation ; ↓ = soutien à l'activité.",
+   "Effet boule de neige quand le taux d'intérêt dépasse la croissance."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Qui conduit la politique monétaire de la zone euro ?",
+   "choix": [
+    "La Commission européenne",
+    "La BCE",
+    "Le Parlement européen",
+    "Chaque banque centrale nationale seule"
+   ],
+   "bonne": 1,
+   "explication": "Avec l'Eurosystème."
+  },
+  {
+   "q": "L'objectif principal de la BCE est :",
+   "choix": [
+    "le plein emploi",
+    "la stabilité des prix",
+    "l'équilibre budgétaire",
+    "la croissance des exportations"
+   ],
+   "bonne": 1,
+   "explication": "Inflation de 2 % à moyen terme."
+  },
+  {
+   "q": "Pour lutter contre une forte inflation, la BCE :",
+   "choix": [
+    "baisse ses taux directeurs",
+    "relève ses taux directeurs",
+    "achète plus de titres",
+    "imprime des billets"
+   ],
+   "bonne": 1,
+   "explication": "Le crédit devient plus cher, la demande ralentit."
+  },
+  {
+   "q": "Le quantitative easing consiste à :",
+   "choix": [
+    "augmenter les impôts",
+    "acheter massivement des titres pour faire baisser les taux longs",
+    "vendre de l'or",
+    "fixer les salaires"
+   ],
+   "bonne": 1,
+   "explication": "Utilisé quand les taux directeurs sont proches de zéro."
+  },
+  {
+   "q": "Le SEBC regroupe :",
+   "choix": [
+    "la BCE et les banques centrales nationales de l'UE",
+    "les banques commerciales",
+    "les ministères des Finances",
+    "le FMI et la Banque mondiale"
+   ],
+   "bonne": 0,
+   "explication": "L'Eurosystème ne concerne que la zone euro."
+  },
+  {
+   "q": "Dans la zone euro, la politique budgétaire est :",
+   "choix": [
+    "unique et décidée par la BCE",
+    "nationale mais encadrée par des règles européennes",
+    "inexistante",
+    "décidée par le FMI"
+   ],
+   "bonne": 1,
+   "explication": "Pacte de stabilité et de croissance."
+  },
+  {
+   "q": "L'effet « boule de neige » de la dette apparaît quand :",
+   "choix": [
+    "le taux d'intérêt dépasse le taux de croissance",
+    "la croissance dépasse le taux d'intérêt",
+    "l'inflation est nulle",
+    "le budget est en excédent"
+   ],
+   "bonne": 0,
+   "explication": "Les intérêts font grossir la dette plus vite que le PIB."
+  },
+  {
+   "q": "Les règles budgétaires européennes ont été réformées en :",
+   "choix": [
+    "1992",
+    "2008",
+    "2024",
+    "2030"
+   ],
+   "bonne": 2,
+   "explication": "Trajectoires de dépenses pluriannuelles par pays."
+  },
+  {
+   "q": "Un argument pour l'indépendance de la banque centrale est :",
+   "choix": [
+    "éviter le financement monétaire des déficits et gagner en crédibilité",
+    "augmenter l'inflation",
+    "baisser les impôts",
+    "contrôler les salaires"
+   ],
+   "bonne": 0,
+   "explication": "Kydland et Prescott : incohérence temporelle."
+  },
+  {
+   "q": "La théorie des zones monétaires optimales est due à :",
+   "choix": [
+    "Mundell",
+    "Keynes",
+    "Pigou",
+    "Schumpeter"
+   ],
+   "bonne": 0,
+   "explication": "Robert Mundell, 1961."
+  },
+  {
+   "q": "Un choc asymétrique est :",
+   "choix": [
+    "un choc qui touche tous les pays de la même façon",
+    "un choc qui touche différemment les pays d'une union monétaire",
+    "une hausse de taux",
+    "une dévaluation"
+   ],
+   "bonne": 1,
+   "explication": "Sans taux de change propre, l'ajustement est plus difficile."
+  },
+  {
+   "q": "NextGenerationEU est :",
+   "choix": [
+    "une règle budgétaire",
+    "un plan de relance européen financé par un emprunt commun",
+    "une banque",
+    "un traité commercial"
+   ],
+   "bonne": 1,
+   "explication": "Lancé après la crise sanitaire de 2020."
+  },
+  {
+   "q": "Une politique structurelle européenne est par exemple :",
+   "choix": [
+    "la baisse des taux directeurs",
+    "la politique de cohésion (fonds régionaux)",
+    "un chèque énergie",
+    "le QE"
+   ],
+   "bonne": 1,
+   "explication": "Elle réduit les écarts de développement entre régions."
+  },
+  {
+   "q": "Baisser les taux directeurs vise à :",
+   "choix": [
+    "freiner le crédit",
+    "soutenir le crédit et l'activité",
+    "augmenter l'épargne",
+    "réduire la masse monétaire"
+   ],
+   "bonne": 1,
+   "explication": "Politique monétaire expansionniste."
+  },
+  {
+   "q": "Après la forte inflation de 2022, la BCE a :",
+   "choix": [
+    "baissé fortement ses taux",
+    "relevé ses taux directeurs",
+    "supprimé l'euro",
+    "gelé les salaires"
+   ],
+   "bonne": 1,
+   "explication": "Hausse rapide des taux à partir de juillet 2022."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une dette publique de 110 % du PIB, un taux d'intérêt moyen de 2,5 % et une croissance nominale de 3,5 %. Quel solde primaire stabilise la dette en % du PIB ? (formule approchée : solde primaire = dette × (i − g))",
+   "corrige": "Solde primaire nécessaire = 110 % × (2,5 % − 3,5 %) = 110 % × (−1 %) = −1,1 % du PIB. Comme la croissance dépasse le taux d'intérêt, la dette se stabilise même avec un léger déficit primaire de 1,1 % du PIB."
+  },
+  {
+   "enonce": "Même pays, mais le taux d'intérêt monte à 4,5 %. Recalcule et commente.",
+   "corrige": "Solde primaire nécessaire = 110 % × (4,5 % − 3,5 %) = +1,1 % du PIB. Il faut désormais un excédent primaire : la hausse des taux crée un effet boule de neige et oblige à un effort budgétaire de 2,2 points de PIB par rapport au cas précédent."
+  },
+  {
+   "enonce": "Explique pourquoi un pays de la zone euro frappé seul par une récession a moins d'outils qu'un pays hors zone euro.",
+   "corrige": "Il ne peut ni baisser ses taux directeurs ni déprécier sa monnaie : la politique monétaire est commune et vise la moyenne de la zone. Il ne lui reste que la politique budgétaire, encadrée par les règles européennes, et les ajustements par les salaires et la mobilité du travail, lents et coûteux. D'où les débats sur un budget européen et les transferts (NextGenerationEU)."
+  }
+ ]
+}

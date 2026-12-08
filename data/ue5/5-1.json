@@ -1,0 +1,239 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "5-1",
+ "titre": "Présenter les rôles de l'État et les niveaux de l'action publique",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Fonctions de l'État (Musgrave)",
+    "definition": "Allocation (fournir les biens collectifs, corriger les défaillances de marché), redistribution (réduire les inégalités), stabilisation (lisser la conjoncture : croissance, emploi, prix)."
+   },
+   {
+    "terme": "État gendarme / État-providence",
+    "definition": "État gendarme : fonctions régaliennes (justice, police, défense). État-providence : protection sociale et intervention économique (développé après 1945)."
+   },
+   {
+    "terme": "Niveaux de l'action publique",
+    "definition": "Collectivités territoriales (commune, département, région), État, Union européenne. En France, les administrations publiques comprennent aussi les administrations de sécurité sociale."
+   },
+   {
+    "terme": "Subsidiarité et proportionnalité",
+    "definition": "Subsidiarité : l'UE n'agit que si l'objectif est mieux atteint au niveau européen qu'au niveau national. Proportionnalité : son action ne dépasse pas ce qui est nécessaire."
+   },
+   {
+    "terme": "Budget de l'État",
+    "definition": "Acte qui prévoit et autorise les recettes et les dépenses pour une année (loi de finances). Solde budgétaire = recettes − dépenses. Le solde primaire exclut les intérêts de la dette."
+   },
+   {
+    "terme": "Déficit et dette publics",
+    "definition": "Le déficit est un flux annuel (dépenses > recettes) ; la dette est un stock accumulé. Critères européens de référence : déficit ≤ 3 % du PIB, dette ≤ 60 % du PIB."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Richard Musgrave (1959)",
+    "idee": "Trois fonctions de l'État : allocation, redistribution, stabilisation."
+   },
+   {
+    "nom": "Adam Smith",
+    "idee": "L'État se limite aux fonctions régaliennes et aux ouvrages publics que le marché ne fournit pas."
+   },
+   {
+    "nom": "John Maynard Keynes",
+    "idee": "L'État doit stabiliser l'activité en soutenant la demande."
+   }
+  ],
+  "aRetenir": [
+   "Musgrave : allocation, redistribution, stabilisation.",
+   "Déficit = flux ; dette = stock.",
+   "Repères UE : déficit 3 % du PIB, dette 60 % du PIB.",
+   "Subsidiarité : agir au niveau le plus pertinent."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Les trois fonctions de l'État selon Musgrave sont :",
+   "choix": [
+    "allocation, redistribution, stabilisation",
+    "police, justice, défense",
+    "production, consommation, épargne",
+    "budget, monnaie, change"
+   ],
+   "bonne": 0,
+   "explication": "Richard Musgrave, 1959."
+  },
+  {
+   "q": "Fournir un éclairage public relève de la fonction :",
+   "choix": [
+    "de redistribution",
+    "d'allocation",
+    "de stabilisation",
+    "monétaire"
+   ],
+   "bonne": 1,
+   "explication": "Production de biens collectifs."
+  },
+  {
+   "q": "Les minima sociaux relèvent de la fonction :",
+   "choix": [
+    "d'allocation",
+    "de redistribution",
+    "de stabilisation",
+    "régalienne"
+   ],
+   "bonne": 1,
+   "explication": "Réduction des inégalités."
+  },
+  {
+   "q": "Un plan de relance en période de crise relève de la fonction :",
+   "choix": [
+    "d'allocation",
+    "de redistribution",
+    "de stabilisation",
+    "régalienne"
+   ],
+   "bonne": 2,
+   "explication": "Lisser la conjoncture."
+  },
+  {
+   "q": "Les fonctions régaliennes sont :",
+   "choix": [
+    "éducation et santé",
+    "justice, police, défense",
+    "logement et transport",
+    "retraites"
+   ],
+   "bonne": 1,
+   "explication": "Le cœur de l'« État gendarme »."
+  },
+  {
+   "q": "Le principe de subsidiarité signifie que :",
+   "choix": [
+    "l'UE décide de tout",
+    "l'UE n'agit que si l'action est plus efficace au niveau européen",
+    "les communes décident de tout",
+    "l'État finance l'UE"
+   ],
+   "bonne": 1,
+   "explication": "Il protège les compétences nationales."
+  },
+  {
+   "q": "Le principe de proportionnalité signifie que :",
+   "choix": [
+    "l'action de l'UE ne dépasse pas ce qui est nécessaire",
+    "chaque pays paie la même chose",
+    "les impôts sont proportionnels",
+    "les votes sont proportionnels"
+   ],
+   "bonne": 0,
+   "explication": "Les moyens doivent être adaptés à l'objectif."
+  },
+  {
+   "q": "Le déficit public est :",
+   "choix": [
+    "un stock",
+    "un flux annuel",
+    "une créance",
+    "une recette"
+   ],
+   "bonne": 1,
+   "explication": "La dette est le stock accumulé."
+  },
+  {
+   "q": "La valeur de référence européenne pour le déficit public est :",
+   "choix": [
+    "1 % du PIB",
+    "3 % du PIB",
+    "60 % du PIB",
+    "10 % du PIB"
+   ],
+   "bonne": 1,
+   "explication": "Critère du traité de Maastricht."
+  },
+  {
+   "q": "La valeur de référence européenne pour la dette publique est :",
+   "choix": [
+    "3 % du PIB",
+    "30 % du PIB",
+    "60 % du PIB",
+    "100 % du PIB"
+   ],
+   "bonne": 2,
+   "explication": "La France la dépasse largement."
+  },
+  {
+   "q": "Le solde primaire est le solde budgétaire :",
+   "choix": [
+    "hors intérêts de la dette",
+    "hors dépenses militaires",
+    "en fin d'année",
+    "des collectivités"
+   ],
+   "bonne": 0,
+   "explication": "Il montre l'effort budgétaire hors charge de la dette."
+  },
+  {
+   "q": "En France, le budget de l'État est voté par :",
+   "choix": [
+    "le Conseil constitutionnel",
+    "le Parlement (loi de finances)",
+    "la Banque de France",
+    "le Président seul"
+   ],
+   "bonne": 1,
+   "explication": "Loi de finances annuelle."
+  },
+  {
+   "q": "Les administrations de sécurité sociale financent notamment :",
+   "choix": [
+    "la défense",
+    "les retraites et l'assurance maladie",
+    "les routes nationales",
+    "la police"
+   ],
+   "bonne": 1,
+   "explication": "Elles font partie des administrations publiques."
+  },
+  {
+   "q": "Recettes 300 Md€, dépenses 345 Md€ dont 50 Md€ d'intérêts. Le solde primaire est :",
+   "choix": [
+    "−45 Md€",
+    "+5 Md€",
+    "−95 Md€",
+    "+50 Md€"
+   ],
+   "bonne": 1,
+   "explication": "Dépenses hors intérêts = 295 ; 300 − 295 = +5 Md€."
+  },
+  {
+   "q": "L'État-providence se développe surtout :",
+   "choix": [
+    "au XVIIIe siècle",
+    "après 1945",
+    "après 2008",
+    "au Moyen Âge"
+   ],
+   "bonne": 1,
+   "explication": "Sécurité sociale en France en 1945."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Associe chaque mesure à une fonction de Musgrave : a) prime d'activité, b) construction d'un pont, c) baisse d'impôts temporaire pour soutenir la consommation, d) taxe sur la pollution.",
+   "corrige": "a) Redistribution. b) Allocation (bien collectif). c) Stabilisation. d) Allocation (correction d'une externalité)."
+  },
+  {
+   "enonce": "Recettes : 320 Md€ ; dépenses : 390 Md€ dont 55 Md€ d'intérêts ; PIB : 2 800 Md€. Calcule le solde budgétaire, le solde primaire et le déficit en % du PIB.",
+   "corrige": "Solde = 320 − 390 = −70 Md€. Solde primaire = 320 − (390 − 55) = −15 Md€. Déficit = 70 / 2 800 = 2,5 % du PIB."
+  },
+  {
+   "enonce": "Explique la différence entre déficit et dette avec un exemple chiffré.",
+   "corrige": "Une dette de 100 au départ et un déficit de 5 par an pendant 3 ans donnent une dette d'environ 115 (hors autres effets). Le déficit (flux) s'ajoute chaque année au stock de dette. Même si le déficit baisse, la dette augmente tant qu'il reste un déficit."
+  }
+ ]
+}

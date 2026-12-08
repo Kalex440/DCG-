@@ -1,0 +1,247 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "5-2",
+ "titre": "Caractériser des politiques économiques et leurs impacts",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Objectifs (carré magique de Kaldor)",
+    "definition": "Croissance, plein emploi, stabilité des prix, équilibre extérieur. Ces objectifs sont difficiles à atteindre ensemble."
+   },
+   {
+    "terme": "Inflation, désinflation, déflation",
+    "definition": "Inflation : hausse générale et durable des prix. Désinflation : ralentissement de l'inflation (les prix montent moins vite). Déflation : baisse générale et durable des prix."
+   },
+   {
+    "terme": "Conjoncturelle / structurelle",
+    "definition": "Conjoncturelle : court terme, réguler l'activité (budgétaire, monétaire). Structurelle : long terme, modifier le fonctionnement de l'économie (marché du travail, éducation, recherche)."
+   },
+   {
+    "terme": "Politique de demande",
+    "definition": "Agir sur la demande globale (dépense publique, baisse d'impôts des ménages, baisse des taux). Effet multiplicateur keynésien."
+   },
+   {
+    "terme": "Politique d'offre",
+    "definition": "Améliorer les conditions de production : baisse des charges et impôts des entreprises, flexibilité, déréglementation, innovation, formation."
+   },
+   {
+    "terme": "Limites de l'intervention",
+    "definition": "Effet d'éviction (la dépense publique financée par emprunt peut renchérir le crédit pour le privé), hausse de la dette, contrainte extérieure (fuite par les importations), anticipations des agents (équivalence ricardienne)."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Nicholas Kaldor",
+    "idee": "Carré magique : croissance, emploi, prix, équilibre extérieur."
+   },
+   {
+    "nom": "John Maynard Keynes",
+    "idee": "Multiplicateur : une dépense publique supplémentaire augmente le revenu national de façon plus que proportionnelle."
+   },
+   {
+    "nom": "Arthur Laffer",
+    "idee": "« Trop d'impôt tue l'impôt » : au-delà d'un certain taux, les recettes fiscales diminuent."
+   },
+   {
+    "nom": "Alban William Phillips (1958)",
+    "idee": "Relation inverse observée entre chômage et hausse des salaires (puis inflation)."
+   },
+   {
+    "nom": "Robert Barro",
+    "idee": "Équivalence ricardienne : les ménages épargnent la baisse d'impôts en anticipant les impôts futurs."
+   }
+  ],
+  "aRetenir": [
+   "Carré magique : croissance, emploi, prix, solde extérieur.",
+   "Désinflation ≠ déflation.",
+   "Demande (Keynes, multiplicateur) vs offre (Laffer, compétitivité).",
+   "Limites : éviction, dette, contrainte extérieure, anticipations."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le carré magique de Kaldor comprend :",
+   "choix": [
+    "croissance, emploi, stabilité des prix, équilibre extérieur",
+    "impôts, dépenses, dette, déficit",
+    "offre, demande, prix, quantité",
+    "travail, capital, terre, monnaie"
+   ],
+   "bonne": 0,
+   "explication": "Quatre objectifs difficiles à atteindre ensemble."
+  },
+  {
+   "q": "La désinflation est :",
+   "choix": [
+    "une baisse des prix",
+    "un ralentissement de la hausse des prix",
+    "une hausse des prix",
+    "une dévaluation"
+   ],
+   "bonne": 1,
+   "explication": "Les prix montent encore, mais moins vite."
+  },
+  {
+   "q": "La déflation est :",
+   "choix": [
+    "une baisse générale et durable des prix",
+    "une baisse de l'inflation",
+    "une hausse des taux",
+    "une baisse du PIB"
+   ],
+   "bonne": 0,
+   "explication": "Elle peut pousser les agents à reporter leurs achats."
+  },
+  {
+   "q": "Une politique conjoncturelle agit :",
+   "choix": [
+    "à long terme sur les structures",
+    "à court terme sur l'activité",
+    "uniquement sur la monnaie",
+    "sur la démographie"
+   ],
+   "bonne": 1,
+   "explication": "Budgétaire et monétaire surtout."
+  },
+  {
+   "q": "Une réforme du marché du travail est une politique :",
+   "choix": [
+    "conjoncturelle",
+    "structurelle",
+    "monétaire",
+    "de change"
+   ],
+   "bonne": 1,
+   "explication": "Elle modifie le fonctionnement durable de l'économie."
+  },
+  {
+   "q": "Une politique de relance par la demande consiste par exemple à :",
+   "choix": [
+    "baisser les charges des entreprises",
+    "augmenter la dépense publique",
+    "réduire les salaires",
+    "augmenter les taux d'intérêt"
+   ],
+   "bonne": 1,
+   "explication": "Logique keynésienne."
+  },
+  {
+   "q": "Une politique d'offre consiste par exemple à :",
+   "choix": [
+    "augmenter les allocations",
+    "baisser l'impôt sur les sociétés",
+    "augmenter la dépense publique",
+    "augmenter le SMIC"
+   ],
+   "bonne": 1,
+   "explication": "Améliorer la rentabilité et la compétitivité des entreprises."
+  },
+  {
+   "q": "Le multiplicateur keynésien signifie que :",
+   "choix": [
+    "une dépense supplémentaire augmente le revenu de façon plus que proportionnelle",
+    "les impôts se multiplient",
+    "la dette double",
+    "les prix augmentent"
+   ],
+   "bonne": 0,
+   "explication": "Chaque dépense devient un revenu dépensé à son tour."
+  },
+  {
+   "q": "La courbe de Laffer illustre l'idée que :",
+   "choix": [
+    "plus d'impôts = toujours plus de recettes",
+    "trop d'impôt tue l'impôt",
+    "l'impôt n'a pas d'effet",
+    "la dette est neutre"
+   ],
+   "bonne": 1,
+   "explication": "Au-delà d'un seuil, les recettes baissent."
+  },
+  {
+   "q": "L'effet d'éviction désigne :",
+   "choix": [
+    "l'expulsion des locataires",
+    "la baisse de l'investissement privé due au financement de la dépense publique par emprunt",
+    "la fuite des capitaux",
+    "le chômage technique"
+   ],
+   "bonne": 1,
+   "explication": "La hausse des taux réduit l'investissement privé."
+  },
+  {
+   "q": "La « fuite » d'une relance par les importations signifie que :",
+   "choix": [
+    "la relance profite en partie aux producteurs étrangers",
+    "les capitaux fuient",
+    "les exportations augmentent",
+    "la monnaie s'apprécie"
+   ],
+   "bonne": 0,
+   "explication": "Exemple : la relance française de 1981-1982."
+  },
+  {
+   "q": "L'équivalence ricardienne (Barro) affirme que :",
+   "choix": [
+    "les ménages dépensent toute baisse d'impôts",
+    "les ménages épargnent la baisse d'impôts en anticipant les hausses futures",
+    "la dette n'existe pas",
+    "l'inflation est monétaire"
+   ],
+   "bonne": 1,
+   "explication": "La relance par la dette serait alors inefficace."
+  },
+  {
+   "q": "La courbe de Phillips met en relation :",
+   "choix": [
+    "inflation et croissance",
+    "chômage et hausse des salaires (ou inflation)",
+    "dette et déficit",
+    "épargne et investissement"
+   ],
+   "bonne": 1,
+   "explication": "Relation inverse observée en 1958."
+  },
+  {
+   "q": "Une politique de rigueur vise surtout à :",
+   "choix": [
+    "augmenter la dépense publique",
+    "réduire le déficit et l'inflation",
+    "augmenter les importations",
+    "baisser les impôts sans compenser"
+   ],
+   "bonne": 1,
+   "explication": "Elle peut freiner la croissance à court terme."
+  },
+  {
+   "q": "Le policy mix désigne :",
+   "choix": [
+    "la combinaison des politiques budgétaire et monétaire",
+    "un mélange de taxes",
+    "la politique commerciale",
+    "les réformes sociales"
+   ],
+   "bonne": 0,
+   "explication": "Les deux peuvent être coordonnées ou contradictoires."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Classe en politique de demande ou d'offre : a) chèque énergie, b) baisse des impôts de production, c) hausse des investissements publics, d) crédit d'impôt recherche.",
+   "corrige": "a) Demande (soutien au pouvoir d'achat). b) Offre (baisse des coûts des entreprises). c) Demande à court terme (et offre à long terme si infrastructures). d) Offre (innovation)."
+  },
+  {
+   "enonce": "Les ménages consomment 80 % de tout revenu supplémentaire. Calcule le multiplicateur simple et l'effet d'une dépense publique de 10 Md€.",
+   "corrige": "Multiplicateur k = 1 / (1 − 0,8) = 5. Effet sur le revenu = 10 × 5 = 50 Md€ (modèle simplifié, économie fermée, sans impôts). En économie ouverte, les importations réduisent ce multiplicateur."
+  },
+  {
+   "enonce": "Les prix passent de l'indice 100 à 103 puis à 104,5. Calcule l'inflation de chaque année et qualifie l'évolution.",
+   "corrige": "Année 1 : +3 %. Année 2 : 1,5 / 103 ≈ +1,46 %. Les prix augmentent toujours mais moins vite : c'est une désinflation, pas une déflation."
+  }
+ ]
+}
