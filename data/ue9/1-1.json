@@ -1,0 +1,227 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-1",
+ "titre": "Définir la comptabilité et ses rôles",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Comptabilité",
+    "definition": "Système d'organisation de l'information financière permettant de saisir, classer, enregistrer des données chiffrées et de présenter des états (bilan, compte de résultat, annexe) reflétant une image fidèle du patrimoine, de la situation financière et du résultat."
+   },
+   {
+    "terme": "Dimensions",
+    "definition": "Instrument de preuve (en justice), outil de gestion (pilotage), base de calcul de l'impôt, source d'information pour les partenaires."
+   },
+   {
+    "terme": "Approche historique",
+    "definition": "Tablettes d'argile de Mésopotamie ; partie double décrite par Luca Pacioli (1494) ; ordonnance de Colbert (1673) ; premiers plans comptables français (1947, 1982) ; plan comptable général actuel (règlement ANC 2014-03) ; normes IFRS pour les comptes consolidés des sociétés cotées (UE, 2005)."
+   },
+   {
+    "terme": "Relations avec le droit",
+    "definition": "Droit des sociétés (comptes annuels, dividendes), droit fiscal (résultat fiscal, TVA), droit social (paie, charges sociales)."
+   },
+   {
+    "terme": "Utilisateurs",
+    "definition": "Dirigeants, associés et investisseurs, banques et prêteurs, fournisseurs, clients, salariés, État (administration fiscale), organismes sociaux."
+   }
+  ],
+  "auteurs": [
+   {
+    "nom": "Luca Pacioli (1494)",
+    "idee": "Décrit la méthode de la partie double dans un traité imprimé."
+   }
+  ],
+  "aRetenir": [
+   "La comptabilité donne une image fidèle.",
+   "Preuve, gestion, fiscalité, information.",
+   "Pacioli 1494 : partie double.",
+   "Utilisateurs internes et externes."
+  ]
+ },
+ "questions": [
+  {
+   "q": "La méthode de la partie double a été décrite par :",
+   "choix": [
+    "Colbert",
+    "Luca Pacioli",
+    "Adam Smith",
+    "Keynes"
+   ],
+   "bonne": 1,
+   "explication": "En 1494, à Venise."
+  },
+  {
+   "q": "L'ordonnance de Colbert de 1673 imposait :",
+   "choix": [
+    "l'impôt sur le revenu",
+    "la tenue de livres aux commerçants",
+    "les normes IFRS",
+    "la TVA"
+   ],
+   "bonne": 1,
+   "explication": "Premier texte français important."
+  },
+  {
+   "q": "Le plan comptable général actuel est issu du règlement :",
+   "choix": [
+    "ANC 2014-03",
+    "IFRS 16",
+    "Colbert 1673",
+    "CNIL 2018"
+   ],
+   "bonne": 0,
+   "explication": "Autorité des normes comptables."
+  },
+  {
+   "q": "Les normes IFRS s'imposent dans l'UE pour :",
+   "choix": [
+    "toutes les entreprises",
+    "les comptes consolidés des sociétés cotées",
+    "les micro-entreprises",
+    "les associations"
+   ],
+   "bonne": 1,
+   "explication": "Depuis 2005."
+  },
+  {
+   "q": "La comptabilité peut servir de preuve :",
+   "choix": [
+    "jamais",
+    "en justice, notamment entre commerçants",
+    "seulement pour l'État",
+    "seulement si elle est manuscrite"
+   ],
+   "bonne": 1,
+   "explication": "Si elle est régulièrement tenue."
+  },
+  {
+   "q": "Le banquier utilise les comptes pour :",
+   "choix": [
+    "fixer les salaires",
+    "apprécier la solvabilité avant d'accorder un crédit",
+    "calculer la TVA",
+    "recruter"
+   ],
+   "bonne": 1,
+   "explication": "Capacité de remboursement."
+  },
+  {
+   "q": "L'administration fiscale utilise la comptabilité pour :",
+   "choix": [
+    "déterminer l'impôt",
+    "choisir les fournisseurs",
+    "fixer les prix",
+    "recruter"
+   ],
+   "bonne": 0,
+   "explication": "Résultat fiscal, TVA."
+  },
+  {
+   "q": "L'image fidèle signifie que les comptes :",
+   "choix": [
+    "sont jolis",
+    "reflètent correctement le patrimoine, la situation financière et le résultat",
+    "sont toujours bénéficiaires",
+    "sont secrets"
+   ],
+   "bonne": 1,
+   "explication": "Objectif principal des comptes."
+  },
+  {
+   "q": "Le lien entre comptabilité et droit social concerne notamment :",
+   "choix": [
+    "la paie et les charges sociales",
+    "la propriété intellectuelle",
+    "le contrat de vente",
+    "les marques"
+   ],
+   "bonne": 0,
+   "explication": "Comptes 64 et 43."
+  },
+  {
+   "q": "Un utilisateur interne des comptes est :",
+   "choix": [
+    "le dirigeant",
+    "l'administration fiscale",
+    "la banque",
+    "un fournisseur"
+   ],
+   "bonne": 0,
+   "explication": "Il pilote l'entreprise."
+  },
+  {
+   "q": "Les associés s'intéressent aux comptes pour :",
+   "choix": [
+    "connaître le résultat et les dividendes possibles",
+    "calculer la TVA",
+    "payer les salaires",
+    "rien"
+   ],
+   "bonne": 0,
+   "explication": "Rentabilité de leur investissement."
+  },
+  {
+   "q": "La comptabilité est aussi un outil de gestion car :",
+   "choix": [
+    "elle est obligatoire",
+    "elle aide à piloter (coûts, marges, trésorerie)",
+    "elle est publique",
+    "elle est rédigée par l'État"
+   ],
+   "bonne": 1,
+   "explication": "Aide à la décision."
+  },
+  {
+   "q": "Les tablettes d'argile mésopotamiennes montrent que :",
+   "choix": [
+    "la comptabilité est récente",
+    "l'enregistrement des échanges est très ancien",
+    "la TVA existait",
+    "Pacioli était sumérien"
+   ],
+   "bonne": 1,
+   "explication": "Plusieurs millénaires avant notre ère."
+  },
+  {
+   "q": "Le droit des sociétés est lié à la comptabilité car :",
+   "choix": [
+    "les dividendes dépendent du bénéfice comptable",
+    "il fixe les salaires",
+    "il calcule la TVA",
+    "il n'a pas de lien"
+   ],
+   "bonne": 0,
+   "explication": "On ne distribue qu'un bénéfice distribuable."
+  },
+  {
+   "q": "Un fournisseur consulte les comptes d'un client pour :",
+   "choix": [
+    "évaluer le risque de non-paiement",
+    "calculer son propre impôt",
+    "fixer la TVA",
+    "recruter"
+   ],
+   "bonne": 0,
+   "explication": "Solvabilité du client."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Associe chaque utilisateur à son besoin : banquier, salarié, administration fiscale, associé.",
+   "corrige": "Banquier : solvabilité et capacité de remboursement. Salarié : santé de l'entreprise, sécurité de l'emploi, participation. Administration fiscale : calcul de l'impôt et de la TVA. Associé : rentabilité, dividendes, valeur de ses parts."
+  },
+  {
+   "enonce": "Explique en 3 lignes pourquoi la comptabilité est à la fois un outil juridique et un outil de gestion.",
+   "corrige": "Juridique : elle est obligatoire, sert de preuve et fonde l'impôt et la distribution des dividendes. Gestion : elle fournit au dirigeant des informations chiffrées (coûts, marges, trésorerie) pour piloter et décider."
+  },
+  {
+   "enonce": "Cite trois dates clés de l'histoire de la comptabilité et ce qu'elles représentent.",
+   "corrige": "1494 : Pacioli décrit la partie double. 1673 : ordonnance de Colbert, obligation de tenir des livres. 2014 : règlement ANC 2014-03, plan comptable général actuel (on peut aussi citer 2005, IFRS pour les groupes cotés de l'UE)."
+  }
+ ]
+}

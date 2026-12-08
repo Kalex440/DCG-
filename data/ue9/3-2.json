@@ -1,0 +1,222 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-2",
+ "titre": "Analyser les opérations d'investissement et de placement",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Charge ou immobilisation",
+    "definition": "Une immobilisation est un actif identifiable, contrôlé, dont l'entreprise attend des avantages économiques futurs et destiné à servir durablement (plus d'un exercice). Sinon, c'est une charge. Tolérance fiscale : les petits matériels de faible valeur (moins de 500 € HT) peuvent être passés en charges."
+   },
+   {
+    "terme": "Coût d'entrée",
+    "definition": "Coût d'acquisition = prix d'achat net des remises + coûts directement attribuables (transport, installation, droits de douane, honoraires). Les frais d'acquisition (droits de mutation, honoraires, commissions, frais d'actes) peuvent être inclus dans le coût ou passés en charges (option)."
+   },
+   {
+    "terme": "Comptes",
+    "definition": "20 immobilisations incorporelles (logiciels 205, fonds commercial 207), 21 corporelles (2154 matériel industriel, 2182 matériel de transport, 2183 matériel de bureau et informatique), 26-27 financières ; 404 fournisseurs d'immobilisations ; 44562 TVA sur immobilisations."
+   },
+   {
+    "terme": "Valeurs mobilières de placement (VMP)",
+    "definition": "Titres acquis pour en tirer un revenu ou une plus-value à court terme : 503 actions, 506 obligations. Revenus (dividendes, intérêts) : 764. Titres immobilisés (détenus durablement) : 26 participations, 27 autres titres."
+   },
+   {
+    "terme": "Actions, parts, obligations",
+    "definition": "Action : titre de propriété d'une part du capital d'une SA ou SAS (dividende). Part sociale : SARL. Obligation : titre de créance (intérêt)."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Immobilisation : usage durable, avantages futurs.",
+   "Coût = prix net + frais directement attribuables.",
+   "Fournisseur d'immobilisation : 404 ; TVA : 44562.",
+   "VMP : 503 / 506 ; revenus 764."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Un ordinateur de 1 200 € HT utilisé 4 ans est :",
+   "choix": [
+    "une charge",
+    "une immobilisation corporelle",
+    "une immobilisation financière",
+    "un stock"
+   ],
+   "bonne": 1,
+   "explication": "Compte 2183."
+  },
+  {
+   "q": "Une cartouche d'encre est :",
+   "choix": [
+    "une immobilisation",
+    "une charge",
+    "un titre",
+    "un capital"
+   ],
+   "bonne": 1,
+   "explication": "Consommée rapidement."
+  },
+  {
+   "q": "Les frais de transport et d'installation d'une machine :",
+   "choix": [
+    "sont toujours des charges",
+    "sont inclus dans le coût d'acquisition",
+    "sont des produits",
+    "sont ignorés"
+   ],
+   "bonne": 1,
+   "explication": "Coûts directement attribuables."
+  },
+  {
+   "q": "Le fournisseur d'une immobilisation s'enregistre au compte :",
+   "choix": [
+    "401",
+    "404",
+    "411",
+    "164"
+   ],
+   "bonne": 1,
+   "explication": "Fournisseurs d'immobilisations."
+  },
+  {
+   "q": "La TVA sur l'achat d'une machine s'enregistre au :",
+   "choix": [
+    "44566",
+    "44562",
+    "44571",
+    "44551"
+   ],
+   "bonne": 1,
+   "explication": "TVA déductible sur immobilisations."
+  },
+  {
+   "q": "Un logiciel acquis pour 3 ans est :",
+   "choix": [
+    "une immobilisation incorporelle",
+    "une charge",
+    "une immobilisation financière",
+    "un stock"
+   ],
+   "bonne": 0,
+   "explication": "Compte 205."
+  },
+  {
+   "q": "Une remise de 5 % obtenue sur une machine :",
+   "choix": [
+    "augmente le coût",
+    "diminue le coût d'acquisition",
+    "est un produit 765",
+    "est ignorée"
+   ],
+   "bonne": 1,
+   "explication": "On enregistre le prix net."
+  },
+  {
+   "q": "Des actions achetées pour être revendues rapidement sont :",
+   "choix": [
+    "des titres de participation",
+    "des VMP (503)",
+    "des immobilisations corporelles",
+    "des stocks"
+   ],
+   "bonne": 1,
+   "explication": "Placement de trésorerie."
+  },
+  {
+   "q": "Les dividendes reçus sur des VMP s'enregistrent au crédit du :",
+   "choix": [
+    "761",
+    "764",
+    "707",
+    "775"
+   ],
+   "bonne": 1,
+   "explication": "Revenus des VMP."
+  },
+  {
+   "q": "Une obligation est :",
+   "choix": [
+    "un titre de propriété",
+    "un titre de créance",
+    "une immobilisation corporelle",
+    "un capital"
+   ],
+   "bonne": 1,
+   "explication": "Elle rapporte des intérêts."
+  },
+  {
+   "q": "Les titres de participation sont détenus :",
+   "choix": [
+    "pour une revente rapide",
+    "durablement, pour exercer une influence ou un contrôle",
+    "pour la paie",
+    "pour la TVA"
+   ],
+   "bonne": 1,
+   "explication": "Compte 261."
+  },
+  {
+   "q": "Le seuil de tolérance pour passer en charges un petit matériel est d'environ :",
+   "choix": [
+    "50 € HT",
+    "500 € HT",
+    "5 000 € HT",
+    "50 000 € HT"
+   ],
+   "bonne": 1,
+   "explication": "Tolérance de l'administration fiscale."
+  },
+  {
+   "q": "Un fonds commercial acheté s'inscrit en :",
+   "choix": [
+    "207, immobilisation incorporelle",
+    "2154",
+    "607",
+    "503"
+   ],
+   "bonne": 0,
+   "explication": "Clientèle, achalandage."
+  },
+  {
+   "q": "Les droits de mutation payés lors de l'achat d'un terrain peuvent :",
+   "choix": [
+    "être inclus dans le coût ou passés en charges (option)",
+    "être ignorés",
+    "être un produit",
+    "aller en capital"
+   ],
+   "bonne": 0,
+   "explication": "Frais d'acquisition des immobilisations."
+  },
+  {
+   "q": "Une part sociale de SARL est :",
+   "choix": [
+    "une obligation",
+    "un titre de propriété d'une part du capital",
+    "un emprunt",
+    "un stock"
+   ],
+   "bonne": 1,
+   "explication": "Comme une action, pour une SARL."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Achat d'une machine : prix catalogue 20 000 € HT, remise 5 %, transport 500 € HT, installation 1 500 € HT (facturés par le fournisseur), TVA 20 %, à crédit. Calcule le coût et passe l'écriture.",
+   "corrige": "Prix net = 20 000 × 0,95 = 19 000 €. Coût d'acquisition = 19 000 + 500 + 1 500 = 21 000 €. TVA = 4 200 €. Écriture : Débit 2154 Matériel industriel 21 000 ; Débit 44562 TVA sur immobilisations 4 200 ; Crédit 404 Fournisseurs d'immobilisations 25 200."
+  },
+  {
+   "enonce": "Achat de 100 actions à 45 € pour placement, frais de courtage 90 € HT (option : frais en charges), payé par banque (TVA sur frais ignorée ici).",
+   "corrige": "Débit 503 Actions 4 500 ; Débit 627 Services bancaires 90 ; Crédit 512 Banque 4 590."
+  },
+  {
+   "enonce": "Classe en charge ou immobilisation : a) réparation courante d'un camion 800 € ; b) achat d'un camion 35 000 € ; c) logiciel de comptabilité 2 400 € utilisé 3 ans ; d) agrafeuse 15 €.",
+   "corrige": "a) Charge (entretien, 615). b) Immobilisation corporelle (2182). c) Immobilisation incorporelle (205). d) Charge (fournitures)."
+  }
+ ]
+}

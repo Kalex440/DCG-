@@ -1,0 +1,223 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "5-1",
+ "titre": "Établir les comptes annuels et cerner les enjeux de leur diffusion",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Comptes annuels",
+    "definition": "Bilan (patrimoine à la clôture : actif et passif), compte de résultat (charges et produits de l'exercice, par nature : exploitation, financier, exceptionnel), annexe (informations complémentaires). Ils forment un tout indissociable (art. L.123-12 C. com.)."
+   },
+   {
+    "terme": "Rôle",
+    "definition": "Informer les associés, les partenaires et l'État ; servir de base à l'impôt et à la distribution ; permettre l'analyse financière."
+   },
+   {
+    "terme": "Approbation et dépôt",
+    "definition": "Les comptes sont approuvés par l'assemblée des associés dans les 6 mois de la clôture. Les sociétés commerciales (SARL, SAS, SA…) les déposent au greffe du tribunal de commerce dans le mois qui suit l'approbation (2 mois par voie électronique). Les petites entreprises peuvent demander la confidentialité de certains documents selon des seuils de taille."
+   },
+   {
+    "terme": "Plaquette et liasse fiscale",
+    "definition": "Plaquette : présentation des comptes annuels par l'expert-comptable (souvent avec soldes intermédiaires de gestion). Liasse fiscale : ensemble de formulaires fiscaux (série 2050 en régime réel normal, 2033 en régime simplifié) transmis à l'administration."
+   },
+   {
+    "terme": "Tableaux de l'annexe",
+    "definition": "Tableau des immobilisations (valeurs brutes début, augmentations, diminutions, fin), des amortissements, des dépréciations et provisions."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Bilan + compte de résultat + annexe = tout indissociable.",
+   "Approbation dans les 6 mois de la clôture.",
+   "Dépôt au greffe : 1 mois après l'approbation (2 mois en ligne).",
+   "Liasse fiscale = formulaires pour l'impôt.",
+   "Annexe : tableaux des immobilisations, amortissements, provisions."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Les comptes annuels comprennent :",
+   "choix": [
+    "le bilan seul",
+    "le bilan, le compte de résultat et l'annexe",
+    "le journal et la balance",
+    "la liasse fiscale seule"
+   ],
+   "bonne": 1,
+   "explication": "Ils forment un tout indissociable."
+  },
+  {
+   "q": "Le bilan présente :",
+   "choix": [
+    "l'activité de l'année",
+    "le patrimoine à la date de clôture",
+    "les flux de trésorerie uniquement",
+    "les salaires"
+   ],
+   "bonne": 1,
+   "explication": "Photographie à une date."
+  },
+  {
+   "q": "Le compte de résultat présente :",
+   "choix": [
+    "le patrimoine",
+    "les charges et produits de l'exercice",
+    "les associés",
+    "les immobilisations"
+   ],
+   "bonne": 1,
+   "explication": "Film de l'année."
+  },
+  {
+   "q": "L'annexe sert à :",
+   "choix": [
+    "décorer",
+    "compléter et expliquer le bilan et le compte de résultat",
+    "remplacer le bilan",
+    "calculer la TVA"
+   ],
+   "bonne": 1,
+   "explication": "Méthodes, engagements, tableaux."
+  },
+  {
+   "q": "Les comptes sont approuvés par les associés dans un délai de :",
+   "choix": [
+    "1 mois",
+    "3 mois",
+    "6 mois",
+    "12 mois"
+   ],
+   "bonne": 2,
+   "explication": "À compter de la clôture."
+  },
+  {
+   "q": "Les SARL et SAS déposent leurs comptes :",
+   "choix": [
+    "à la mairie",
+    "au greffe du tribunal de commerce",
+    "à la CNIL",
+    "à la banque"
+   ],
+   "bonne": 1,
+   "explication": "Publicité légale."
+  },
+  {
+   "q": "Le délai de dépôt au greffe après approbation est de :",
+   "choix": [
+    "1 mois (2 mois par voie électronique)",
+    "6 mois",
+    "1 an",
+    "15 jours"
+   ],
+   "bonne": 0,
+   "explication": "Article L.232-22 et suivants du Code de commerce."
+  },
+  {
+   "q": "La liasse fiscale est destinée :",
+   "choix": [
+    "aux clients",
+    "à l'administration fiscale",
+    "aux salariés",
+    "au greffe uniquement"
+   ],
+   "bonne": 1,
+   "explication": "Déclaration de résultat."
+  },
+  {
+   "q": "En régime réel normal, la liasse fiscale correspond aux formulaires :",
+   "choix": [
+    "2033",
+    "2050 à 2059",
+    "3310",
+    "2042"
+   ],
+   "bonne": 1,
+   "explication": "2033 = régime simplifié."
+  },
+  {
+   "q": "La plaquette des comptes est en général préparée par :",
+   "choix": [
+    "le client",
+    "l'expert-comptable",
+    "le greffe",
+    "la banque"
+   ],
+   "bonne": 1,
+   "explication": "Présentation soignée des comptes."
+  },
+  {
+   "q": "Le tableau des immobilisations de l'annexe montre :",
+   "choix": [
+    "les salaires",
+    "les valeurs brutes début, augmentations, diminutions et fin d'exercice",
+    "les ventes par client",
+    "la TVA"
+   ],
+   "bonne": 1,
+   "explication": "Mouvements de l'exercice."
+  },
+  {
+   "q": "Le résultat financier regroupe :",
+   "choix": [
+    "les ventes",
+    "les charges et produits financiers (intérêts, escomptes, change)",
+    "les salaires",
+    "les cessions d'immobilisations"
+   ],
+   "bonne": 1,
+   "explication": "Classes 66 et 76."
+  },
+  {
+   "q": "Le résultat exceptionnel regroupe notamment :",
+   "choix": [
+    "les ventes de marchandises",
+    "les cessions d'immobilisations (675 / 775)",
+    "les salaires",
+    "les intérêts"
+   ],
+   "bonne": 1,
+   "explication": "Classes 67 et 77."
+  },
+  {
+   "q": "Une petite entreprise peut demander :",
+   "choix": [
+    "à ne pas établir de comptes",
+    "la confidentialité de certains documents déposés, sous conditions de taille",
+    "à ne pas payer d'impôt",
+    "à ne pas tenir de comptabilité"
+   ],
+   "bonne": 1,
+   "explication": "Seuils fixés par la loi."
+  },
+  {
+   "q": "Le bénéfice de l'exercice figure :",
+   "choix": [
+    "à l'actif du bilan",
+    "au passif du bilan et au compte de résultat",
+    "en annexe seulement",
+    "nulle part"
+   ],
+   "bonne": 1,
+   "explication": "Lien entre les deux documents."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Classe dans le compte de résultat (exploitation, financier, exceptionnel) : ventes 707 ; intérêts d'emprunt 661 ; prix de cession d'une machine 775 ; salaires 641 ; gain de change 766 ; dotation aux amortissements 6811.",
+   "corrige": "Exploitation : 707 (produit), 641 (charge), 6811 (charge). Financier : 661 (charge), 766 (produit). Exceptionnel : 775 (produit)."
+  },
+  {
+   "enonce": "Une SARL clôture le 31/12/N. Donne la date limite d'approbation des comptes et de dépôt au greffe (dépôt papier).",
+   "corrige": "Approbation au plus tard le 30/06/N+1 (6 mois). Dépôt au greffe dans le mois suivant l'approbation : si approbation le 30/06/N+1, au plus tard le 31/07/N+1 (2 mois, soit fin août, en cas de dépôt électronique)."
+  },
+  {
+   "enonce": "Complète le tableau des immobilisations : matériel brut au 01/01 = 40 000 € ; acquisition 12 000 € ; cession d'un matériel d'origine 8 000 €. Valeur brute au 31/12 ?",
+   "corrige": "Valeur brute fin = 40 000 + 12 000 − 8 000 = 44 000 €."
+  }
+ ]
+}

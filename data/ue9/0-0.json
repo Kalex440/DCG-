@@ -1,0 +1,222 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "0-0",
+ "titre": "Méthode de l'épreuve et ressources",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "L'épreuve",
+    "definition": "Épreuve écrite composée de dossiers : enregistrements comptables (opérations courantes, investissements, financements), travaux d'inventaire, détermination du résultat, questions sur le cadre comptable et le numérique."
+   },
+   {
+    "terme": "Présenter une écriture",
+    "definition": "Date, numéros et intitulés des comptes, montant au débit et au crédit, libellé. Le total des débits doit égaler le total des crédits."
+   },
+   {
+    "terme": "Justifier les calculs",
+    "definition": "Toujours montrer le calcul (base × taux × durée) : le correcteur note le raisonnement même si le résultat est faux."
+   },
+   {
+    "terme": "Plan de comptes",
+    "definition": "Un plan de comptes est souvent fourni en annexe : utiliser les numéros et intitulés exacts."
+   },
+   {
+    "terme": "Taux de TVA",
+    "definition": "Le sujet indique les taux. En métropole, taux normal de 20 % ; dans les départements d'outre-mer comme La Réunion, taux normal de 8,5 %."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Débit = Crédit dans chaque écriture.",
+   "Montrer tous les calculs.",
+   "Utiliser les comptes du plan fourni.",
+   "Lire l'énoncé : HT ou TTC ? date ? taux ?"
+  ]
+ },
+ "questions": [
+  {
+   "q": "Dans une écriture comptable, la somme des débits doit être :",
+   "choix": [
+    "supérieure aux crédits",
+    "égale à la somme des crédits",
+    "nulle",
+    "inférieure aux crédits"
+   ],
+   "bonne": 1,
+   "explication": "Principe de la partie double."
+  },
+  {
+   "q": "Le libellé d'une écriture sert à :",
+   "choix": [
+    "décorer",
+    "expliquer l'opération enregistrée",
+    "calculer la TVA",
+    "remplacer la pièce justificative"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : « Facture F125 – fournisseur Martin »."
+  },
+  {
+   "q": "Si le sujet donne un montant TTC, pour trouver le HT avec une TVA à 20 % :",
+   "choix": [
+    "TTC × 1,2",
+    "TTC / 1,2",
+    "TTC × 0,8",
+    "TTC − 20"
+   ],
+   "bonne": 1,
+   "explication": "HT = TTC / (1 + taux)."
+  },
+  {
+   "q": "Montrer ses calculs permet :",
+   "choix": [
+    "de perdre du temps",
+    "d'obtenir des points sur le raisonnement",
+    "d'éviter d'écrire l'écriture",
+    "rien"
+   ],
+   "bonne": 1,
+   "explication": "Les correcteurs valorisent la démarche."
+  },
+  {
+   "q": "Le taux normal de TVA en métropole est :",
+   "choix": [
+    "5,5 %",
+    "8,5 %",
+    "10 %",
+    "20 %"
+   ],
+   "bonne": 3,
+   "explication": "8,5 % à La Réunion."
+  },
+  {
+   "q": "Une pièce justificative est :",
+   "choix": [
+    "facultative",
+    "le document qui prouve l'opération (facture, relevé…)",
+    "un compte",
+    "un journal"
+   ],
+   "bonne": 1,
+   "explication": "Toute écriture s'appuie sur une pièce."
+  },
+  {
+   "q": "Un compte de classe 6 enregistre :",
+   "choix": [
+    "des produits",
+    "des charges",
+    "des immobilisations",
+    "des capitaux"
+   ],
+   "bonne": 1,
+   "explication": "Classe 7 = produits."
+  },
+  {
+   "q": "Un compte de classe 4 enregistre :",
+   "choix": [
+    "les tiers (clients, fournisseurs, État…)",
+    "les stocks",
+    "les immobilisations",
+    "les produits"
+   ],
+   "bonne": 0,
+   "explication": "Ex. : 401, 411, 445."
+  },
+  {
+   "q": "Avant d'enregistrer, il faut identifier :",
+   "choix": [
+    "la couleur de la facture",
+    "la nature de l'opération et les comptes concernés",
+    "le nom du comptable",
+    "le logiciel"
+   ],
+   "bonne": 1,
+   "explication": "Achat, vente, règlement, investissement…"
+  },
+  {
+   "q": "Pour les travaux d'inventaire, la date des écritures est en général :",
+   "choix": [
+    "la date de la facture",
+    "la date de clôture de l'exercice",
+    "le 1er janvier",
+    "au choix"
+   ],
+   "bonne": 1,
+   "explication": "Ex. : 31/12/N."
+  },
+  {
+   "q": "Une erreur fréquente est :",
+   "choix": [
+    "de vérifier l'équilibre débit/crédit",
+    "d'oublier la TVA ou de la compter deux fois",
+    "de lire l'annexe",
+    "d'utiliser le plan de comptes"
+   ],
+   "bonne": 1,
+   "explication": "Bien distinguer HT, TVA et TTC."
+  },
+  {
+   "q": "Le compte 512 est :",
+   "choix": [
+    "la caisse",
+    "la banque",
+    "les clients",
+    "les fournisseurs"
+   ],
+   "bonne": 1,
+   "explication": "530 = caisse."
+  },
+  {
+   "q": "Le compte 401 est :",
+   "choix": [
+    "clients",
+    "fournisseurs",
+    "banque",
+    "capital"
+   ],
+   "bonne": 1,
+   "explication": "411 = clients."
+  },
+  {
+   "q": "Arrondir les montants se fait :",
+   "choix": [
+    "au hasard",
+    "au centime, sauf indication contraire",
+    "à la centaine",
+    "jamais"
+   ],
+   "bonne": 1,
+   "explication": "Sauf consigne du sujet."
+  },
+  {
+   "q": "Le barème de chaque dossier sert à :",
+   "choix": [
+    "répartir son temps",
+    "choisir son stylo",
+    "éviter certains dossiers",
+    "rien"
+   ],
+   "bonne": 0,
+   "explication": "Plus de points = plus de temps."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une facture d'achat de marchandises affiche 1 800 € TTC (TVA 20 %). Calcule le HT et la TVA.",
+   "corrige": "HT = 1 800 / 1,2 = 1 500 €. TVA = 1 500 × 20 % = 300 €. Vérification : 1 500 + 300 = 1 800 €."
+  },
+  {
+   "enonce": "Même calcul pour une facture de 1 085 € TTC à La Réunion (TVA 8,5 %).",
+   "corrige": "HT = 1 085 / 1,085 = 1 000 €. TVA = 1 000 × 8,5 % = 85 €. Vérification : 1 000 + 85 = 1 085 €."
+  },
+  {
+   "enonce": "Présente l'écriture de l'achat à crédit de marchandises pour 1 500 € HT, TVA 20 %.",
+   "corrige": "Débit 607 Achats de marchandises 1 500 ; Débit 44566 TVA déductible sur ABS 300 ; Crédit 401 Fournisseurs 1 800. Libellé : facture n°… fournisseur … Total débit = total crédit = 1 800."
+  }
+ ]
+}

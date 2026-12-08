@@ -1,0 +1,222 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-2",
+ "titre": "Comprendre l'organisation comptable",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Système d'information comptable",
+    "definition": "Pièces justificatives → journal (enregistrement chronologique) → grand livre (regroupement par compte) → balance (liste des comptes avec totaux et soldes, contrôle de l'équilibre) → comptes annuels."
+   },
+   {
+    "terme": "Actif et passif",
+    "definition": "Actif : éléments du patrimoine ayant une valeur économique positive (ce que l'entreprise possède ou contrôle : immobilisations, stocks, créances, trésorerie). Passif : capitaux propres et dettes (origine des ressources)."
+   },
+   {
+    "terme": "Engagement et trésorerie",
+    "definition": "Comptabilité d'engagement : on enregistre les opérations dès que le droit ou l'obligation naît (facture), indépendamment du paiement. Comptabilité de trésorerie : seulement les encaissements et décaissements (possible pour certaines très petites entreprises)."
+   },
+   {
+    "terme": "Classes de comptes",
+    "definition": "Bilan : 1 capitaux, 2 immobilisations, 3 stocks, 4 tiers, 5 financiers. Gestion : 6 charges, 7 produits. Classe 8 : comptes spéciaux."
+   },
+   {
+    "terme": "De la balance aux comptes annuels",
+    "definition": "Les soldes des classes 1 à 5 forment le bilan ; ceux des classes 6 et 7 forment le compte de résultat. Résultat = produits − charges, qui équilibre le bilan."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Journal → grand livre → balance → comptes annuels.",
+   "Classes 1-5 = bilan ; 6-7 = résultat.",
+   "Engagement : on enregistre à la facture, pas au paiement.",
+   "Balance : total débits = total crédits."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le journal enregistre les opérations :",
+   "choix": [
+    "par compte",
+    "dans l'ordre chronologique",
+    "par client",
+    "au hasard"
+   ],
+   "bonne": 1,
+   "explication": "Livre de premier enregistrement."
+  },
+  {
+   "q": "Le grand livre regroupe les écritures :",
+   "choix": [
+    "par date",
+    "par compte",
+    "par montant",
+    "par pièce"
+   ],
+   "bonne": 1,
+   "explication": "Un compte par page."
+  },
+  {
+   "q": "La balance permet notamment de :",
+   "choix": [
+    "vérifier l'égalité des totaux débit et crédit",
+    "payer les fournisseurs",
+    "calculer la paie",
+    "créer des factures"
+   ],
+   "bonne": 0,
+   "explication": "Contrôle arithmétique."
+  },
+  {
+   "q": "Les comptes de classe 2 sont :",
+   "choix": [
+    "les stocks",
+    "les immobilisations",
+    "les tiers",
+    "les produits"
+   ],
+   "bonne": 1,
+   "explication": "Biens durables."
+  },
+  {
+   "q": "Les comptes de classe 3 sont :",
+   "choix": [
+    "les stocks et en-cours",
+    "les capitaux",
+    "les charges",
+    "les financiers"
+   ],
+   "bonne": 0,
+   "explication": "Marchandises, matières, produits."
+  },
+  {
+   "q": "Les comptes de classe 5 sont :",
+   "choix": [
+    "les tiers",
+    "les comptes financiers (banque, caisse, VMP)",
+    "les produits",
+    "les capitaux"
+   ],
+   "bonne": 1,
+   "explication": "Trésorerie."
+  },
+  {
+   "q": "Le compte de résultat est construit avec les classes :",
+   "choix": [
+    "1 et 2",
+    "3 et 4",
+    "6 et 7",
+    "5 et 6"
+   ],
+   "bonne": 2,
+   "explication": "Charges et produits."
+  },
+  {
+   "q": "Dans la comptabilité d'engagement, une vente est enregistrée :",
+   "choix": [
+    "au paiement",
+    "à la facturation (naissance de la créance)",
+    "en fin d'année",
+    "jamais"
+   ],
+   "bonne": 1,
+   "explication": "Indépendamment de l'encaissement."
+  },
+  {
+   "q": "L'actif du bilan représente :",
+   "choix": [
+    "les ressources",
+    "les emplois (ce que l'entreprise possède ou contrôle)",
+    "les charges",
+    "les produits"
+   ],
+   "bonne": 1,
+   "explication": "Immobilisations, stocks, créances, trésorerie."
+  },
+  {
+   "q": "Le passif comprend :",
+   "choix": [
+    "les immobilisations",
+    "les capitaux propres et les dettes",
+    "les stocks",
+    "les créances clients"
+   ],
+   "bonne": 1,
+   "explication": "Origine des ressources."
+  },
+  {
+   "q": "Un bénéfice apparaît au bilan :",
+   "choix": [
+    "à l'actif",
+    "au passif, dans les capitaux propres",
+    "en annexe seulement",
+    "il n'apparaît pas"
+   ],
+   "bonne": 1,
+   "explication": "Il augmente les capitaux propres."
+  },
+  {
+   "q": "Produits 500 000 €, charges 460 000 €. Le résultat est :",
+   "choix": [
+    "un bénéfice de 40 000 €",
+    "une perte de 40 000 €",
+    "960 000 €",
+    "nul"
+   ],
+   "bonne": 0,
+   "explication": "500 000 − 460 000."
+  },
+  {
+   "q": "Les créances clients figurent :",
+   "choix": [
+    "au passif",
+    "à l'actif circulant",
+    "en charges",
+    "en capitaux"
+   ],
+   "bonne": 1,
+   "explication": "Compte 411."
+  },
+  {
+   "q": "Les dettes fournisseurs figurent :",
+   "choix": [
+    "à l'actif",
+    "au passif",
+    "en produits",
+    "en immobilisations"
+   ],
+   "bonne": 1,
+   "explication": "Compte 401."
+  },
+  {
+   "q": "La classe 8 contient :",
+   "choix": [
+    "les comptes spéciaux (bilan d'ouverture, de clôture…)",
+    "les stocks",
+    "les salaires",
+    "les ventes"
+   ],
+   "bonne": 0,
+   "explication": "Ex. : 890, 891."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Classe dans le bilan (actif ou passif) ou le compte de résultat : capital 24 000 ; matériel 30 000 ; banque 12 000 ; ventes 90 000 ; achats de marchandises 55 000 ; fournisseurs 8 000 ; clients 15 000 ; loyers 10 000.",
+   "corrige": "Actif : matériel 30 000, clients 15 000, banque 12 000. Passif : capital 24 000, fournisseurs 8 000. Compte de résultat : charges = achats 55 000 + loyers 10 000 = 65 000 ; produits = ventes 90 000."
+  },
+  {
+   "enonce": "Avec les données précédentes, calcule le résultat et vérifie l'équilibre du bilan.",
+   "corrige": "Résultat = 90 000 − 65 000 = 25 000 (bénéfice). Actif = 30 000 + 15 000 + 12 000 = 57 000. Passif = capital 24 000 + résultat 25 000 + fournisseurs 8 000 = 57 000. Le bilan est équilibré : le bénéfice, inscrit dans les capitaux propres, fait le lien entre le compte de résultat et le bilan."
+  },
+  {
+   "enonce": "Décris le chemin d'une facture d'achat dans le système comptable.",
+   "corrige": "La facture (pièce justificative) est enregistrée dans le journal des achats (607, 44566 au débit, 401 au crédit) → les montants sont reportés dans les comptes du grand livre → la balance reprend les totaux et soldes de chaque compte → en fin d'exercice, les soldes alimentent le compte de résultat (607) et le bilan (401, 44566 via la TVA)."
+  }
+ ]
+}

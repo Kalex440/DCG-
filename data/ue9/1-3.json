@@ -1,0 +1,218 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-3",
+ "titre": "Reconnaître l'intérêt de la normalisation comptable",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Normalisation",
+    "definition": "Fixer des règles communes pour que les comptes soient comparables et compréhensibles. En France : l'Autorité des normes comptables (ANC) ; au niveau international : l'IASB (normes IFRS)."
+   },
+   {
+    "terme": "Sources du droit comptable",
+    "definition": "Directives européennes, Code de commerce (art. L.123-12 et suivants), règlements de l'ANC (dont le PCG, règlement 2014-03), recueil des normes comptables."
+   },
+   {
+    "terme": "Principes comptables",
+    "definition": "Image fidèle ; régularité (respect des règles) et sincérité (application de bonne foi) ; comparabilité et continuité d'exploitation ; prudence (ne pas surestimer les actifs et produits, ne pas sous-estimer les passifs et charges) ; permanence des méthodes."
+   },
+   {
+    "terme": "Autres règles fondamentales",
+    "definition": "Indépendance des exercices (rattacher charges et produits au bon exercice), coût historique (biens inscrits à leur coût d'acquisition), intangibilité du bilan d'ouverture (= bilan de clôture précédent), non-compensation (ne pas compenser actifs et passifs, charges et produits), importance relative (ne pas détailler l'insignifiant)."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "ANC en France, IASB au niveau international.",
+   "Régularité, sincérité, image fidèle (C. com. L.123-14).",
+   "Prudence : on ne compte pas les gains latents, on anticipe les pertes probables.",
+   "Coût historique, permanence, indépendance des exercices, non-compensation, intangibilité."
+  ]
+ },
+ "questions": [
+  {
+   "q": "En France, les normes comptables sont élaborées par :",
+   "choix": [
+    "la CNIL",
+    "l'Autorité des normes comptables (ANC)",
+    "l'INSEE",
+    "la Banque de France"
+   ],
+   "bonne": 1,
+   "explication": "Le PCG est un règlement ANC."
+  },
+  {
+   "q": "Les normes IFRS sont élaborées par :",
+   "choix": [
+    "l'ANC",
+    "l'IASB",
+    "le FMI",
+    "l'OCDE"
+   ],
+   "bonne": 1,
+   "explication": "International Accounting Standards Board."
+  },
+  {
+   "q": "Le principe de prudence interdit :",
+   "choix": [
+    "de constater des pertes probables",
+    "de comptabiliser des gains latents non réalisés",
+    "de faire des provisions",
+    "de calculer des amortissements"
+   ],
+   "bonne": 1,
+   "explication": "On anticipe les pertes, pas les gains."
+  },
+  {
+   "q": "Le principe du coût historique signifie que les biens sont inscrits :",
+   "choix": [
+    "à leur valeur de marché actuelle",
+    "à leur coût d'acquisition",
+    "à leur valeur future",
+    "à zéro"
+   ],
+   "bonne": 1,
+   "explication": "Sauf exceptions (réévaluation)."
+  },
+  {
+   "q": "La permanence des méthodes impose :",
+   "choix": [
+    "de changer chaque année de méthode",
+    "d'appliquer les mêmes méthodes d'un exercice à l'autre, sauf changement justifié",
+    "de ne jamais amortir",
+    "de tout publier"
+   ],
+   "bonne": 1,
+   "explication": "Pour la comparabilité."
+  },
+  {
+   "q": "L'intangibilité du bilan d'ouverture signifie que :",
+   "choix": [
+    "le bilan d'ouverture N = bilan de clôture N-1",
+    "le bilan d'ouverture peut être modifié",
+    "il n'y a pas de bilan d'ouverture",
+    "le bilan est secret"
+   ],
+   "bonne": 0,
+   "explication": "Continuité des comptes."
+  },
+  {
+   "q": "Le principe de non-compensation interdit :",
+   "choix": [
+    "d'enregistrer les ventes",
+    "de compenser une dette et une créance pour n'inscrire que le solde",
+    "de faire des écritures",
+    "de calculer la TVA"
+   ],
+   "bonne": 1,
+   "explication": "Chaque élément est présenté séparément."
+  },
+  {
+   "q": "L'indépendance des exercices impose :",
+   "choix": [
+    "de rattacher à chaque exercice les charges et produits qui le concernent",
+    "de clôturer tous les 2 ans",
+    "de mélanger les exercices",
+    "de ne rien provisionner"
+   ],
+   "bonne": 0,
+   "explication": "D'où les régularisations d'inventaire."
+  },
+  {
+   "q": "La sincérité consiste à :",
+   "choix": [
+    "appliquer les règles de bonne foi, selon la connaissance qu'on a de la réalité",
+    "mentir sur les comptes",
+    "publier les comptes",
+    "certifier les comptes"
+   ],
+   "bonne": 0,
+   "explication": "Article L.123-14 du Code de commerce."
+  },
+  {
+   "q": "La continuité d'exploitation suppose que l'entreprise :",
+   "choix": [
+    "va cesser son activité",
+    "poursuivra son activité dans un avenir prévisible",
+    "est cotée",
+    "est bénéficiaire"
+   ],
+   "bonne": 1,
+   "explication": "Sinon, on évalue en valeur liquidative."
+  },
+  {
+   "q": "L'importance relative permet :",
+   "choix": [
+    "de ne pas détailler les éléments sans impact significatif",
+    "de cacher des pertes",
+    "de ne pas publier",
+    "de supprimer l'annexe"
+   ],
+   "bonne": 0,
+   "explication": "Seuil de signification."
+  },
+  {
+   "q": "Le PCG est :",
+   "choix": [
+    "facultatif pour toutes les entreprises",
+    "le règlement comptable applicable aux comptes individuels en France",
+    "une norme internationale",
+    "un logiciel"
+   ],
+   "bonne": 1,
+   "explication": "Règlement ANC 2014-03."
+  },
+  {
+   "q": "La régularité signifie :",
+   "choix": [
+    "la conformité aux règles et procédures en vigueur",
+    "la publication régulière",
+    "les écritures quotidiennes",
+    "la certification"
+   ],
+   "bonne": 0,
+   "explication": "Respect des règles."
+  },
+  {
+   "q": "L'objectif ultime des principes comptables est :",
+   "choix": [
+    "l'image fidèle",
+    "la baisse de l'impôt",
+    "la hausse du résultat",
+    "le secret"
+   ],
+   "bonne": 0,
+   "explication": "Article L.123-14 du Code de commerce."
+  },
+  {
+   "q": "Un terrain acheté 100 000 € qui vaut 150 000 € aujourd'hui reste au bilan à :",
+   "choix": [
+    "150 000 €",
+    "100 000 €",
+    "125 000 €",
+    "0 €"
+   ],
+   "bonne": 1,
+   "explication": "Coût historique et prudence."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Pour chaque situation, cite le principe concerné : a) une entreprise ne comptabilise pas la plus-value latente sur ses actions ; b) elle change chaque année de méthode d'amortissement pour améliorer son résultat ; c) elle présente seulement le solde net entre ses créances et ses dettes envers un même partenaire.",
+   "corrige": "a) Prudence (et coût historique) : les gains latents ne sont pas comptabilisés. b) Violation de la permanence des méthodes. c) Violation de la non-compensation."
+  },
+  {
+   "enonce": "Explique pourquoi la normalisation comptable est utile aux banques.",
+   "corrige": "Grâce à des règles communes (PCG), les comptes de différentes entreprises sont établis de la même façon : la banque peut les comparer, calculer des ratios fiables et évaluer le risque de crédit."
+  },
+  {
+   "enonce": "Le 15 janvier N+1, une facture d'électricité de décembre N arrive. Quel principe impose de la rattacher à l'exercice N ?",
+   "corrige": "Le principe d'indépendance des exercices : la charge concerne décembre N, elle doit figurer dans le résultat de N (en charge à payer ou facture non parvenue lors de l'inventaire)."
+  }
+ ]
+}

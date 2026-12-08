@@ -1,0 +1,222 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "2-1",
+ "titre": "Identifier les flux et les transcrire en comptabilité",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Flux et stocks",
+    "definition": "Flux : mouvements de valeur pendant une période (achats, ventes, salaires). Stocks : situation à une date donnée (patrimoine au bilan)."
+   },
+   {
+    "terme": "Flux réels et financiers",
+    "definition": "Flux réel : biens et services (livraison de marchandises). Flux financier : monnaie ou créance (paiement, crédit)."
+   },
+   {
+    "terme": "Emplois et ressources",
+    "definition": "Toute opération a une origine (ressource) et une destination (emploi). Un achat de marchandises à crédit : emploi = marchandises, ressource = dette fournisseur."
+   },
+   {
+    "terme": "Partie double",
+    "definition": "Chaque opération est enregistrée dans au moins deux comptes : au débit (emploi) et au crédit (ressource), pour un montant total égal."
+   },
+   {
+    "terme": "Débit et crédit",
+    "definition": "Débit = colonne de gauche ; crédit = colonne de droite. Actif et charges augmentent au débit ; passif, capitaux et produits augmentent au crédit."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Flux = période ; stock = à une date.",
+   "Emploi au débit, ressource au crédit.",
+   "Actif et charges : + au débit.",
+   "Passif et produits : + au crédit."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le chiffre d'affaires de l'année est :",
+   "choix": [
+    "un stock",
+    "un flux",
+    "un actif",
+    "une dette"
+   ],
+   "bonne": 1,
+   "explication": "Il se mesure sur une période."
+  },
+  {
+   "q": "Le solde du compte bancaire au 31/12 est :",
+   "choix": [
+    "un flux",
+    "un stock",
+    "un produit",
+    "une charge"
+   ],
+   "bonne": 1,
+   "explication": "Situation à une date."
+  },
+  {
+   "q": "La livraison de marchandises est un flux :",
+   "choix": [
+    "financier",
+    "réel",
+    "fiscal",
+    "social"
+   ],
+   "bonne": 1,
+   "explication": "Bien physique."
+  },
+  {
+   "q": "Le paiement d'une facture est un flux :",
+   "choix": [
+    "réel",
+    "financier",
+    "immobilisé",
+    "de stock"
+   ],
+   "bonne": 1,
+   "explication": "Mouvement de monnaie."
+  },
+  {
+   "q": "Dans la partie double, chaque opération affecte :",
+   "choix": [
+    "un seul compte",
+    "au moins deux comptes",
+    "trois comptes exactement",
+    "aucun compte"
+   ],
+   "bonne": 1,
+   "explication": "Débit et crédit."
+  },
+  {
+   "q": "Une augmentation d'un compte de charge s'inscrit :",
+   "choix": [
+    "au débit",
+    "au crédit",
+    "nulle part",
+    "au bilan"
+   ],
+   "bonne": 0,
+   "explication": "Les charges augmentent au débit."
+  },
+  {
+   "q": "Une augmentation d'un compte de produit s'inscrit :",
+   "choix": [
+    "au débit",
+    "au crédit",
+    "au bilan",
+    "en annexe"
+   ],
+   "bonne": 1,
+   "explication": "Les produits augmentent au crédit."
+  },
+  {
+   "q": "Une augmentation de la banque (encaissement) s'inscrit :",
+   "choix": [
+    "au crédit du 512",
+    "au débit du 512",
+    "au débit du 401",
+    "au crédit du 411"
+   ],
+   "bonne": 1,
+   "explication": "La banque est un compte d'actif."
+  },
+  {
+   "q": "Une dette fournisseur qui augmente s'inscrit :",
+   "choix": [
+    "au débit du 401",
+    "au crédit du 401",
+    "au débit du 607",
+    "au crédit du 512"
+   ],
+   "bonne": 1,
+   "explication": "Passif : + au crédit."
+  },
+  {
+   "q": "Achat de marchandises payé par chèque : quel compte est crédité ?",
+   "choix": [
+    "607",
+    "512",
+    "401",
+    "707"
+   ],
+   "bonne": 1,
+   "explication": "La banque diminue (ressource)."
+  },
+  {
+   "q": "Vente de marchandises à crédit : quel compte est débité ?",
+   "choix": [
+    "707",
+    "411",
+    "512",
+    "401"
+   ],
+   "bonne": 1,
+   "explication": "Créance client (emploi)."
+  },
+  {
+   "q": "Dans l'achat de marchandises à crédit, la ressource est :",
+   "choix": [
+    "les marchandises",
+    "la dette envers le fournisseur",
+    "la banque",
+    "la vente"
+   ],
+   "bonne": 1,
+   "explication": "On obtient les biens grâce au crédit fournisseur."
+  },
+  {
+   "q": "Le capital apporté par l'exploitant est une ressource inscrite :",
+   "choix": [
+    "au débit du 101",
+    "au crédit du 101",
+    "au débit du 512",
+    "en charge"
+   ],
+   "bonne": 1,
+   "explication": "Capitaux propres : + au crédit."
+  },
+  {
+   "q": "Remboursement d'un emprunt par virement : on débite :",
+   "choix": [
+    "512",
+    "164",
+    "661",
+    "707"
+   ],
+   "bonne": 1,
+   "explication": "La dette d'emprunt diminue (débit), la banque diminue (crédit)."
+  },
+  {
+   "q": "Un compte est « débiteur » quand :",
+   "choix": [
+    "total crédit > total débit",
+    "total débit > total crédit",
+    "il est soldé",
+    "il est fermé"
+   ],
+   "bonne": 1,
+   "explication": "Solde du côté débit."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Identifie l'emploi et la ressource : a) achat d'un ordinateur payé par virement ; b) vente de marchandises au comptant (espèces) ; c) obtention d'un emprunt versé sur le compte bancaire.",
+   "corrige": "a) Emploi : ordinateur (immobilisation) ; ressource : banque. b) Emploi : caisse (encaissement) ; ressource : vente (produit). c) Emploi : banque ; ressource : emprunt (dette)."
+  },
+  {
+   "enonce": "Enregistre (sans TVA) : apport en capital de 20 000 € versé en banque par l'exploitant.",
+   "corrige": "Débit 512 Banque 20 000 ; Crédit 101 Capital 20 000."
+  },
+  {
+   "enonce": "Enregistre (sans TVA) : paiement par chèque d'une dette fournisseur de 3 000 €.",
+   "corrige": "Débit 401 Fournisseurs 3 000 ; Crédit 512 Banque 3 000. La dette diminue (débit) et la banque diminue (crédit)."
+  }
+ ]
+}

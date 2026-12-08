@@ -1,0 +1,506 @@
+{
+  "ue": "ue9",
+  "titre": "Comptabilité",
+  "drive": "https://drive.google.com/drive/folders/1xujeZOd_ZYQy0bZywusXtVLNrn1VFrtB",
+  "dcg": "https://drive.google.com/drive/folders/1ItL19bvq9yClqHwbMm4q8msY2E2OwCxp",
+  "chapitres": [
+    {
+      "id": "0-0",
+      "partie": 0,
+      "titre": "Méthode de l'épreuve et ressources",
+      "drive": [
+        {
+          "titre": "Plan-de-comptes-2026",
+          "url": "https://drive.google.com/file/d/1RbCM6if948QEyNx7H6NVOdc8iGcUTFY6/view?usp=drivesdk"
+        },
+        {
+          "titre": "DCG-UE9-Comptabilité-Annale_2024",
+          "url": "https://drive.google.com/file/d/1ku2dh48V1pKMSl0n43C5KBlHxPrf2o3v/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours Comptabilité – UE9 (fiches DCG)",
+          "url": "https://docs.google.com/document/d/1n6jlsB-C2VVpM12OliF4Az9CJ9wIuxf63mz2mrUOHhA/edit?usp=drivesdk&ouid=103710888890379609500"
+        },
+        {
+          "titre": "153 flashcards DCG  UE 9 Comptabilité",
+          "url": "https://drive.google.com/file/d/1HvCOaebnkqQGdLWEdFtLa42C28Pkvryb/view?usp=drivesdk"
+        },
+        {
+          "titre": "DCG_UE09_Comptabilite_Cahier_progression",
+          "url": "https://drive.google.com/file/d/143VNkAa6QS7YsOCuEiYUwgnlDaGNKtBb/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "1-1",
+      "partie": 1,
+      "titre": "Définir la comptabilité et ses rôles",
+      "drive": [
+        {
+          "titre": "STEP 2 - Cours 1  Histoire, définition et rôle de la comptabilité",
+          "url": "https://drive.google.com/file/d/1QwtP1XjrJzV0EYe8_Ri1Uqv1NtHD9Jfx/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - STEP 2 - Cours 1 Histoire, définition et rôle de la comptabilité",
+          "url": "https://drive.google.com/file/d/1fXsQfsMDWZUaEz0oDJO1HHe0GaPMnyPU/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "1-2",
+      "partie": 1,
+      "titre": "Positionner la profession comptable",
+      "drive": [
+        {
+          "titre": "Step 2 Cours 1. Partie 1 _ L'expert-comptable",
+          "url": "https://drive.google.com/file/d/1TNnW46d8-6AN5hMyXFNc5mazy8dC-zUW/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 3 - Les professionnels du chiffre salarié ",
+          "url": "https://drive.google.com/file/d/1-vA95jfLMxBnhOdp2RxQ6kx0rf-0LS-y/view?usp=drivesdk"
+        },
+        {
+          "titre": "Réglementation de l’expertise comptable",
+          "url": "https://drive.google.com/file/d/1dnt8jg4Skfx891ctR7LIk-V6rfJg_a26/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 4 - Le comptable public ",
+          "url": "https://drive.google.com/file/d/1I5LU0EjoTQn3ybYQQWcJTJ0DhEE9dV4z/view?usp=drivesdk"
+        },
+        {
+          "titre": "S2 Cours 1. Partie 2 _ Le commissaire aux comptes",
+          "url": "https://drive.google.com/file/d/1ucYRiNsRyYWuzBSKrGqgfwFmP9iuccIM/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 7 _ Organisations professionnelles, leurs principaux rôles et leurs liens avec les régulateurs publics",
+          "url": "https://drive.google.com/file/d/1K-d300GvOM_x2o13RtSXZ9MAiZBsU83R/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cours 1. Partie 6 _ La notion de durabilité (Métiers et Utiltés business)",
+          "url": "https://drive.google.com/file/d/1-Ap8omgXvYBzrjqrcsnTmVcD48t8JykE/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "1-3",
+      "partie": 1,
+      "titre": "Reconnaître l'intérêt de la normalisation comptable",
+      "drive": [
+        {
+          "titre": "STEP 2 - Cours 2  La normalisation et la réglementation comptables",
+          "url": "https://drive.google.com/file/d/1urfJ5CxY5sqdyRwFH8xj4DsyhU4lyKvQ/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 2 Cours 3 Les principes compptables",
+          "url": "https://drive.google.com/file/d/1pNQS59zkcCsoOfLtfcZwCqPOSm_CqVZ6/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 2 - Cours 2 La normalisation et la réglementation comptable",
+          "url": "https://drive.google.com/file/d/1e4iaczEYQzD9fRcTwFmVPFWSbVctbChC/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 2 - Cours 3 Les principes comptables",
+          "url": "https://drive.google.com/file/d/18xPKa7OgjiFz3f8mqDid04JKeTG6Z0Ed/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 2 Cas pratique - Cours 3 ",
+          "url": "https://drive.google.com/file/d/1aPLcChWbE8GgNwPJyE4bBhlKjK4yKZsm/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "partie": 2,
+      "titre": "Identifier les flux et les transcrire en comptabilité",
+      "drive": [
+        {
+          "titre": "Quiz - Step 3 - Cours 3_Le débit, crédit et le principe de l’écriture comptable",
+          "url": "https://drive.google.com/file/d/1EEFtnnkDI_na14LCdUkyXo9ewSUqDweA/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 3 - Cours 3 Le Débit _ Crédit et le principe de l-écriture comptable",
+          "url": "https://drive.google.com/file/d/1d2-g45TFqZfIe3sPWci3ymyaDxjT-S0r/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "2-2",
+      "partie": 2,
+      "titre": "Comprendre l'organisation comptable",
+      "drive": [
+        {
+          "titre": "STEP 3 - Cours 2 Le plan de comptes",
+          "url": "https://drive.google.com/file/d/1kyzFXu38DwmQhnkRsQCQ2NOgBwaM2hnc/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 3 - Cours 4_Connaître la balance, les journaux comptables et le grand livre",
+          "url": "https://drive.google.com/file/d/1tIOIQg_bfOf0Xe0MpI9GFAW24GlLwQAr/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 3 - Cours 2_Le plan de comptes",
+          "url": "https://drive.google.com/file/d/1jDwrMEPyRaLF1HIh_OUHFyDSkacdrTfg/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - STEP 3 - Cours 1_Le Compte de Résultat, le Bilan et l-Annexe",
+          "url": "https://drive.google.com/file/d/1oFBeoug7HhnScv7BpLNHfKpxCVzOSukO/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 3 - Cours 1 Le Compte de Résultat, le Bilan et l-Annexe",
+          "url": "https://drive.google.com/file/d/105QLr8Y2Vj0gu5mORRc0A3rEqByyN9yE/view?usp=drivesdk"
+        },
+        {
+          "titre": "Plan de comptes LGDC",
+          "url": "https://drive.google.com/file/d/1KPv56c0UA7aC2VhXWyFjtPybDsCkoEXb/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 3 - Cours 4 Connaître la balance, les journaux comptables et le grand livre",
+          "url": "https://drive.google.com/file/d/1Ql0lM-5aWoZaHOzu9cONzHSQKqUk8hll/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 3 Cas pratique - Cours 2 ",
+          "url": "https://drive.google.com/file/d/1c6H8co-4tC7Wvxu91ReFzQYmMRBhlu7Y/view?usp=drivesdk"
+        },
+        {
+          "titre": "Modèles bilan et CdR",
+          "url": "https://drive.google.com/file/d/1OBElqZk5XDeF4EAmmBAid7oyUdbR2bch/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 3 Cas pratique - Cours 4",
+          "url": "https://drive.google.com/file/d/14lV5BF5LLgTVSX1mWI-9Hp3mrQHPcK01/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "partie": 3,
+      "titre": "Traduire les opérations courantes avec les tiers",
+      "drive": [
+        {
+          "titre": "Quiz - Step 4 Partie 2.8 Cours 3_Les autres charges - Comptes 61, 62, 63, 65",
+          "url": "https://drive.google.com/file/d/1fR-BGSlDV8plFe6iXNFX5PD6P0KpA2di/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 4 Partie 2.8 - Cours 4_Les avois sur achats",
+          "url": "https://drive.google.com/file/d/1gfaRZmBH1pKHS-DmXdcHuG-5_pbojvd9/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4  P6 Cours 1 - Les encaissements et décaissements",
+          "url": "https://drive.google.com/file/d/1Wf5GcekWtz5Km3KxSvWszzT50ph-0NjN/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cas pratique - Step 4 Partie 4 Les frais accessoires",
+          "url": "https://drive.google.com/file/d/1CT7LkhREbaRtV2dF6LtXj9p225HakNDu/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4 P2 Cours 2 - La TVA et les achats à l’international",
+          "url": "https://drive.google.com/file/d/1B3OEAHDcrzICW1hcCywJYOKgBQwyNm0Q/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 4 - Partie 2.8 Cours 5_Les ventes _ Produits finis, Marchandises, Prestations de services",
+          "url": "https://drive.google.com/file/d/1Fi3EeAKZ0_L3W5kZscfO6fUuvuEm7B8x/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 4 - Partie 4.8 Cours 1_Les frais accessoires sur achat et sur vente",
+          "url": "https://drive.google.com/file/d/17s27Jf_-PUNlkCeY9vw-a8UCTXblcEeO/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4 P2 Cours 1 - Les achats Mat 1er, Marchandises, prestations de services ",
+          "url": "https://drive.google.com/file/d/1-kki7cGdbwzur2s7Xgk0Alrb4U_JR3RM/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4 P2 Cours 5 - Les ventes _ Produits finis, Marchandises, Prestations de services ",
+          "url": "https://drive.google.com/file/d/1Ue4iCkHLQ8LhRhtbXiV1fYmJvMq-1GP2/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4  P4 Cours 1 - Les frais accessoires sur achats et ventes",
+          "url": "https://drive.google.com/file/d/1y5--B-JkXbLxoznM15n6NleaIVCaI2JW/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4  P2 Cours 9 - Les emballages (V2)",
+          "url": "https://drive.google.com/file/d/1aOTzFvlJ48Qk12Ui45nVzxYF-YN9kivr/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4  P2 Cours 3 - Les autres charges 61, 62, 63, 65",
+          "url": "https://drive.google.com/file/d/1C09pVrEZTNCvrGEFPSxjF9CRTLFJpKRd/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 4 - Partie 6.8 Cours 1_Les décaissements et encaissements",
+          "url": "https://drive.google.com/file/d/1jKmxEbQBjluq208bYj2FyIfmrRYH55wy/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 4 - Partie 7.8 Cours 1_Les opérations en devises",
+          "url": "https://drive.google.com/file/d/1ShLsKvYj50FC0nOohhfg75WimTRM3z8M/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 4 - Partie 2.8 Cours 8_Les avoirs sur vente",
+          "url": "https://drive.google.com/file/d/1LGyqk05K58B8cYc97vm7fxQsIxAi7xcO/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4  P3 Cours 1 - Les Réductions sur achats et ventes",
+          "url": "https://drive.google.com/file/d/1O2f1KFQoZFhKxP_XHs81Jwy21_kxZQ4l/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 4 - Partie 2.8 Cours 7_Les autres produits 75, 76",
+          "url": "https://drive.google.com/file/d/1g11I7mPRrD2UPvmj_iZXMrUBjIkHevFB/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 4 - Partie 2.8 Cours 6_La TVA et les ventes à l-international",
+          "url": "https://drive.google.com/file/d/1u3N-4kNVGVXTctaBXU_rxLQeLsLVtWWZ/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP  4 P7 Cours 1 _ Les opérations en devises",
+          "url": "https://drive.google.com/file/d/1jA63QLTX2bUnYTv5N-ZjYaQjdvnpYv_8/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4  P2 Cours 6 - La TVA et les ventes à l’international",
+          "url": "https://drive.google.com/file/d/1MJKdfZLzF6NGn5nn2qyaigxfq2xL_v4m/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 4 - Partie 3.8 Cours 1_Les réductions sur achats et ventes",
+          "url": "https://drive.google.com/file/d/1lf11LAeIkHgpSIJJ_gXDJJ8XFJX8X72f/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4 P6 Cours 2 - Les avances et acomptes",
+          "url": "https://drive.google.com/file/d/1RAWQjUHuonR6M5FVEnbgZqDgjkO1h3Fl/view?usp=drivesdk"
+        },
+        {
+          "titre": "2._Cas_Pratique___Operations_Courantes_Diverses",
+          "url": "https://drive.google.com/file/d/1TkYhjW7EBbwNGvkKrCYDlpEqz9TNvg0p/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4 P2 Cours 8 - Les avoirs sur ventes",
+          "url": "https://drive.google.com/file/d/1yk0Rb7Ph2vFiRbNjAgx9teUF_am6GtFY/view?usp=drivesdk"
+        },
+        {
+          "titre": "STEP 4 P2 Cours 4 - Les avoirs sur achats",
+          "url": "https://drive.google.com/file/d/1nzRWO5YG_wjIl4SVpRu3CB-9z69JM69u/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 4 P5  Cours 1 - Les charges de personnel",
+          "url": "https://drive.google.com/file/d/1ATZV38NECF9kw5iQ4YRqX-wo4EP-HnCc/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 4 Partie 2.8 - Cours 1_Les achats Mat 1er, Marchandises, prestations de services",
+          "url": "https://drive.google.com/file/d/17Fbyqhn1XvU5GCriN11R8pTADLlER6Ci/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "3-2",
+      "partie": 3,
+      "titre": "Analyser les opérations d'investissement et de placement",
+      "drive": [
+        {
+          "titre": "Quiz - Step 5 - Partie 1.3 Cours 2_Écriture des immobilisations",
+          "url": "https://drive.google.com/file/d/1ZrdG7rIQY4awUrs3VDhigq_4Yw41xkN0/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 5 Partie 1 Cours 1 _ Qu-est-ce que les immobilisations _",
+          "url": "https://drive.google.com/file/d/1aAc6zWPBdr9U6p5q-gS6GopXF9iejHmo/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 5 - Partie 2.3 Cours 1_Les opérations sur titres",
+          "url": "https://drive.google.com/file/d/1JKj8T8BMi_SpIq_VRDr2AdU3eobEctqU/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 5 Partie 2 Cours 1 Les titres",
+          "url": "https://drive.google.com/file/d/1OlafZdfAVLgBAedNPGPRKd710yYvgJJh/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 5 Partie 1 Cours 2 _ Les écritures d-immobilisations",
+          "url": "https://drive.google.com/file/d/1NpHyGV--M5u_9MizLIg0F4kImukRgdjz/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "3-3",
+      "partie": 3,
+      "titre": "Analyser les cessions d'immobilisations et de VMP",
+      "drive": [
+        {
+          "titre": "Quiz - Step 6 - Partie 3.7 Cours 5_La cession des immobilisations _ cas spécifiques",
+          "url": "https://drive.google.com/file/d/1My70URtigrmCssj0pRoSvUsZe8UpKqWb/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 6 - Partie 3.7 Cours 4_La cession des immobilisations",
+          "url": "https://drive.google.com/file/d/1YD06O3u4TFRFUVzkaKOD9vCGCW_GTJP0/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 6 Partie 3 Cours 6 _ La cession des immobilisations financières",
+          "url": "https://drive.google.com/file/d/1FSerPC_TKmE8-HVoUU2LsTqUK3OP5z-O/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 6 Partie 3 Cours 4 _ La cession des immobilisations _ Cas Généraux",
+          "url": "https://drive.google.com/file/d/1Ml63lSl2lyJ00SVsIGwjfyLw7CAi6PIN/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz- Step 6 - Partie 3.7 Cours 6_La cession des immobilisations financières",
+          "url": "https://drive.google.com/file/d/1EPqN6SayjiX6Ku043W541_tQTGTNOS7y/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 6 Partie 3 Cours 5 _ La cession des immobilisations _ Cas Spécifiques",
+          "url": "https://drive.google.com/file/d/1-Te9FNhaYTfGW6Vki7GdFbwpxa6OBncF/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cas pratique _ Cession des immobilisations",
+          "url": "https://drive.google.com/file/d/1ce9Jq5C-B1GBmHUFjEj2F3-XtxCqqly9/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "3-4",
+      "partie": 3,
+      "titre": "Traduire certaines sources de financement",
+      "drive": [
+        {
+          "titre": "Step 5 Partie 3 Cours 1 Les financements de l-exploitant ",
+          "url": "https://drive.google.com/file/d/1vBmMDKcI-RT83uUjIoo_S-GiC26l6G5X/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 5 - Partie 3.3 Cours 1_Les financements de l-exploitant",
+          "url": "https://drive.google.com/file/d/1R6rvelKe3pN2snkmuoeWV_2C_NDx5jFL/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 5 - Partie 3.3 Cours 3_Le Crédit-bail",
+          "url": "https://drive.google.com/file/d/1ztG6XAqfrIRA_6soxHSpuiz4PulE9FJ5/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cas pratique _ L-emprunt 2 ",
+          "url": "https://drive.google.com/file/d/1jwwVeiLnXTBLxWZtU7dFH5X8bTxczHfH/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 5 Partie 3 Cours 2 - Les subventions",
+          "url": "https://drive.google.com/file/d/122KfZDcwuE1JZ07sfi9QKyJjAIY3IIEE/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 5 - Partie 3.3 Cours 5_Les effets de commerce",
+          "url": "https://drive.google.com/file/d/1evfKMA10LZn3vKwB9VoY-kmP89UOA_73/view?usp=drivesdk"
+        },
+        {
+          "titre": "S5 Partie 3 Cours 5 _ Les effets de commerce",
+          "url": "https://drive.google.com/file/d/12WKsLWjwr43o5hq68EjljT63y2IbQwp8/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 5 - Partie 3.3 Cours 4_L-emprunt",
+          "url": "https://drive.google.com/file/d/1uSY3bT3F5oNT2gXE2exfECbe5XnlWLJi/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "partie": 4,
+      "titre": "Opérer les régularisations d'inventaire",
+      "drive": [
+        {
+          "titre": "Quiz - Step 6 - Partie 1.7 Cours 1_Comprendre les principes d-inventaire des comptes",
+          "url": "https://drive.google.com/file/d/1LRRSadjEXQnXVczb0jxgBa0d0M5ni1zJ/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 6 Partie 1 Cours 1 - Comprendre les principes d-inventaire",
+          "url": "https://drive.google.com/file/d/1Jlk1vZtpD0oFmWA9fJaWZOjbQz5tc-7a/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 6 Partie 2 Cours 3 _ Les Charges à Payer ",
+          "url": "https://drive.google.com/file/d/1pOvlJ6aXaS9xRmJOkee8-MVpq2YgkoY9/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 6 Partie 5 Cours 2 _ La dépréciation des titres",
+          "url": "https://drive.google.com/file/d/1_i-Hy3Opp_yVsmmItD-mUMJfNb1PpEqL/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 6 Partie 4 Cours 1 _ L-évaluation des stocks et les écritures",
+          "url": "https://drive.google.com/file/d/1MfIZ6rnvCwLQjtx9eAF3dhjNqt_fmJ1l/view?usp=drivesdk"
+        },
+        {
+          "titre": "S6 Partie 3 Cours 2 _ Comment calculer les amortissements et les enregistrer _ ",
+          "url": "https://drive.google.com/file/d/1l4VI392cG9gKwnQZafvzHf5bqtRHhsWJ/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 6 - Partie 5.7 Cours 1_La dépréciation des créances",
+          "url": "https://drive.google.com/file/d/1OVg6GQARPu0TuzpwxYd_mN7RZ9XYRsnV/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 6 - Partie 3.7 Cours 3_Qu’est-ce que la dépréciation",
+          "url": "https://drive.google.com/file/d/1VPl4l1AjCF7ofaGLGWmFJqLJMHqnEl5a/view?usp=drivesdk"
+        },
+        {
+          "titre": "Cas d-examen 2023 - Travaux d-inventaire",
+          "url": "https://drive.google.com/file/d/1NcvimndDlDUo93f7uEIPRefeCDW4Vps4/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 6 Partie 3 Cours 3 _ La dépréciation des immobilisations",
+          "url": "https://drive.google.com/file/d/1A7hLJ53jC-OsNArNve4o5ssHZQNkP5Ii/view?usp=drivesdk"
+        },
+        {
+          "titre": "S6 Partie 5 Cours 1 _ La dépréciation des créances ",
+          "url": "https://drive.google.com/file/d/148LL0s-uNibDpjIWafCi_DGJePyL_T8Z/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 6 - Partie 4.7 Cours 2_La dépréciation des stocks",
+          "url": "https://drive.google.com/file/d/14yfzDBLOjb2tucDMW6ytcKv_I7XC1asi/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 6 - Partie 2.7 Cours 1_Les produits à recevoir (PAR)",
+          "url": "https://drive.google.com/file/d/1pffGEhWFyR-epTZmHKJD_cMon793iHk8/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 6 Partie 4 Cours 2 _ La dépréciation des stocks",
+          "url": "https://drive.google.com/file/d/1-cWfOIreZx7Qi-gTcMDYhiY5JjWcK_S2/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 6 - Partie 4.7 Cours 1_L-évaluation des stocks et les écritures",
+          "url": "https://drive.google.com/file/d/1rLD3eXxvkD5imsG15KpwFbR0JBMEcjHJ/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 6 - Partie 3.7 Cours 2_Comment calculer les amortissements et comment les enregistrer",
+          "url": "https://drive.google.com/file/d/1j97z-DZ-18lADxX7qxMBJCQvFTHasxrQ/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 6 - Partie 5.7 Cours 3_La dépréciation des titres",
+          "url": "https://drive.google.com/file/d/1xTl66E8yEKulIiXy8sDLnS8PGbQHkH_D/view?usp=drivesdk"
+        },
+        {
+          "titre": "Quiz - Step 6 - Partie 2.7 Cours 3_Charges à payer",
+          "url": "https://drive.google.com/file/d/1ymawBS1bgK2WzFgcvpVVuz8v0eeN6zj9/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "4-2",
+      "partie": 4,
+      "titre": "Déterminer le résultat, clôturer et rouvrir les comptes",
+      "drive": [
+        {
+          "titre": "Step 6 Partie 7 Cours 2 _ La clôture des comptes et l-affectation du résultat",
+          "url": "https://drive.google.com/file/d/1LqNcAWaI0UT_kR7JdQ2Pb79wED9tYzlN/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "partie": 5,
+      "titre": "Établir les comptes annuels et cerner les enjeux de leur diffusion",
+      "drive": [
+        {
+          "titre": "Cours 1bis _ La publication et la diffusion des comptes annuels",
+          "url": "https://drive.google.com/file/d/1Kr-Ixps48cjkw44BeIO9HCzVAxicR9RS/view?usp=drivesdk"
+        }
+      ]
+    },
+    {
+      "id": "6-1",
+      "partie": 6,
+      "titre": "Analyser l'impact de l'évolution technologique sur la comptabilité",
+      "drive": [
+        {
+          "titre": "Step 7 · Cours 2 - Organisation comptable numérique",
+          "url": "https://drive.google.com/file/d/1tV0MWbnZaRMfOSiFlup1Rx-HWIGgcoG4/view?usp=drivesdk"
+        },
+        {
+          "titre": "Step 7 · Cours 1 - Documents comptables numériques",
+          "url": "https://drive.google.com/file/d/1Tch2B4vbIMsQuedk9zw_XsUGZDAeMD-4/view?usp=drivesdk"
+        }
+      ]
+    }
+  ]
+}

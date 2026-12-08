@@ -1,0 +1,227 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "1-2",
+ "titre": "Positionner la profession comptable",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Expert-comptable",
+    "definition": "Professionnel libéral diplômé (DEC) inscrit à l'Ordre des experts-comptables. Il tient, révise, présente les comptes, conseille (fiscal, social, gestion). Il a le monopole de la tenue de comptabilité pour autrui."
+   },
+   {
+    "terme": "Commissaire aux comptes (CAC)",
+    "definition": "Auditeur légal indépendant qui certifie que les comptes sont réguliers, sincères et donnent une image fidèle. Nommé pour 6 exercices dans les entités qui y sont obligées. Il ne peut pas tenir la comptabilité de la société qu'il contrôle."
+   },
+   {
+    "terme": "Professionnel du chiffre salarié",
+    "definition": "Comptable, chef comptable, contrôleur de gestion, directeur financier employé par une entreprise."
+   },
+   {
+    "terme": "Comptable public",
+    "definition": "Agent de l'État ou des collectivités qui manie les fonds publics ; principe de séparation entre ordonnateur (décide la dépense) et comptable (paie)."
+   },
+   {
+    "terme": "Instances",
+    "definition": "Ordre des experts-comptables (OEC), Compagnie nationale des commissaires aux comptes (CNCC), Haute Autorité de l'audit (H2A, qui a remplacé le H3C en 2024) : supervision des commissaires aux comptes."
+   },
+   {
+    "terme": "Responsabilités et déontologie",
+    "definition": "Responsabilité civile (réparer les fautes), pénale (ex. CAC qui ne révèle pas des faits délictueux), disciplinaire. Principes : indépendance, compétence, secret professionnel, intégrité."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Expert-comptable : tient et présente ; monopole pour autrui.",
+   "CAC : certifie les comptes, mandat de 6 exercices.",
+   "Un CAC ne tient pas la comptabilité qu'il contrôle.",
+   "OEC, CNCC, H2A.",
+   "Indépendance et secret professionnel."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le commissaire aux comptes :",
+   "choix": [
+    "tient la comptabilité",
+    "certifie les comptes",
+    "calcule l'impôt pour l'État",
+    "est un salarié de l'entreprise contrôlée"
+   ],
+   "bonne": 1,
+   "explication": "Audit légal."
+  },
+  {
+   "q": "Le mandat d'un commissaire aux comptes dure :",
+   "choix": [
+    "1 exercice",
+    "3 exercices",
+    "6 exercices",
+    "à vie"
+   ],
+   "bonne": 2,
+   "explication": "Renouvelable."
+  },
+  {
+   "q": "L'expert-comptable a le monopole :",
+   "choix": [
+    "de la certification",
+    "de la tenue de comptabilité pour autrui",
+    "de la paie publique",
+    "du conseil juridique"
+   ],
+   "bonne": 1,
+   "explication": "Exercice illégal sinon."
+  },
+  {
+   "q": "Le diplôme qui permet de devenir expert-comptable est :",
+   "choix": [
+    "le DCG",
+    "le DSCG",
+    "le DEC",
+    "le BTS"
+   ],
+   "bonne": 2,
+   "explication": "Diplôme d'expertise comptable, après DCG et DSCG."
+  },
+  {
+   "q": "Un CAC peut-il tenir la comptabilité de la société qu'il certifie ?",
+   "choix": [
+    "oui",
+    "non, pour préserver son indépendance",
+    "seulement si elle est petite",
+    "seulement la première année"
+   ],
+   "bonne": 1,
+   "explication": "Incompatibilité."
+  },
+  {
+   "q": "La CNCC regroupe :",
+   "choix": [
+    "les experts-comptables",
+    "les commissaires aux comptes",
+    "les comptables publics",
+    "les notaires"
+   ],
+   "bonne": 1,
+   "explication": "Compagnie nationale des commissaires aux comptes."
+  },
+  {
+   "q": "La Haute Autorité de l'audit (H2A) :",
+   "choix": [
+    "supervise les commissaires aux comptes",
+    "fixe la TVA",
+    "tient les comptes de l'État",
+    "délivre le DCG"
+   ],
+   "bonne": 0,
+   "explication": "Elle a remplacé le H3C en 2024."
+  },
+  {
+   "q": "Le principe de séparation ordonnateur / comptable concerne :",
+   "choix": [
+    "les sociétés cotées",
+    "le secteur public",
+    "les associations",
+    "les micro-entreprises"
+   ],
+   "bonne": 1,
+   "explication": "L'ordonnateur décide, le comptable paie."
+  },
+  {
+   "q": "Le secret professionnel interdit au comptable :",
+   "choix": [
+    "de conseiller",
+    "de divulguer les informations confidentielles de ses clients",
+    "de facturer",
+    "de signer"
+   ],
+   "bonne": 1,
+   "explication": "Sauf exceptions légales."
+  },
+  {
+   "q": "Un chef comptable employé par une entreprise est :",
+   "choix": [
+    "un expert-comptable libéral",
+    "un professionnel du chiffre salarié",
+    "un commissaire aux comptes",
+    "un comptable public"
+   ],
+   "bonne": 1,
+   "explication": "Il n'a pas besoin d'être inscrit à l'Ordre."
+  },
+  {
+   "q": "Le CAC qui découvre des faits délictueux doit :",
+   "choix": [
+    "les ignorer",
+    "les révéler au procureur de la République",
+    "les publier",
+    "démissionner sans rien dire"
+   ],
+   "bonne": 1,
+   "explication": "Obligation de révélation."
+  },
+  {
+   "q": "L'indépendance est essentielle surtout pour :",
+   "choix": [
+    "le commissaire aux comptes",
+    "le fournisseur",
+    "le client",
+    "le banquier"
+   ],
+   "bonne": 0,
+   "explication": "Il certifie pour les tiers."
+  },
+  {
+   "q": "L'Ordre des experts-comptables :",
+   "choix": [
+    "représente et réglemente la profession",
+    "certifie les comptes",
+    "fixe les impôts",
+    "gère les banques"
+   ],
+   "bonne": 0,
+   "explication": "Inscription obligatoire pour exercer."
+  },
+  {
+   "q": "La responsabilité civile du professionnel comptable vise à :",
+   "choix": [
+    "le punir",
+    "réparer le préjudice causé par sa faute",
+    "retirer son diplôme",
+    "fixer ses honoraires"
+   ],
+   "bonne": 1,
+   "explication": "Il est assuré obligatoirement."
+  },
+  {
+   "q": "Le comptable public :",
+   "choix": [
+    "manie les fonds publics",
+    "certifie les sociétés",
+    "est toujours libéral",
+    "tient la comptabilité des particuliers"
+   ],
+   "bonne": 0,
+   "explication": "Agent de la DGFiP ou des collectivités."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une SAS est tenue d'avoir un commissaire aux comptes. Le gérant propose que son expert-comptable, qui tient déjà les comptes, soit aussi nommé CAC. Est-ce possible ?",
+   "corrige": "Non : le commissaire aux comptes doit être indépendant ; il ne peut pas certifier des comptes qu'il a lui-même tenus ou établis. Il faut deux professionnels distincts : l'expert-comptable pour la tenue, un CAC indépendant pour la certification."
+  },
+  {
+   "enonce": "Distingue les missions de l'expert-comptable et du commissaire aux comptes.",
+   "corrige": "Expert-comptable : choisi librement, il tient, révise et présente les comptes, conseille le dirigeant (fiscal, social, gestion). Commissaire aux comptes : mission légale d'audit, il vérifie et certifie la régularité, la sincérité et l'image fidèle des comptes, au profit des associés et des tiers."
+  },
+  {
+   "enonce": "Cite trois principes déontologiques du professionnel comptable avec un exemple.",
+   "corrige": "Indépendance (ne pas avoir d'intérêt dans l'entreprise contrôlée), secret professionnel (ne pas révéler le chiffre d'affaires d'un client à un concurrent), compétence (se former aux évolutions comme la facture électronique), intégrité (refuser de maquiller des comptes)."
+  }
+ ]
+}

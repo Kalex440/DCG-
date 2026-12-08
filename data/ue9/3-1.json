@@ -1,0 +1,235 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-1",
+ "titre": "Traduire les opérations courantes avec les tiers",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Pièces justificatives",
+    "definition": "Factures, avoirs, relevés bancaires, bulletins de paie : base de toute écriture, conservées 10 ans."
+   },
+   {
+    "terme": "TVA",
+    "definition": "Impôt sur la consommation collecté par l'entreprise. TVA collectée sur les ventes (44571), TVA déductible sur les achats (44566 biens et services, 44562 immobilisations). TVA à décaisser = collectée − déductible (44551) ; crédit de TVA si négatif (44567). Taux normal 20 % en métropole, 8,5 % à La Réunion."
+   },
+   {
+    "terme": "Achats et ventes",
+    "definition": "Achats : 601 matières premières, 607 marchandises, 604 prestations ; ventes : 701 produits finis, 706 prestations, 707 marchandises. Fournisseurs 401, clients 411."
+   },
+   {
+    "terme": "Réductions",
+    "definition": "Commerciales (rabais, remise, ristourne) : sur facture, on enregistre le net ; hors facture (avoir), comptes 609 (obtenues) et 709 (accordées). Financière (escompte) : 765 escompte obtenu, 665 escompte accordé. La TVA se calcule sur le net financier."
+   },
+   {
+    "terme": "Frais accessoires, avances, emballages",
+    "definition": "Port sur achats : inclus au coût ou compte 6241 ; port facturé aux clients : 7085. Avances et acomptes versés : 4091 ; reçus : 4191. Emballages consignés : 4096 (fournisseurs, à rendre) et 4196 (clients)."
+   },
+   {
+    "terme": "Devises",
+    "definition": "On enregistre au cours du jour de l'opération ; au règlement, l'écart donne une perte de change (666) ou un gain de change (766)."
+   },
+   {
+    "terme": "Personnel",
+    "definition": "641 salaires bruts, 645 cotisations patronales ; dettes : 421 personnel (net à payer), 431 Sécurité sociale, 437 autres organismes, 4421 prélèvement à la source."
+   },
+   {
+    "terme": "Lettrage et rapprochement",
+    "definition": "Lettrage : associer factures et règlements d'un compte de tiers. Rapprochement bancaire : comparer le compte 512 et le relevé, enregistrer en comptabilité les opérations non encore saisies (frais, virements reçus)."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "TVA à décaisser = collectée − déductible.",
+   "Escompte : 665 (accordé) / 765 (obtenu) ; TVA sur le net financier.",
+   "Avoir : 609 / 709.",
+   "Devises : 666 perte, 766 gain.",
+   "Salaire : brut 641 = cotisations salariales + PAS + net."
+  ]
+ },
+ "questions": [
+  {
+   "q": "La TVA collectée sur les ventes s'enregistre au :",
+   "choix": [
+    "débit 44566",
+    "crédit 44571",
+    "débit 44571",
+    "crédit 44566"
+   ],
+   "bonne": 1,
+   "explication": "C'est une dette envers l'État."
+  },
+  {
+   "q": "TVA collectée 9 000 €, TVA déductible 5 400 €. La TVA à décaisser est :",
+   "choix": [
+    "14 400 €",
+    "3 600 €",
+    "5 400 €",
+    "9 000 €"
+   ],
+   "bonne": 1,
+   "explication": "9 000 − 5 400."
+  },
+  {
+   "q": "Une remise accordée sur facture :",
+   "choix": [
+    "s'enregistre au 709",
+    "n'apparaît pas : on enregistre la vente au net",
+    "s'enregistre au 665",
+    "s'enregistre au 765"
+   ],
+   "bonne": 1,
+   "explication": "Les réductions commerciales sur facture sont déduites directement."
+  },
+  {
+   "q": "Un avoir reçu du fournisseur pour un rabais s'enregistre au crédit du :",
+   "choix": [
+    "607",
+    "609",
+    "709",
+    "765"
+   ],
+   "bonne": 1,
+   "explication": "RRR obtenus sur achats."
+  },
+  {
+   "q": "L'escompte accordé à un client est une charge :",
+   "choix": [
+    "665",
+    "765",
+    "609",
+    "709"
+   ],
+   "bonne": 0,
+   "explication": "Charge financière."
+  },
+  {
+   "q": "La TVA d'une facture avec escompte se calcule sur :",
+   "choix": [
+    "le prix brut",
+    "le net commercial",
+    "le net financier",
+    "le TTC"
+   ],
+   "bonne": 2,
+   "explication": "Après toutes les réductions."
+  },
+  {
+   "q": "Un acompte versé à un fournisseur s'enregistre au débit du :",
+   "choix": [
+    "4091",
+    "4191",
+    "401",
+    "607"
+   ],
+   "bonne": 0,
+   "explication": "Fournisseurs – avances et acomptes versés."
+  },
+  {
+   "q": "Les frais de port facturés au client s'enregistrent au crédit du :",
+   "choix": [
+    "6241",
+    "7085",
+    "707",
+    "665"
+   ],
+   "bonne": 1,
+   "explication": "Ports et frais accessoires facturés."
+  },
+  {
+   "q": "Un achat en dollars payé plus cher en euros que prévu entraîne :",
+   "choix": [
+    "un gain de change (766)",
+    "une perte de change (666)",
+    "aucune écriture",
+    "un escompte"
+   ],
+   "bonne": 1,
+   "explication": "Écart défavorable."
+  },
+  {
+   "q": "Le salaire brut s'enregistre au débit du :",
+   "choix": [
+    "421",
+    "641",
+    "645",
+    "431"
+   ],
+   "bonne": 1,
+   "explication": "Rémunérations du personnel."
+  },
+  {
+   "q": "Les cotisations patronales s'enregistrent au débit du :",
+   "choix": [
+    "641",
+    "645",
+    "431",
+    "421"
+   ],
+   "bonne": 1,
+   "explication": "Charges de sécurité sociale."
+  },
+  {
+   "q": "Le net à payer au salarié s'enregistre au crédit du :",
+   "choix": [
+    "421",
+    "641",
+    "645",
+    "512"
+   ],
+   "bonne": 0,
+   "explication": "Personnel – rémunérations dues."
+  },
+  {
+   "q": "Le lettrage consiste à :",
+   "choix": [
+    "écrire les libellés",
+    "rapprocher factures et règlements d'un compte de tiers",
+    "calculer la TVA",
+    "imprimer le journal"
+   ],
+   "bonne": 1,
+   "explication": "On identifie ce qui reste dû."
+  },
+  {
+   "q": "Lors du rapprochement bancaire, des frais bancaires figurant sur le relevé mais pas en comptabilité :",
+   "choix": [
+    "sont ignorés",
+    "doivent être enregistrés en comptabilité (627 / 512)",
+    "sont réclamés à la banque",
+    "sont mis en 411"
+   ],
+   "bonne": 1,
+   "explication": "La comptabilité doit être complétée."
+  },
+  {
+   "q": "Le taux normal de TVA à La Réunion est :",
+   "choix": [
+    "20 %",
+    "10 %",
+    "8,5 %",
+    "2,1 %"
+   ],
+   "bonne": 2,
+   "explication": "Taux particulier des DOM (hors Guyane et Mayotte)."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Vente de marchandises : prix brut 5 000 €, remise 10 %, escompte 2 % pour règlement immédiat par virement, TVA 20 %. Calcule la facture et passe l'écriture.",
+   "corrige": "Net commercial = 5 000 − 10 % = 4 500 €. Escompte = 4 500 × 2 % = 90 €. Net financier = 4 410 €. TVA = 4 410 × 20 % = 882 €. TTC = 5 292 €. Écriture : Débit 512 Banque 5 292 ; Débit 665 Escomptes accordés 90 ; Crédit 707 Ventes de marchandises 4 500 ; Crédit 44571 TVA collectée 882. Total débit = total crédit = 5 382 €."
+  },
+  {
+   "enonce": "Salaire du mois : brut 3 000 €, cotisations salariales 660 €, prélèvement à la source 150 €, cotisations patronales 1 200 €. Passe les écritures.",
+   "corrige": "Net à payer = 3 000 − 660 − 150 = 2 190 €. Débit 641 3 000 ; Crédit 431 (et 437) 660 ; Crédit 4421 150 ; Crédit 421 2 190. Puis Débit 645 1 200 ; Crédit 431 1 200. Au paiement : Débit 421 2 190 ; Crédit 512 2 190."
+  },
+  {
+   "enonce": "Achat de marchandises de 10 000 USD au cours de 0,92 €/USD (enregistrées 9 200 €), réglé au cours de 0,95 €/USD. Passe l'écriture de règlement.",
+   "corrige": "Montant payé = 10 000 × 0,95 = 9 500 €. Perte de change = 9 500 − 9 200 = 300 €. Débit 401 9 200 ; Débit 666 Pertes de change 300 ; Crédit 512 9 500."
+  }
+ ]
+}

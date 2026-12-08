@@ -1,0 +1,227 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "6-1",
+ "titre": "Analyser l'impact de l'évolution technologique sur la comptabilité",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Conservation des documents",
+    "definition": "Livres et pièces comptables : 10 ans (art. L.123-22 C. com.). Délai fiscal de reprise : 6 ans pour les documents (art. L.102 B LPF). Les factures papier peuvent être numérisées et conservées sous forme électronique si la copie est fidèle et intègre."
+   },
+   {
+    "terme": "Facture et signature électroniques",
+    "definition": "La facture électronique doit garantir l'authenticité de l'origine, l'intégrité du contenu et la lisibilité. Généralisation entre entreprises : réception obligatoire depuis le 1er septembre 2026 ; émission obligatoire pour les grandes entreprises et ETI à la même date, pour les PME et micro-entreprises au 1er septembre 2027. La signature électronique sécurise les échanges."
+   },
+   {
+    "terme": "Fichiers obligatoires",
+    "definition": "FEC (fichier des écritures comptables) à remettre à l'administration en cas de contrôle fiscal ; DSN mensuelle ; liasse fiscale et déclarations de TVA transmises par voie électronique."
+   },
+   {
+    "terme": "Logiciel ou module comptable de PGI",
+    "definition": "Saisir (ou importer automatiquement), corriger tant que l'écriture n'est pas validée, valider (l'écriture devient définitive : correction uniquement par contre-passation), clôturer la période et l'exercice. Authentification et traçabilité des données."
+   },
+   {
+    "terme": "Impacts sur l'organisation",
+    "definition": "Automatisation de la saisie (lecture de factures, flux bancaires), comptabilité en temps réel, contrôles automatisés ; le rôle du comptable évolue vers l'analyse, le contrôle et le conseil. Risques : dépendance aux outils, cybersécurité, erreurs d'automatisation."
+   },
+   {
+    "terme": "Sauvegarde et confidentialité",
+    "definition": "Sauvegardes régulières et archivage sur supports fiables ; données de paie et clients = données personnelles soumises au RGPD (accès restreints)."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Conservation : 10 ans (commercial), 6 ans (fiscal).",
+   "FEC remis en cas de contrôle fiscal.",
+   "Écriture validée = définitive, correction par contre-passation.",
+   "Facture électronique : réception 2026, émission PME 2027.",
+   "Le comptable devient analyste et conseiller."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Les pièces comptables doivent être conservées :",
+   "choix": [
+    "3 ans",
+    "6 ans",
+    "10 ans",
+    "30 ans"
+   ],
+   "bonne": 2,
+   "explication": "Article L.123-22 du Code de commerce."
+  },
+  {
+   "q": "Le délai fiscal général de conservation des documents est de :",
+   "choix": [
+    "3 ans",
+    "6 ans",
+    "10 ans",
+    "1 an"
+   ],
+   "bonne": 1,
+   "explication": "Article L.102 B du LPF."
+  },
+  {
+   "q": "Le FEC est :",
+   "choix": [
+    "une facture électronique",
+    "le fichier des écritures comptables remis en cas de contrôle fiscal",
+    "une déclaration sociale",
+    "un logiciel"
+   ],
+   "bonne": 1,
+   "explication": "Format normalisé."
+  },
+  {
+   "q": "La DSN est :",
+   "choix": [
+    "une déclaration sociale nominative mensuelle",
+    "une liasse fiscale",
+    "un journal comptable",
+    "une facture"
+   ],
+   "bonne": 0,
+   "explication": "Issue de la paie."
+  },
+  {
+   "q": "Une écriture validée dans un logiciel comptable :",
+   "choix": [
+    "peut être modifiée librement",
+    "ne peut plus être modifiée : on la corrige par contre-passation",
+    "est supprimée",
+    "est imprimée seulement"
+   ],
+   "bonne": 1,
+   "explication": "Principe d'irréversibilité."
+  },
+  {
+   "q": "Une facture papier peut être conservée sous forme numérisée :",
+   "choix": [
+    "jamais",
+    "si la copie est fidèle et intègre",
+    "seulement si elle date de moins d'un an",
+    "seulement pour les ventes"
+   ],
+   "bonne": 1,
+   "explication": "Selon les conditions réglementaires."
+  },
+  {
+   "q": "L'obligation de pouvoir recevoir des factures électroniques s'applique à toutes les entreprises depuis :",
+   "choix": [
+    "le 1er janvier 2024",
+    "le 1er septembre 2026",
+    "le 1er septembre 2027",
+    "le 1er janvier 2030"
+   ],
+   "bonne": 1,
+   "explication": "Émission pour les PME en 2027."
+  },
+  {
+   "q": "Les déclarations de TVA sont transmises :",
+   "choix": [
+    "par courrier",
+    "par voie électronique",
+    "oralement",
+    "par le greffe"
+   ],
+   "bonne": 1,
+   "explication": "Télédéclaration obligatoire."
+  },
+  {
+   "q": "L'automatisation de la saisie comptable permet :",
+   "choix": [
+    "de supprimer tout contrôle",
+    "de gagner du temps sur les tâches répétitives",
+    "de ne plus conserver les pièces",
+    "de ne plus clôturer"
+   ],
+   "bonne": 1,
+   "explication": "Le contrôle reste nécessaire."
+  },
+  {
+   "q": "Avec la digitalisation, le métier de comptable évolue vers :",
+   "choix": [
+    "plus de saisie manuelle",
+    "l'analyse, le contrôle et le conseil",
+    "la disparition totale",
+    "le droit pénal"
+   ],
+   "bonne": 1,
+   "explication": "Plus de valeur ajoutée."
+  },
+  {
+   "q": "Les bulletins de paie contiennent :",
+   "choix": [
+    "des données personnelles protégées par le RGPD",
+    "des données publiques",
+    "aucune donnée sensible",
+    "des données fiscales uniquement"
+   ],
+   "bonne": 0,
+   "explication": "Accès restreint."
+  },
+  {
+   "q": "La clôture d'une période dans le logiciel :",
+   "choix": [
+    "empêche de nouvelles écritures sur cette période",
+    "efface la période",
+    "double les écritures",
+    "n'a aucun effet"
+   ],
+   "bonne": 0,
+   "explication": "Sécurité des comptes."
+  },
+  {
+   "q": "Un risque de la comptabilité numérique est :",
+   "choix": [
+    "la cyberattaque et la perte de données",
+    "l'excès de papier",
+    "l'absence de logiciel",
+    "la lenteur"
+   ],
+   "bonne": 0,
+   "explication": "D'où les sauvegardes."
+  },
+  {
+   "q": "La liasse fiscale est transmise :",
+   "choix": [
+    "par voie électronique (EDI)",
+    "uniquement sur papier",
+    "au greffe uniquement",
+    "à la banque"
+   ],
+   "bonne": 0,
+   "explication": "Procédure EDI-TDFC."
+  },
+  {
+   "q": "Un module comptable de PGI a pour avantage :",
+   "choix": [
+    "des écritures générées automatiquement depuis les autres modules (ventes, achats, paie)",
+    "une ressaisie de toutes les factures",
+    "l'absence de contrôle",
+    "la suppression des journaux"
+   ],
+   "bonne": 0,
+   "explication": "Intégration des données."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Une PME stocke ses factures papier dans un carton et veut s'en débarrasser après 3 ans. Que lui conseilles-tu ?",
+   "corrige": "Les pièces comptables doivent être conservées 10 ans (Code de commerce), et au moins 6 ans pour l'administration fiscale. Elle peut les numériser selon une procédure garantissant une copie fidèle et intègre, puis archiver les fichiers de façon sécurisée (sauvegardes, accès restreint), au lieu de garder le papier."
+  },
+  {
+   "enonce": "Un comptable a validé par erreur une facture d'achat de 1 200 € TTC (1 000 € HT, TVA 20 %) en double. Comment corriger ?",
+   "corrige": "L'écriture validée ne peut pas être supprimée. On passe une écriture de contre-passation (inverse) : Débit 401 1 200 ; Crédit 607 1 000 ; Crédit 44566 200, avec un libellé expliquant la correction (annulation du doublon)."
+  },
+  {
+   "enonce": "Donne deux avantages et deux risques de l'automatisation de la comptabilité pour un cabinet.",
+   "corrige": "Avantages : gain de temps sur la saisie (lecture automatique des factures, flux bancaires), information en temps réel pour le conseil. Risques : erreurs d'automatisation non détectées si on ne contrôle plus, cybersécurité et confidentialité des données des clients, dépendance aux éditeurs."
+  }
+ ]
+}

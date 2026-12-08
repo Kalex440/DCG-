@@ -1,0 +1,227 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "4-2",
+ "titre": "Déterminer le résultat, clôturer et rouvrir les comptes",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Détermination du résultat",
+    "definition": "Après les écritures d'inventaire, on solde les comptes de charges (classe 6) et de produits (classe 7). Résultat = produits − charges : bénéfice (120, au crédit) ou perte (129, au débit)."
+   },
+   {
+    "terme": "Écritures de regroupement et de reclassement",
+    "definition": "Regroupement des comptes de charges et de produits pour faire apparaître le résultat ; reclassements éventuels (ex. créances douteuses, comptes mal imputés)."
+   },
+   {
+    "terme": "Clôture",
+    "definition": "Les comptes de bilan (classes 1 à 5) sont soldés par le compte 891 « bilan de clôture ». Le journal est clôturé : plus aucune écriture ne peut être ajoutée à l'exercice."
+   },
+   {
+    "terme": "Réouverture",
+    "definition": "Au début de N+1, les comptes de bilan sont rouverts par le compte 890 « bilan d'ouverture », avec les mêmes soldes (intangibilité du bilan d'ouverture)."
+   },
+   {
+    "terme": "Contre-passation",
+    "definition": "Au début de N+1, on contre-passe (inverse) les écritures de régularisation (CCA, PCA, charges à payer, produits à recevoir) pour que les charges et produits soient correctement rattachés à N+1."
+   },
+   {
+    "terme": "Affectation du résultat",
+    "definition": "Décidée par l'assemblée des associés : réserves (106, dont la réserve légale), dividendes (457), report à nouveau (110 / 119)."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Résultat = classe 7 − classe 6.",
+   "120 bénéfice (crédit) ; 129 perte (débit).",
+   "Clôture : 891 ; réouverture : 890.",
+   "Contre-passer les régularisations au 1er jour de N+1.",
+   "Affectation : réserves, dividendes, report à nouveau."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Le résultat est égal à :",
+   "choix": [
+    "charges − produits",
+    "produits − charges",
+    "actif − passif",
+    "TVA collectée − déductible"
+   ],
+   "bonne": 1,
+   "explication": "Positif = bénéfice."
+  },
+  {
+   "q": "Produits 410 000 €, charges 380 000 €. Le résultat est :",
+   "choix": [
+    "une perte de 30 000 €",
+    "un bénéfice de 30 000 €",
+    "790 000 €",
+    "nul"
+   ],
+   "bonne": 1,
+   "explication": "410 000 − 380 000."
+  },
+  {
+   "q": "Un bénéfice s'inscrit au :",
+   "choix": [
+    "crédit du 120",
+    "débit du 120",
+    "débit du 129",
+    "crédit du 129"
+   ],
+   "bonne": 0,
+   "explication": "Il augmente les capitaux propres."
+  },
+  {
+   "q": "Une perte s'inscrit au :",
+   "choix": [
+    "crédit du 120",
+    "débit du 129",
+    "crédit du 129",
+    "débit du 120"
+   ],
+   "bonne": 1,
+   "explication": "Résultat de l'exercice (perte)."
+  },
+  {
+   "q": "Les comptes de bilan sont soldés à la clôture par le compte :",
+   "choix": [
+    "890",
+    "891",
+    "120",
+    "108"
+   ],
+   "bonne": 1,
+   "explication": "Bilan de clôture."
+  },
+  {
+   "q": "Les comptes sont rouverts en N+1 par le compte :",
+   "choix": [
+    "890",
+    "891",
+    "129",
+    "110"
+   ],
+   "bonne": 0,
+   "explication": "Bilan d'ouverture."
+  },
+  {
+   "q": "La contre-passation consiste à :",
+   "choix": [
+    "supprimer l'écriture",
+    "passer l'écriture inverse",
+    "la recopier",
+    "la valider"
+   ],
+   "bonne": 1,
+   "explication": "Débit et crédit inversés."
+  },
+  {
+   "q": "Les écritures de régularisation sont contre-passées :",
+   "choix": [
+    "en fin de N",
+    "au début de N+1",
+    "jamais",
+    "tous les mois"
+   ],
+   "bonne": 1,
+   "explication": "Pour un rattachement correct."
+  },
+  {
+   "q": "Le principe d'intangibilité impose que le bilan d'ouverture N+1 soit :",
+   "choix": [
+    "différent du bilan de clôture N",
+    "identique au bilan de clôture N",
+    "vide",
+    "publié"
+   ],
+   "bonne": 1,
+   "explication": "Continuité des comptes."
+  },
+  {
+   "q": "L'affectation du résultat est décidée par :",
+   "choix": [
+    "le comptable",
+    "l'assemblée des associés",
+    "l'administration fiscale",
+    "le commissaire aux comptes"
+   ],
+   "bonne": 1,
+   "explication": "Après approbation des comptes."
+  },
+  {
+   "q": "Les dividendes votés mais non encore versés s'inscrivent au :",
+   "choix": [
+    "106",
+    "457",
+    "110",
+    "120"
+   ],
+   "bonne": 1,
+   "explication": "Associés – dividendes à payer."
+  },
+  {
+   "q": "Le report à nouveau créditeur s'inscrit au :",
+   "choix": [
+    "110",
+    "119",
+    "106",
+    "457"
+   ],
+   "bonne": 0,
+   "explication": "Bénéfice non affecté."
+  },
+  {
+   "q": "La réserve légale se dote au compte :",
+   "choix": [
+    "1061",
+    "457",
+    "110",
+    "129"
+   ],
+   "bonne": 0,
+   "explication": "Obligatoire dans les SARL et SA."
+  },
+  {
+   "q": "Après la clôture du journal :",
+   "choix": [
+    "on peut modifier librement les écritures",
+    "plus aucune écriture ne peut être ajoutée à l'exercice",
+    "on recommence l'exercice",
+    "on supprime la balance"
+   ],
+   "bonne": 1,
+   "explication": "Garantie de fiabilité."
+  },
+  {
+   "q": "Le compte 6037 avec un solde créditeur :",
+   "choix": [
+    "augmente les charges",
+    "diminue les charges",
+    "est un produit d'exploitation",
+    "est une immobilisation"
+   ],
+   "bonne": 1,
+   "explication": "Il vient en déduction des charges."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Total des charges : 380 000 € ; total des produits : 410 000 €. Détermine le résultat et passe l'écriture de détermination (version regroupée).",
+   "corrige": "Résultat = 410 000 − 380 000 = 30 000 € (bénéfice). Débit comptes de produits (classe 7) 410 000 ; Crédit comptes de charges (classe 6) 380 000 ; Crédit 120 Résultat de l'exercice (bénéfice) 30 000."
+  },
+  {
+   "enonce": "Au 31/12/N, une charge constatée d'avance de 3 000 € (loyer) a été enregistrée. Passe l'écriture de contre-passation au 01/01/N+1.",
+   "corrige": "Débit 613 Locations 3 000 ; Crédit 486 Charges constatées d'avance 3 000. Le loyer de janvier à mars N+1 se retrouve ainsi en charge de N+1."
+  },
+  {
+   "enonce": "Bénéfice de 30 000 €. L'assemblée décide : réserve légale 1 500 €, dividendes 20 000 €, le reste en report à nouveau. Passe l'écriture.",
+   "corrige": "Report à nouveau = 30 000 − 1 500 − 20 000 = 8 500 €. Débit 120 30 000 ; Crédit 1061 Réserve légale 1 500 ; Crédit 457 Associés – dividendes à payer 20 000 ; Crédit 110 Report à nouveau 8 500."
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "4-1",
+ "titre": "Opérer les régularisations d'inventaire",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Principes d'évaluation",
+    "definition": "À l'inventaire, on compare la valeur comptable et la valeur actuelle des actifs : les pertes probables sont constatées (dépréciations, provisions), les gains latents non (prudence). Les charges et produits sont rattachés à leur exercice (indépendance des exercices)."
+   },
+   {
+    "terme": "Stocks (inventaire intermittent)",
+    "definition": "En cours d'année, les achats sont en charges (60x). À la clôture : on annule le stock initial (débit 603x, crédit 3x) et on constate le stock final (débit 3x, crédit 603x). Variation = SI − SF. Stocks de produits fabriqués : 713."
+   },
+   {
+    "terme": "Amortissements",
+    "definition": "Constatation de la consommation des avantages économiques d'un bien sur sa durée d'utilisation. Linéaire : base / durée, au prorata temporis la 1re année (année de 360 jours). Dégressif (fiscal) : taux linéaire × coefficient (1,25 ; 1,75 ; 2,25 selon la durée). Écriture : débit 6811, crédit 28xx."
+   },
+   {
+    "terme": "Dépréciations",
+    "definition": "Perte de valeur probable et non définitive d'un actif : immobilisations (6816 / 29), stocks (6817 / 39), créances clients (6817 / 491, sur le montant HT de la créance douteuse reclassée en 416), titres (6866 / 59). Reprises en 78."
+   },
+   {
+    "terme": "Provisions",
+    "definition": "Passif dont l'échéance ou le montant est incertain : litige, garantie, amende (6815 / 15). Reprise en 7815 quand le risque disparaît ou se réalise."
+   },
+   {
+    "terme": "Rattachement des charges et produits",
+    "definition": "Charges constatées d'avance (486) et produits constatés d'avance (487) : déjà enregistrés mais concernant N+1. Charges à payer (fournisseurs, factures non parvenues 408 ; 4286, 4386, 4486) et produits à recevoir (clients, factures à établir 418 ; 4687) : concernent N mais pas encore enregistrés."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Variation de stock = SI − SF.",
+   "Amortissement linéaire : prorata temporis la 1re année.",
+   "Dépréciation de créance : sur le HT.",
+   "Provision = passif incertain (15).",
+   "CCA 486 / PCA 487 ; FNP 408 / FAE 418."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Stock initial 8 000 €, stock final 10 500 €. La variation de stock (603x) est :",
+   "choix": [
+    "+2 500 € (charge)",
+    "−2 500 € (diminue les charges)",
+    "18 500 €",
+    "0"
+   ],
+   "bonne": 1,
+   "explication": "SI − SF = −2 500."
+  },
+  {
+   "q": "Une machine de 18 000 € acquise le 1er avril N, amortie sur 5 ans en linéaire. Dotation de N :",
+   "choix": [
+    "3 600 €",
+    "2 700 €",
+    "1 800 €",
+    "900 €"
+   ],
+   "bonne": 1,
+   "explication": "3 600 × 9/12."
+  },
+  {
+   "q": "La dotation aux amortissements s'enregistre au débit du :",
+   "choix": [
+    "6811",
+    "281",
+    "7811",
+    "6815"
+   ],
+   "bonne": 0,
+   "explication": "Crédit d'un compte 28."
+  },
+  {
+   "q": "Le coefficient dégressif pour un bien amorti sur 5 ans est :",
+   "choix": [
+    "1,25",
+    "1,75",
+    "2,25",
+    "3"
+   ],
+   "bonne": 1,
+   "explication": "1,25 (3-4 ans), 1,75 (5-6 ans), 2,25 (plus de 6 ans)."
+  },
+  {
+   "q": "Une créance douteuse est d'abord reclassée en :",
+   "choix": [
+    "411",
+    "416",
+    "491",
+    "401"
+   ],
+   "bonne": 1,
+   "explication": "Clients douteux."
+  },
+  {
+   "q": "La dépréciation d'une créance se calcule sur :",
+   "choix": [
+    "le TTC",
+    "le HT",
+    "la TVA",
+    "le prix de revient"
+   ],
+   "bonne": 1,
+   "explication": "La TVA est récupérable en cas de perte définitive."
+  },
+  {
+   "q": "Une provision pour litige s'enregistre :",
+   "choix": [
+    "débit 6815, crédit 151",
+    "débit 151, crédit 6815",
+    "débit 6817, crédit 491",
+    "débit 486, crédit 613"
+   ],
+   "bonne": 0,
+   "explication": "Provision pour risques."
+  },
+  {
+   "q": "Un loyer payé en N qui concerne en partie N+1 donne lieu à :",
+   "choix": [
+    "une charge à payer",
+    "une charge constatée d'avance (486)",
+    "un produit à recevoir",
+    "une provision"
+   ],
+   "bonne": 1,
+   "explication": "On retire la part de N+1 des charges de N."
+  },
+  {
+   "q": "Une facture d'électricité de décembre N reçue en janvier N+1 donne lieu en N à :",
+   "choix": [
+    "une charge constatée d'avance",
+    "une facture non parvenue (408)",
+    "un produit constaté d'avance",
+    "rien"
+   ],
+   "bonne": 1,
+   "explication": "Charge à payer."
+  },
+  {
+   "q": "Une livraison faite en décembre N, facturée en janvier N+1, donne lieu en N à :",
+   "choix": [
+    "une facture à établir (418)",
+    "un produit constaté d'avance",
+    "une provision",
+    "une charge à payer"
+   ],
+   "bonne": 0,
+   "explication": "Produit à recevoir."
+  },
+  {
+   "q": "Un abonnement encaissé en N pour une période couvrant N+1 donne lieu à :",
+   "choix": [
+    "un produit constaté d'avance (487)",
+    "une charge constatée d'avance",
+    "un produit à recevoir",
+    "une dépréciation"
+   ],
+   "bonne": 0,
+   "explication": "Part de N+1 retirée des produits de N."
+  },
+  {
+   "q": "La dépréciation d'un stock s'enregistre :",
+   "choix": [
+    "débit 6817, crédit 39x",
+    "débit 6811, crédit 28x",
+    "débit 6815, crédit 15x",
+    "débit 39x, crédit 6817"
+   ],
+   "bonne": 0,
+   "explication": "Dépréciation des actifs circulants."
+  },
+  {
+   "q": "La reprise d'une dépréciation devenue sans objet s'enregistre en :",
+   "choix": [
+    "78x",
+    "68x",
+    "15x",
+    "60x"
+   ],
+   "bonne": 0,
+   "explication": "Reprises sur dépréciations et provisions."
+  },
+  {
+   "q": "Une dépréciation diffère d'un amortissement car elle :",
+   "choix": [
+    "est définitive",
+    "constate une perte de valeur probable et réversible",
+    "concerne seulement les terrains",
+    "est toujours fiscale"
+   ],
+   "bonne": 1,
+   "explication": "L'amortissement est irréversible."
+  },
+  {
+   "q": "Un terrain est en principe :",
+   "choix": [
+    "amorti",
+    "non amorti (pas de consommation), mais peut être déprécié",
+    "passé en charges",
+    "un stock"
+   ],
+   "bonne": 1,
+   "explication": "Durée d'utilisation illimitée."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Machine acquise le 01/04/N pour 18 000 € HT, amortie en linéaire sur 5 ans. Calcule la dotation de N et de N+1 et passe l'écriture de N.",
+   "corrige": "Annuité = 18 000 / 5 = 3 600 €. N (9 mois) = 3 600 × 9/12 = 2 700 €. N+1 = 3 600 €. Écriture au 31/12/N : Débit 6811 2 700 ; Crédit 28154 2 700."
+  },
+  {
+   "enonce": "Stock de marchandises : initial 8 000 €, final 10 500 €. Passe les écritures d'inventaire.",
+   "corrige": "Annulation du stock initial : Débit 6037 8 000 ; Crédit 37 8 000. Constatation du stock final : Débit 37 10 500 ; Crédit 6037 10 500. Le compte 6037 a un solde créditeur de 2 500 € qui réduit les charges (le stock a augmenté)."
+  },
+  {
+   "enonce": "Au 31/12/N : a) loyer de 6 000 € payé le 01/10/N pour 6 mois ; b) facture d'électricité de décembre (400 € HT, TVA 20 %) non reçue ; c) créance client de 2 400 € TTC (TVA 20 %) douteuse, perte probable 40 %. Passe les écritures.",
+   "corrige": "a) 3 mois concernent N+1 : 6 000 × 3/6 = 3 000 € → Débit 486 3 000 ; Crédit 613 3 000. b) Débit 606 400 ; Débit 44586 TVA sur factures non parvenues 80 ; Crédit 408 480. c) Reclassement : Débit 416 2 400 ; Crédit 411 2 400. Dépréciation sur HT : 2 400 / 1,2 = 2 000 × 40 % = 800 € → Débit 6817 800 ; Crédit 491 800."
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-3",
+ "titre": "Analyser les cessions d'immobilisations et de VMP",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Cession d'immobilisation",
+    "definition": "Trois étapes : 1) complément d'amortissement jusqu'à la date de cession (6811 / 28…) ; 2) constatation du prix de cession (462 créance sur cession, 775 produit de cession, 44571 TVA) ; 3) sortie du bien (débit 28… pour les amortissements, débit 675 pour la valeur nette comptable, crédit 2… pour la valeur d'origine)."
+   },
+   {
+    "terme": "Résultat de cession",
+    "definition": "Prix de cession (775) − valeur nette comptable (675) : plus-value si positif, moins-value si négatif. VNC = valeur d'origine − amortissements cumulés."
+   },
+   {
+    "terme": "Immobilisations incorporelles et financières",
+    "definition": "Même logique : 675 / 775 pour les incorporelles et financières (titres de participation cédés : sortie au coût d'acquisition)."
+   },
+   {
+    "terme": "Cession de VMP",
+    "definition": "Résultat = prix de cession − coût d'entrée des titres cédés. Gain : 767 (produits nets sur cessions de VMP) ; perte : 667 (charges nettes)."
+   },
+   {
+    "terme": "PEPS et CMP",
+    "definition": "Si les titres ont été achetés à des prix différents : PEPS (premier entré, premier sorti) ou coût moyen pondéré (CMP = coût total / nombre de titres)."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Complément d'amortissement → prix de cession → sortie du bien.",
+   "775 prix de cession ; 675 VNC.",
+   "Plus-value = 775 − 675.",
+   "VMP : 767 gain, 667 perte ; PEPS ou CMP."
+  ]
+ },
+ "questions": [
+  {
+   "q": "La première écriture lors de la cession d'un bien amortissable est :",
+   "choix": [
+    "la sortie du bien",
+    "le complément d'amortissement jusqu'à la date de cession",
+    "le paiement",
+    "la TVA"
+   ],
+   "bonne": 1,
+   "explication": "On met à jour les amortissements."
+  },
+  {
+   "q": "Le prix de cession d'une immobilisation s'enregistre au crédit du :",
+   "choix": [
+    "775",
+    "675",
+    "707",
+    "767"
+   ],
+   "bonne": 0,
+   "explication": "Produits des cessions d'éléments d'actif."
+  },
+  {
+   "q": "La valeur nette comptable du bien cédé s'enregistre au débit du :",
+   "choix": [
+    "775",
+    "675",
+    "681",
+    "2154"
+   ],
+   "bonne": 1,
+   "explication": "Valeurs comptables des éléments d'actif cédés."
+  },
+  {
+   "q": "La VNC est égale à :",
+   "choix": [
+    "valeur d'origine + amortissements",
+    "valeur d'origine − amortissements cumulés",
+    "prix de cession − VNC",
+    "prix de vente TTC"
+   ],
+   "bonne": 1,
+   "explication": "Valeur restant au bilan."
+  },
+  {
+   "q": "Prix de cession 7 000 €, VNC 6 000 €. Le résultat de cession est :",
+   "choix": [
+    "une moins-value de 1 000 €",
+    "une plus-value de 1 000 €",
+    "13 000 €",
+    "nul"
+   ],
+   "bonne": 1,
+   "explication": "7 000 − 6 000."
+  },
+  {
+   "q": "La créance née de la cession d'une immobilisation s'enregistre au :",
+   "choix": [
+    "411",
+    "462",
+    "401",
+    "404"
+   ],
+   "bonne": 1,
+   "explication": "Créances sur cessions d'immobilisations."
+  },
+  {
+   "q": "Lors de la sortie du bien, le compte d'immobilisation est :",
+   "choix": [
+    "débité de la VNC",
+    "crédité de sa valeur d'origine",
+    "débité de sa valeur d'origine",
+    "inchangé"
+   ],
+   "bonne": 1,
+   "explication": "Le bien sort de l'actif."
+  },
+  {
+   "q": "Les amortissements cumulés du bien cédé sont :",
+   "choix": [
+    "crédités",
+    "débités (soldés)",
+    "conservés",
+    "transférés en 775"
+   ],
+   "bonne": 1,
+   "explication": "On solde le compte 28…"
+  },
+  {
+   "q": "Un gain sur cession de VMP s'enregistre au :",
+   "choix": [
+    "767",
+    "775",
+    "764",
+    "667"
+   ],
+   "bonne": 0,
+   "explication": "Produits nets sur cessions de VMP."
+  },
+  {
+   "q": "Une perte sur cession de VMP s'enregistre au :",
+   "choix": [
+    "667",
+    "675",
+    "666",
+    "767"
+   ],
+   "bonne": 0,
+   "explication": "Charges nettes sur cessions de VMP."
+  },
+  {
+   "q": "Lot 1 : 100 titres à 40 € ; lot 2 : 200 titres à 46 €. Le CMP est :",
+   "choix": [
+    "43 €",
+    "44 €",
+    "45 €",
+    "46 €"
+   ],
+   "bonne": 1,
+   "explication": "(4 000 + 9 200) / 300 = 44 €."
+  },
+  {
+   "q": "Avec la méthode PEPS, on considère que les titres vendus sont :",
+   "choix": [
+    "les derniers achetés",
+    "les premiers achetés",
+    "les plus chers",
+    "au hasard"
+   ],
+   "bonne": 1,
+   "explication": "Premier entré, premier sorti."
+  },
+  {
+   "q": "La cession d'un matériel est soumise à TVA si :",
+   "choix": [
+    "jamais",
+    "le bien avait ouvert droit à déduction (cas général des biens meubles)",
+    "toujours sur les terrains",
+    "seulement à l'étranger"
+   ],
+   "bonne": 1,
+   "explication": "TVA collectée sur le prix de cession."
+  },
+  {
+   "q": "Le résultat de cession figure dans le compte de résultat :",
+   "choix": [
+    "en résultat exceptionnel (675 / 775)",
+    "en chiffre d'affaires",
+    "au bilan",
+    "en annexe seulement"
+   ],
+   "bonne": 0,
+   "explication": "Charges et produits exceptionnels."
+  },
+  {
+   "q": "Un bien entièrement amorti cédé pour 500 € génère :",
+   "choix": [
+    "une moins-value de 500 €",
+    "une plus-value de 500 €",
+    "aucun résultat",
+    "une perte de change"
+   ],
+   "bonne": 1,
+   "explication": "VNC = 0."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Matériel acquis le 01/01/N-2 pour 12 000 € HT, amorti en linéaire sur 5 ans, cédé le 30/06/N pour 7 000 € HT (TVA 20 %), à crédit. Calcule les amortissements, la VNC, le résultat et passe les écritures.",
+   "corrige": "Annuité = 12 000 / 5 = 2 400 €. Amortissements : N-2 2 400 + N-1 2 400 + N (6 mois) 1 200 = 6 000 €. VNC = 12 000 − 6 000 = 6 000 €. Plus-value = 7 000 − 6 000 = 1 000 €.\n1) Débit 6811 1 200 ; Crédit 28154 1 200.\n2) Débit 462 8 400 ; Crédit 775 7 000 ; Crédit 44571 1 400.\n3) Débit 28154 6 000 ; Débit 675 6 000 ; Crédit 2154 12 000."
+  },
+  {
+   "enonce": "Lot 1 : 100 actions à 40 € ; lot 2 : 200 actions à 46 €. Cession de 150 actions à 50 €. Calcule le résultat par PEPS et par CMP.",
+   "corrige": "Prix de cession = 150 × 50 = 7 500 €. PEPS : coût = 100 × 40 + 50 × 46 = 6 300 € → gain 1 200 €. CMP = (4 000 + 9 200) / 300 = 44 € ; coût = 150 × 44 = 6 600 € → gain 900 €."
+  },
+  {
+   "enonce": "Passe l'écriture de la cession (méthode CMP), encaissée par banque.",
+   "corrige": "Débit 512 Banque 7 500 ; Crédit 503 Actions 6 600 ; Crédit 767 Produits nets sur cessions de VMP 900."
+  }
+ ]
+}

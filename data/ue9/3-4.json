@@ -1,0 +1,231 @@
+{
+ "annales": [
+  {
+   "titre": "Rapport du jury DCG 2025 (officiel)",
+   "url": "https://siec.education.fr/candidats/docutheque/download/dcg-dscg-rapports-de-jury/Rapport%20de%20jury%20DCG%202025.pdf"
+  }
+ ],
+ "id": "3-4",
+ "titre": "Traduire certaines sources de financement",
+ "fiche": {
+  "notions": [
+   {
+    "terme": "Emprunt bancaire",
+    "definition": "À l'obtention : débit 512, crédit 164. À chaque échéance : débit 164 (part de capital remboursée), débit 661 (intérêts), crédit 512. Tableau d'amortissement : intérêts = capital restant dû × taux ; amortissement = annuité − intérêts."
+   },
+   {
+    "terme": "Annuités constantes",
+    "definition": "a = C × i / (1 − (1 + i)^−n), avec C le capital emprunté, i le taux, n le nombre de périodes."
+   },
+   {
+    "terme": "Crédit-bail",
+    "definition": "Location d'un bien avec option d'achat en fin de contrat. Dans les comptes individuels, le bien n'est pas inscrit à l'actif : les redevances sont des charges (612). Engagement mentionné en annexe."
+   },
+   {
+    "terme": "Compte de l'exploitant",
+    "definition": "Dans une entreprise individuelle, apports et prélèvements personnels de l'exploitant en cours d'exercice : compte 108."
+   },
+   {
+    "terme": "Compte courant d'associé",
+    "definition": "Sommes prêtées par un associé à la société (455), remboursables, éventuellement rémunérées."
+   },
+   {
+    "terme": "Affacturage",
+    "definition": "Cession des créances clients à un factor qui les encaisse et avance les fonds, contre une commission et des intérêts. Améliore la trésorerie et transfère souvent le risque d'impayé."
+   },
+   {
+    "terme": "Escompte de lettre de change relevé (LCR)",
+    "definition": "La banque avance le montant d'une LCR avant l'échéance, moins des agios (intérêts et commissions) : mobilisation des créances clients."
+   }
+  ],
+  "auteurs": [],
+  "aRetenir": [
+   "Échéance : 164 (capital) + 661 (intérêts).",
+   "Intérêts = capital restant dû × taux.",
+   "Crédit-bail : redevances en 612.",
+   "Exploitant 108 ; associé 455.",
+   "Affacturage et escompte : obtenir de la trésorerie avant l'échéance des créances."
+  ]
+ },
+ "questions": [
+  {
+   "q": "À l'obtention d'un emprunt, on crédite :",
+   "choix": [
+    "512",
+    "164",
+    "661",
+    "455"
+   ],
+   "bonne": 1,
+   "explication": "La dette d'emprunt augmente."
+  },
+  {
+   "q": "Les intérêts d'emprunt s'enregistrent au débit du :",
+   "choix": [
+    "164",
+    "661",
+    "666",
+    "627"
+   ],
+   "bonne": 1,
+   "explication": "Charges d'intérêts."
+  },
+  {
+   "q": "Le remboursement de la part de capital s'enregistre au débit du :",
+   "choix": [
+    "164",
+    "661",
+    "512",
+    "108"
+   ],
+   "bonne": 0,
+   "explication": "La dette diminue."
+  },
+  {
+   "q": "Les intérêts de la 1re année d'un emprunt de 50 000 € à 4 % sont :",
+   "choix": [
+    "200 €",
+    "2 000 €",
+    "4 000 €",
+    "20 000 €"
+   ],
+   "bonne": 1,
+   "explication": "50 000 × 4 %."
+  },
+  {
+   "q": "Avec une annuité de 11 231,36 € et des intérêts de 2 000 €, l'amortissement de l'emprunt est :",
+   "choix": [
+    "9 231,36 €",
+    "13 231,36 €",
+    "2 000 €",
+    "11 231,36 €"
+   ],
+   "bonne": 0,
+   "explication": "Annuité − intérêts."
+  },
+  {
+   "q": "Dans un emprunt à annuités constantes, la part des intérêts :",
+   "choix": [
+    "augmente chaque année",
+    "diminue chaque année",
+    "reste constante",
+    "est nulle"
+   ],
+   "bonne": 1,
+   "explication": "Le capital restant dû diminue."
+  },
+  {
+   "q": "Dans les comptes individuels, le bien en crédit-bail est :",
+   "choix": [
+    "inscrit à l'actif",
+    "non inscrit à l'actif ; les redevances sont en charges",
+    "inscrit en stock",
+    "inscrit au capital"
+   ],
+   "bonne": 1,
+   "explication": "Compte 612."
+  },
+  {
+   "q": "Un prélèvement personnel de l'exploitant individuel s'enregistre au débit du :",
+   "choix": [
+    "108",
+    "455",
+    "641",
+    "101"
+   ],
+   "bonne": 0,
+   "explication": "Compte de l'exploitant."
+  },
+  {
+   "q": "Un associé qui prête 10 000 € à sa société : la société crédite :",
+   "choix": [
+    "101",
+    "455",
+    "164",
+    "108"
+   ],
+   "bonne": 1,
+   "explication": "Compte courant d'associé."
+  },
+  {
+   "q": "L'affacturage consiste à :",
+   "choix": [
+    "emprunter à un associé",
+    "céder ses créances clients à un factor",
+    "louer un bien",
+    "acheter des actions"
+   ],
+   "bonne": 1,
+   "explication": "Contre commission."
+  },
+  {
+   "q": "L'escompte d'une LCR permet :",
+   "choix": [
+    "d'obtenir des fonds avant l'échéance de la créance",
+    "d'augmenter le capital",
+    "de rembourser un emprunt",
+    "de payer la TVA"
+   ],
+   "bonne": 0,
+   "explication": "Moins les agios."
+  },
+  {
+   "q": "La formule de l'annuité constante est :",
+   "choix": [
+    "C × i",
+    "C × i / (1 − (1 + i)^−n)",
+    "C / n",
+    "C × (1 + i)^n"
+   ],
+   "bonne": 1,
+   "explication": "À connaître."
+  },
+  {
+   "q": "Le capital restant dû après la 1re échéance (50 000 €, amortissement 9 231,36 €) est :",
+   "choix": [
+    "40 768,64 €",
+    "48 000 €",
+    "38 768,64 €",
+    "50 000 €"
+   ],
+   "bonne": 0,
+   "explication": "50 000 − 9 231,36."
+  },
+  {
+   "q": "Les agios d'escompte sont :",
+   "choix": [
+    "un produit",
+    "une charge financière",
+    "une immobilisation",
+    "un capital"
+   ],
+   "bonne": 1,
+   "explication": "Intérêts et commissions."
+  },
+  {
+   "q": "Un avantage de l'affacturage est :",
+   "choix": [
+    "une trésorerie plus rapide et souvent la garantie contre les impayés",
+    "la gratuité",
+    "l'augmentation du capital",
+    "la baisse de la TVA"
+   ],
+   "bonne": 0,
+   "explication": "Mais un coût élevé."
+  }
+ ],
+ "exercices": [
+  {
+   "enonce": "Emprunt de 50 000 € à 4 % sur 5 ans, annuités constantes. Calcule l'annuité et la 1re ligne du tableau d'amortissement.",
+   "corrige": "a = 50 000 × 0,04 / (1 − 1,04^−5) ≈ 11 231,36 €. 1re année : intérêts = 50 000 × 4 % = 2 000 € ; amortissement = 11 231,36 − 2 000 = 9 231,36 € ; capital restant dû = 50 000 − 9 231,36 = 40 768,64 €."
+  },
+  {
+   "enonce": "Passe les écritures d'obtention de l'emprunt et de la 1re échéance.",
+   "corrige": "Obtention : Débit 512 50 000 ; Crédit 164 50 000. 1re échéance : Débit 164 9 231,36 ; Débit 661 2 000 ; Crédit 512 11 231,36."
+  },
+  {
+   "enonce": "Calcule les intérêts de la 2e année et l'amortissement correspondant.",
+   "corrige": "Intérêts = 40 768,64 × 4 % = 1 630,75 €. Amortissement = 11 231,36 − 1 630,75 = 9 600,61 €. Capital restant dû = 40 768,64 − 9 600,61 = 31 168,03 €."
+  }
+ ]
+}
