@@ -1,7 +1,7 @@
 // Check-list « Missions du jour » (fonctions pures, testées).
 // Une mission est barrée automatiquement quand le chapitre est validé (QCM ≥ 15/20).
-import { joursDeRevision } from './plan.js?v=1796789520';
-import { cle } from './cles.js?v=1796789520';
+import { joursDeRevision } from './plan.js?v=1796789825';
+import { cle } from './cles.js?v=1796789825';
 
 // Date prévue de chaque chapitre (même règle que le calendrier de l'accueil).
 export function datesDuPlan(ids, plan) {

@@ -200,3 +200,29 @@ main:has(.page-accueil){max-width:1200px}
 [data-theme=sombre] .missions li.fait .case{background:var(--bleu)}
 [data-theme=sombre] .missions-tete{border-color:#273352}
 [data-theme=sombre] .missions-tete h2{color:#93c5fd}
+
+/* Bibliothèque et annales */
+.docs-champs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 16px}
+.docs-champs label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:.9rem}
+.docs-champs input,.docs-champs select,.docs-filtres input{padding:10px;border-radius:12px;border:1px solid #cbd5e1;font:inherit;font-weight:400;background:#fff;color:var(--texte)}
+.docs-champs input[type=file]{padding:8px}
+.docs-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+.docs-msg{margin:10px 0 0}
+.docs-filtres{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 14px}
+.docs-filtres input{margin-left:auto;min-width:180px;padding:8px 12px}
+.filtre{border:1px solid #cbd5e1;background:none;color:var(--texte);border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:600;cursor:pointer}
+.filtre.actif{background:var(--bleu);border-color:var(--bleu);color:#fff}
+.doc{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:#f8fafc;margin-bottom:8px}
+.doc-icone{flex:none;width:42px;height:50px;border-radius:8px;background:#94a3b8;color:#fff;font-size:.7rem;font-weight:800;display:grid;place-items:center}
+.doc-infos{flex:1;min-width:0}
+.doc-titre{display:block;background:none;border:0;padding:0;font:inherit;font-weight:700;color:var(--texte);text-align:left;cursor:pointer;overflow-wrap:anywhere}
+.doc-titre:hover{color:var(--bleu)}
+.doc-infos small{color:var(--gris)}
+.doc .bouton.petit{margin:0}
+.doc-suppr{background:none;border:0;font-size:1.1rem;cursor:pointer;padding:6px;border-radius:8px}
+.doc-suppr:hover{background:#fee2e2}
+@media (max-width:900px){.doc .bouton.petit{display:none}.docs-filtres input{margin-left:0;width:100%}}
+[data-theme=sombre] .doc{background:#1a2340}
+[data-theme=sombre] .docs-champs input,[data-theme=sombre] .docs-champs select,[data-theme=sombre] .docs-filtres input{background:#0f172a;border-color:#334155}
+[data-theme=sombre] .filtre{border-color:#334155}
+[data-theme=sombre] .doc-suppr:hover{background:#4a1616}

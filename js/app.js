@@ -1,15 +1,16 @@
-import { h } from './dom.js?v=1796789520';
-import { creerStore } from './store.js?v=1796789520';
-import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796789520';
-import { accueil } from './vues/accueil.js?v=1796789520';
-import { seance } from './vues/seance.js?v=1796789520';
-import { revision } from './vues/revision.js?v=1796789520';
-import { progression } from './vues/progression.js?v=1796789520';
-import { drive } from './vues/drive.js?v=1796789520';
-import { cours } from './vues/cours.js?v=1796789520';
-import { badges } from './vues/badges.js?v=1796789520';
-import { boutonTheme } from './theme.js?v=1796789520';
-import { robot } from './vues/robot.js?v=1796789520';
+import { h } from './dom.js?v=1796789825';
+import { creerStore } from './store.js?v=1796789825';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796789825';
+import { accueil } from './vues/accueil.js?v=1796789825';
+import { seance } from './vues/seance.js?v=1796789825';
+import { revision } from './vues/revision.js?v=1796789825';
+import { progression } from './vues/progression.js?v=1796789825';
+import { drive } from './vues/drive.js?v=1796789825';
+import { cours } from './vues/cours.js?v=1796789825';
+import { badges } from './vues/badges.js?v=1796789825';
+import { bibliotheque } from './vues/bibliotheque.js?v=1796789825';
+import { boutonTheme } from './theme.js?v=1796789825';
+import { robot } from './vues/robot.js?v=1796789825';
 
 const app = document.getElementById('app');
 const auth = await initAuth();
@@ -41,6 +42,7 @@ async function afficher() {
       : route === 'drive' ? await drive(ctx)
       : route === 'cours' ? await cours(ctx)
       : route === 'badges' ? await badges(ctx)
+      : route === 'bibliotheque' || route === 'annales' ? await bibliotheque(ctx, route)
       : await accueil(ctx);
     app.replaceChildren(vue);
     for (const a of document.querySelectorAll('#menu a')) a.classList.toggle('actif', a.dataset.route === (route || ''));

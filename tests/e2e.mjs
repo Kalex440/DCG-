@@ -24,15 +24,32 @@ after(async () => { await navigateur?.close(); serveur?.kill(); });
 // Faux module Supabase servi à la place du CDN : session contrôlée par le test.
 const FAUX_SUPABASE = `
 const ok = { error: null };
-const db = (window.__db = window.__db || { tentatives: [], chapitres: [] });
+const db = (window.__db = window.__db || JSON.parse(sessionStorage.getItem('fauxDb') || 'null') || { tentatives: [], chapitres: [], documents: [] });
+const garder = () => sessionStorage.setItem('fauxDb', JSON.stringify(db));
+const fichiers = (window.__fichiers = window.__fichiers || {});
 const table = (t) => ({
-  insert: async (rows) => { db[t].push(...rows); return ok; },
-  upsert: async (rows) => { db[t].push(...rows); return ok; },
-  select: () => ({ range: async (a, b) => ({ data: db[t].slice(a, b + 1), error: null }) }),
+  insert: (rows) => {
+    const liste = [].concat(rows); db[t].push(...liste); garder();
+    const p = Promise.resolve(ok);
+    p.select = () => ({ single: async () => ({ data: liste[0], error: null }) });
+    return p;
+  },
+  upsert: async (rows) => { db[t].push(...rows); garder(); return ok; },
+  select: () => ({
+    range: async (a, b) => ({ data: db[t].slice(a, b + 1), error: null }),
+    eq: async (k, v) => ({ data: db[t].filter((x) => x[k] === v), error: null }),
+  }),
+  delete: () => ({ eq: async (k, v) => { db[t] = db[t].filter((x) => x[k] !== v); garder(); return ok; } }),
 });
+const storage = { from: () => ({
+  upload: async (chemin, f) => { fichiers[chemin] = f.size; return { data: { path: chemin }, error: null }; },
+  remove: async (chemins) => { chemins.forEach((c) => delete fichiers[c]); window.__supprimes = (window.__supprimes || []).concat(chemins); return ok; },
+  createSignedUrl: async (chemin) => ({ data: { signedUrl: location.origin + '/__pdf/' + encodeURIComponent(chemin) }, error: null }),
+}) };
 export function createClient() {
   return {
     from: table,
+    storage,
     functions: {
       invoke: async (nom, { body }) => {
         const r = await fetch('/__fonctions/' + nom, { method: 'POST', body: JSON.stringify(body) });
@@ -69,7 +86,7 @@ async function page({ connecte = true, sync = true, largeur = 375 } = {}) {
     await r.fulfill({ contentType: 'application/json', body: JSON.stringify(reponse) });
   });
   if (connecte) await ctx.addInitScript(() => { localStorage.setItem('dcg.connecte', '1'); });
-  if (connecte && sync) await ctx.addInitScript(() => { sessionStorage.setItem('faux', JSON.stringify({ user: { email: 'testeur@kalex440.github.io' } })); });
+  if (connecte && sync) await ctx.addInitScript(() => { sessionStorage.setItem('faux', JSON.stringify({ user: { id: 'u-test', email: 'testeur@kalex440.github.io' } })); });
   const p = await ctx.newPage();
   await p.clock.setFixedTime(new Date('2026-12-10T08:00:00'));
   const erreurs = [];
@@ -117,6 +134,52 @@ test('accueil : check-list des missions du jour, barrée automatiquement', async
   await p.reload();
   await carte.getByText('À savoir absolument').waitFor();
   assert.equal(await carte.locator('button.case[aria-pressed="true"]:not([disabled])').count(), 1);
+  assert.deepEqual(p.erreurs, []);
+});
+
+test('annales : ajouter un PDF, le retrouver, l\'ouvrir, le supprimer', async () => {
+  const p = await page({ largeur: 1280 });
+  await p.goto(BASE + '#/annales');
+  await p.getByText('Ajouter des PDF').waitFor();
+  assert.equal(await p.locator('#menu a.actif').innerText(), 'Annales');
+  // Un fichier non PDF est refusé.
+  await p.setInputFiles('#fichiers-annales', { name: 'notes.docx', mimeType: 'application/msword', buffer: Buffer.from('x') });
+  await p.getByRole('button', { name: '⬆ Ajouter' }).click();
+  await p.getByText('n\'est pas un PDF').waitFor();
+  await p.setInputFiles('#fichiers-annales', { name: 'Sujet DCG Éco 2024.pdf', mimeType: 'application/pdf', buffer: Buffer.from('%PDF-1.4 test') });
+  await p.selectOption('#ue-annales', 'ue5');
+  await p.fill('#annee-annales', '2024');
+  await p.getByRole('button', { name: '⬆ Ajouter' }).click();
+  await p.getByText('1 PDF ajouté').waitFor();
+  const ligne = p.locator('.doc', { hasText: 'Sujet DCG Éco 2024' });
+  assert.match(await ligne.innerText(), /UE 5 Éco · Session 2024/);
+  const chemin = await p.evaluate(() => Object.keys(window.__fichiers)[0]);
+  assert.match(chemin, /^u-test\/annales\/[0-9a-f-]+-Sujet-DCG-Eco-2024\.pdf$/);
+  // Filtre par UE
+  await p.getByRole('button', { name: 'UE 1 Droit' }).click();
+  await p.getByText('Aucun PDF ne correspond').waitFor();
+  await p.getByRole('button', { name: 'Toutes' }).click();
+  // Ouvrir : nouvel onglet vers le lien signé
+  await p.route('**/__pdf/**', (r) => r.fulfill({ contentType: 'application/pdf', body: '%PDF-1.4' }));
+  const [onglet] = await Promise.all([p.context().waitForEvent('page'), ligne.getByRole('button', { name: 'Ouvrir' }).click()]);
+  await onglet.waitForURL(/__pdf/);
+  // Toujours là après rechargement, absent de la bibliothèque
+  await p.reload();
+  await ligne.waitFor();
+  await p.screenshot({ path: '/tmp/dcg-annales.png' });
+  await p.goto(BASE + '#/bibliotheque');
+  await p.getByText('Ta bibliothèque est vide').waitFor();
+  await p.goto(BASE + '#/annales');
+  p.once('dialog', (d) => d.accept());
+  await ligne.getByRole('button', { name: /Supprimer/ }).click();
+  await p.getByText('Aucune annale pour l\'instant').waitFor();
+  assert.deepEqual(p.erreurs, []);
+});
+
+test('bibliothèque sans synchronisation : message clair', async () => {
+  const p = await page({ sync: false });
+  await p.goto(BASE + '#/bibliotheque');
+  await p.getByText('Connecte la synchronisation').waitFor();
   assert.deepEqual(p.erreurs, []);
 });
 
