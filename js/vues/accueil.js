@@ -1,12 +1,12 @@
-import { h, aujourdhui } from '../dom.js?v=1796789456';
-import { cle, chargerQuestions } from '../donnees.js?v=1796789456';
-import { chapitrePourDate } from '../plan.js?v=1796789456';
-import { choisirRevision } from '../srs.js?v=1796789456';
-import { CONFIG } from '../config.js?v=1796789456';
-import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796789456';
-import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796789456';
-import { courbeNotes, anneau, illustration } from './graphique.js?v=1796789456';
-import { carteMissions } from './missions.js?v=1796789456';
+import { h, aujourdhui } from '../dom.js?v=1796789520';
+import { cle, chargerQuestions } from '../donnees.js?v=1796789520';
+import { chapitrePourDate } from '../plan.js?v=1796789520';
+import { choisirRevision } from '../srs.js?v=1796789520';
+import { CONFIG } from '../config.js?v=1796789520';
+import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796789520';
+import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796789520';
+import { courbeNotes, anneau, illustration } from './graphique.js?v=1796789520';
+import { carteMissions } from './missions.js?v=1796789520';
 
 export async function accueil({ store, auth }) {
   const [ues, { tentatives, chapitres }] = await Promise.all([chargerTout(), store.lireTout()]);
@@ -134,6 +134,6 @@ function badgesCarte(ues, chapitres) {
     h('div', { class: 'entete' }, h('h2', {}, 'Accomplissements'), h('a', { class: 'lien', href: '#/badges' }, 'Tous →')),
     dernier ? h('div', { style: 'display:flex;gap:12px;align-items:center;margin-bottom:14px' }, h('div', { style: 'font-size:2.4rem' }, '🏆'),
       h('div', {}, h('strong', {}, 'Bravo !'), h('p', { class: 'muted', style: 'margin:0' }, `Chapitre validé : « ${dernier.c.titre} » avec ${sur20(dernier.s.meilleur_score)}/20.`)))
-      : h('p', { class: 'muted' }, 'Valide un chapitre (14/20 ou plus au QCM) pour gagner ton premier badge.'),
+      : h('p', { class: 'muted' }, 'Valide un chapitre (15/20 ou plus au QCM) pour gagner ton premier badge.'),
     h('div', { class: 'badges' }, gagnes.slice(-6).map(({ c }) => h('div', { class: 'badge' }, h('span', {}, '🏅'), c.titre))));
 }

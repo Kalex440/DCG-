@@ -1,7 +1,7 @@
-import { h, aujourdhui } from '../dom.js?v=1796789456';
-import { chargerIndex, chargerChapitre, idQuestion, cle } from '../donnees.js?v=1796789456';
-import { quiz } from './quiz.js?v=1796789456';
-import { demandeExplique, demandeFeynman, lireFeynman, appelerTuteur } from '../ia.js?v=1796789456';
+import { h, aujourdhui } from '../dom.js?v=1796789520';
+import { chargerIndex, chargerChapitre, idQuestion, cle } from '../donnees.js?v=1796789520';
+import { quiz } from './quiz.js?v=1796789520';
+import { demandeExplique, demandeFeynman, lireFeynman, appelerTuteur } from '../ia.js?v=1796789520';
 
 export async function seance({ store, auth }, ue, id) {
   const [index, c] = await Promise.all([chargerIndex(ue), chargerChapitre(id, ue)]);
@@ -32,7 +32,7 @@ export async function seance({ store, auth }, ue, id) {
         return r.erreur ? r : { texte: r.data?.texte || 'Pas de réponse du tuteur.' };
       },
       onReponse: (q, juste) => store.enregistrerTentative({ chapitre: k, question: q.id, juste, date: aujourdhui() }),
-      onFin: (s) => store.majChapitre({ chapitre: k, statut: s.pourcent >= 70 ? 'Vu' : 'En cours', score: s.pourcent }),
+      onFin: (s) => store.majChapitre({ chapitre: k, statut: s.pourcent >= 75 ? 'Vu' : 'En cours', score: s.pourcent }),
     }),
     h('h2', {}, 'Exercices'),
     c.exercices.map((x, i) => h('div', { class: 'carte' },

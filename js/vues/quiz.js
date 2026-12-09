@@ -1,6 +1,6 @@
 // Composant QCM partagé par la séance et la révision.
-import { h } from '../dom.js?v=1796789456';
-import { melanger, noter } from '../quiz.js?v=1796789456';
+import { h } from '../dom.js?v=1796789520';
+import { melanger, noter } from '../quiz.js?v=1796789520';
 
 // ia (facultatif) : async (question, indexChoisi) => { texte } | { erreur }
 export function quiz(questions, { onReponse, onFin, ia }) {
@@ -34,7 +34,7 @@ export function quiz(questions, { onReponse, onFin, ia }) {
           const s = noter(reponses);
           zoneScore.hidden = false;
           zoneScore.replaceChildren(h('h2', {}, `Score : ${s.juste} / ${s.total} (${s.pourcent} %)`),
-            h('p', { class: 'muted' }, s.pourcent >= 70 ? 'Chapitre validé, bravo.' : 'Relis la fiche et réessaie demain : les erreurs reviendront en révision.'));
+            h('p', { class: 'muted' }, s.pourcent >= 75 ? 'Chapitre validé, bravo.' : 'Relis la fiche et réessaie demain : les erreurs reviendront en révision.'));
           await onFin?.(s);
           zoneScore.scrollIntoView({ behavior: 'smooth' });
         }

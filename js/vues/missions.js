@@ -1,9 +1,9 @@
 // Carte « Missions du jour » de l'accueil : check-list qui se barre toute seule.
-import { h } from '../dom.js?v=1796789456';
-import { chargerChapitre } from '../donnees.js?v=1796789456';
-import { missionsDuJour } from '../missions.js?v=1796789456';
-import { CONFIG } from '../config.js?v=1796789456';
-import { COURT } from './commun.js?v=1796789456';
+import { h } from '../dom.js?v=1796789520';
+import { chargerChapitre } from '../donnees.js?v=1796789520';
+import { missionsDuJour } from '../missions.js?v=1796789520';
+import { CONFIG } from '../config.js?v=1796789520';
+import { COURT } from './commun.js?v=1796789520';
 
 const MAX_RETARD = 6;
 const cleCoches = (jour) => `dcg.missions.${jour}`;
@@ -49,7 +49,7 @@ export async function carteMissions({ ues, chapitres, tentatives, jour }) {
         h('span', {}, h('small', {}, `${COURT[x.ue] || x.ue} · ${x.chapitre}`), x.texte))))
         : h('p', { class: 'missions-vide' }, 'Rien de nouveau à apprendre aujourd\'hui.'),
 
-      h('p', { class: 'missions-note' }, 'Les chapitres se barrent quand tu valides le QCM (14/20 ou plus).')].filter(Boolean));
+      h('p', { class: 'missions-note' }, 'Les chapitres se barrent quand tu valides le QCM (15/20 ou plus).')].filter(Boolean));
   };
   dessiner();
   return carte;

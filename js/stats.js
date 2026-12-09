@@ -1,6 +1,6 @@
 // Calculs pour le tableau de bord (fonctions pures, testées).
-import { lireCle } from './cles.js?v=1796789456';
-import { joursDeRevision } from './plan.js?v=1796789456';
+import { lireCle } from './cles.js?v=1796789520';
+import { joursDeRevision } from './plan.js?v=1796789520';
 
 const arrondi1 = (x) => Math.round(x * 10) / 10;
 
