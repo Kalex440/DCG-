@@ -191,6 +191,15 @@ test('bibliothèque sans synchronisation : formulaire qui explique l\'échec pui
   assert.deepEqual(p.erreurs, []);
 });
 
+test('menu : lien externe Les Geeks des Chiffres dans Liens', async () => {
+  const p = await page({ largeur: 1280 });
+  await p.goto(BASE);
+  const lien = p.locator('#menu a', { hasText: 'Les Geeks des Chiffres' });
+  assert.equal(await lien.getAttribute('href'), 'https://www.lesgeeksdeschiffres.com/');
+  assert.equal(await lien.getAttribute('target'), '_blank');
+  assert.equal(await lien.evaluate((a) => a.previousElementSibling.textContent), 'Mes cours Drive');
+});
+
 test('connexion : carte centrée dans l\'écran', async () => {
   const p = await page({ connecte: false, sync: false, largeur: 1920 });
   await p.goto(BASE);
