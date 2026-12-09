@@ -1,6 +1,6 @@
 // Calculs du Dashboard et de la roue de révision (fonctions pures, testées).
-import { lireCle, cle } from './cles.js?v=1796806931';
-import { dansLePlan, datesDuPlan } from './plan.js?v=1796806931';
+import { lireCle, cle } from './cles.js?v=1796808197';
+import { dansLePlan, datesDuPlan } from './plan.js?v=1796808197';
 
 const decaler = (iso, n) => { const d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const sur20 = (j, n) => (n ? Math.round((j / n) * 200) / 10 : null);
