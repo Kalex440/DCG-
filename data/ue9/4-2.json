@@ -41,6 +41,11 @@
    "Clôture : 891 ; réouverture : 890.",
    "Contre-passer les régularisations au 1er jour de N+1.",
    "Affectation : réserves, dividendes, report à nouveau."
+  ],
+  "savoirFaire": [
+   "Déterminer le résultat et passer l'écriture de détermination",
+   "Contre-passer les régularisations au 1er jour de N+1",
+   "Passer l'écriture d'affectation du résultat"
   ]
  },
  "questions": [

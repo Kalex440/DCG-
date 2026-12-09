@@ -1,50 +1,49 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { missionsDuJour, datesDuPlan } from '../js/missions.js';
+import { missionsDuJour } from '../js/missions.js';
+import { binomeDuJour, joursUe, datesDuPlan } from '../js/plan.js';
 
-const plan = { debut: '2026-12-07', fin: '2026-12-12' }; // 6 jours, 6 chapitres → 1 par jour
-const ues = [
-  { id: 'ue5', chapitres: ['a', 'b', 'c', 'd', 'e', 'f'].map((id) => ({ id, titre: id.toUpperCase() })) },
-  { id: 'ue1', chapitres: ['a', 'b', 'c', 'd', 'e', 'f'].map((id) => ({ id, titre: 'D' + id })) },
-];
-const jour = '2026-12-09'; // chapitre « c » prévu ce jour-là
+// Jours de révision : 07 08 09 10 11 12 | 14 15 16 17 18 (dimanche 13 libre).
+// Éco + Droit : 07 09 11 14 16 18 ; SIG + Compta : 08 10 12 15 17.
+const plan = { debut: '2026-12-07', fin: '2026-12-18' };
+const six = (prefixe) => ['a', 'b', 'c', 'd', 'e', 'f'].map((id) => ({ id, titre: prefixe + id }));
+const ues = [{ id: 'ue5', chapitres: six('E') }, { id: 'ue8', chapitres: six('S') }];
+const jour = '2026-12-11'; // jour Éco + Droit, chapitre « c » d'éco
 
-test('datesDuPlan : une date par chapitre', () => {
-  assert.deepEqual(datesDuPlan(['a', 'b', 'c'], { debut: '2026-12-07', fin: '2026-12-09' }), { a: '2026-12-07', b: '2026-12-08', c: '2026-12-09' });
+test('binômes : deux UE par jour, en alternance, dimanche libre', () => {
+  assert.deepEqual(binomeDuJour('2026-12-07', plan), ['ue5', 'ue1']);
+  assert.deepEqual(binomeDuJour('2026-12-08', plan), ['ue8', 'ue9']);
+  assert.deepEqual(binomeDuJour('2026-12-13', plan), []);
+  assert.deepEqual(joursUe('ue1', plan), ['2026-12-07', '2026-12-09', '2026-12-11', '2026-12-14', '2026-12-16', '2026-12-18']);
+  assert.equal(datesDuPlan(['a', 'b', 'c', 'd', 'e', 'f'], plan, 'ue5').c, '2026-12-11');
 });
 
-test('chapitres du jour et retards, validés = barrés', () => {
-  const chapitres = { a: { statut: 'Vu' }, 'ue1/c': { statut: 'Vu' }, b: { statut: 'En cours' } };
-  const m = missionsDuJour({ ues, chapitres, tentatives: [], jour, plan });
-  assert.deepEqual(m.aujourdhui.map((x) => [x.cle, x.fait]), [['c', false], ['ue1/c', true]]);
-  // « a » validé avant aujourd'hui : il disparaît des retards.
-  assert.deepEqual(m.retard.map((x) => x.cle), ['ue1/a', 'b', 'ue1/b']);
-  assert.equal(m.retard[1].enCours, true);
+test('chapitres du jour : seulement les UE du binôme ; retards de toutes les UE', () => {
+  const m = missionsDuJour({ ues, chapitres: { a: { statut: 'Vu' }, b: { statut: 'En cours' } }, tentatives: [], jour, plan });
+  assert.deepEqual(m.aujourdhui.map((x) => x.cle), ['c']);
+  // SIG : « b » (10/12) est encore son chapitre en cours, « a » (08/12) est en retard.
+  assert.deepEqual(m.retard.map((x) => [x.cle, x.enCours]), [['ue8/a', false], ['b', true]]);
 });
 
-test('un retard rattrapé aujourd\'hui reste affiché, barré', () => {
-  const chapitres = { a: { statut: 'Vu' } };
+test('chapitre validé = barré ; retard rattrapé aujourd\'hui reste affiché, barré', () => {
+  const chapitres = { a: { statut: 'Vu' }, c: { statut: 'Vu' } };
   const m = missionsDuJour({ ues: [ues[0]], chapitres, tentatives: [{ chapitre: 'a', date: jour }], jour, plan });
+  assert.deepEqual(m.aujourdhui.map((x) => [x.cle, x.fait]), [['c', true]]);
   assert.deepEqual(m.retard.map((x) => [x.cle, x.fait]), [['a', true], ['b', false]]);
 });
 
-test('à savoir : 3 points max par chapitre du jour, cochés à la main ou par la validation', () => {
-  const fiches = { c: ['1', '2', '3', '4'], 'ue1/c': ['x', 'y'] };
-  const m = missionsDuJour({ ues, chapitres: { 'ue1/c': { statut: 'Vu' } }, tentatives: [], jour, plan, fiches, coches: new Set(['c#1']) });
-  assert.deepEqual(m.aSavoir.map((x) => [x.id, x.fait]), [['c#0', false], ['c#1', true], ['c#2', false], ['ue1/c#0', true], ['ue1/c#1', true]]);
-  assert.equal(m.total, 2 + 4 + 5);
-  assert.equal(m.faites, 1 + 0 + 3);
+test('savoir-faire : 4 max par chapitre du jour, cochés à la main ou par la validation', () => {
+  const fiches = { c: ['1', '2', '3', '4', '5'] };
+  const m = missionsDuJour({ ues: [ues[0]], chapitres: {}, tentatives: [], jour, plan, fiches, coches: new Set(['c#1']) });
+  assert.deepEqual(m.aSavoir.map((x) => [x.id, x.fait]), [['c#0', false], ['c#1', true], ['c#2', false], ['c#3', false]]);
+  assert.equal(m.total, 1 + 2 + 4);
+  assert.equal(m.faites, 1);
+  const v = missionsDuJour({ ues: [ues[0]], chapitres: { c: { statut: 'Vu' } }, tentatives: [], jour, plan, fiches });
+  assert.ok(v.aSavoir.every((x) => x.fait && x.auto));
 });
 
-test('jour sans nouveau chapitre : le chapitre en cours reste celui du jour', () => {
-  const lent = { debut: '2026-12-07', fin: '2026-12-18' }; // 2 jours par chapitre
-  const m = missionsDuJour({ ues: [ues[0]], chapitres: {}, tentatives: [], jour: '2026-12-10', plan: lent });
-  assert.deepEqual(m.aujourdhui.map((x) => x.cle), ['b']);
-  assert.deepEqual(m.retard.map((x) => x.cle), ['a']);
-});
-
-test('avant le début du plan : rien en retard', () => {
-  const m = missionsDuJour({ ues, chapitres: {}, tentatives: [], jour: '2026-12-01', plan });
-  assert.equal(m.retard.length, 0);
-  assert.equal(m.aujourdhui.length, 0);
+test('dimanche et avant le plan : pas de chapitre du jour', () => {
+  assert.equal(missionsDuJour({ ues, chapitres: {}, tentatives: [], jour: '2026-12-13', plan }).aujourdhui.length, 0);
+  const avant = missionsDuJour({ ues, chapitres: {}, tentatives: [], jour: '2026-12-01', plan });
+  assert.equal(avant.aujourdhui.length + avant.retard.length, 0);
 });

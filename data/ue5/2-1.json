@@ -53,6 +53,11 @@
    "Équilibre : quantité offerte = quantité demandée.",
    "CPP = 5 conditions → agents preneurs de prix → optimum de Pareto.",
    "Schumpeter : l'innovation donne un pouvoir de marché temporaire, moteur du progrès."
+  ],
+  "savoirFaire": [
+   "Calculer le prix et la quantité d'équilibre à partir des fonctions d'offre et de demande",
+   "Calculer et interpréter une élasticité-prix de la demande",
+   "Analyser l'effet d'un prix plafond ou plancher (pénurie, excédent)"
   ]
  },
  "questions": [

@@ -32,6 +32,11 @@
    "SQL et formules : syntaxe exacte, noms du schéma fourni.",
    "Gérer le temps selon le barème de chaque dossier.",
    "S'entraîner sur un vrai tableur et un vrai SGBD."
+  ],
+  "savoirFaire": [
+   "Relier chaque réponse au contexte de l'entreprise",
+   "Écrire une requête SQL simple avec la syntaxe exacte du schéma",
+   "Construire un plan de réponse argumenté à une question de gestion"
   ]
  },
  "questions": [

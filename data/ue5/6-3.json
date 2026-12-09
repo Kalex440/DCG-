@@ -62,6 +62,11 @@
    "Gini : 0 = égalité, 1 = inégalité maximale.",
    "Bismarck = assurance/cotisations ; Beveridge = universalité/impôt.",
    "Piketty : r > g → concentration du patrimoine."
+  ],
+  "savoirFaire": [
+   "Calculer un revenu disponible et un taux de prélèvement",
+   "Calculer et interpréter un rapport interdécile (D9/D1)",
+   "Comparer les logiques bismarckienne et beveridgienne"
   ]
  },
  "questions": [

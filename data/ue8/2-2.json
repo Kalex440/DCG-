@@ -40,6 +40,11 @@
    "WHERE filtre les lignes, HAVING filtre les groupes.",
    "LEFT JOIN garde toutes les lignes de gauche.",
    "UPDATE / DELETE sans WHERE = toute la table."
+  ],
+  "savoirFaire": [
+   "Écrire une requête avec jointure",
+   "Utiliser GROUP BY et HAVING pour des totaux par groupe",
+   "Trouver les lignes sans correspondance (LEFT JOIN ou NOT IN)"
   ]
  },
  "questions": [

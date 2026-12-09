@@ -7,7 +7,7 @@ const question = (i) => ({ q: `Question ${i} ?`, choix: ['a', 'b', 'c', 'd'], bo
 const chapitre = () => ({
   id: '1-1',
   titre: 'Titre',
-  fiche: { notions: [{ terme: 'Rareté', definition: 'déf' }], auteurs: [], aRetenir: ['x'] },
+  fiche: { notions: [{ terme: 'Rareté', definition: 'déf' }], auteurs: [], aRetenir: ['x'], savoirFaire: ['y'] },
   questions: Array.from({ length: 15 }, (_, i) => question(i)),
   exercices: Array.from({ length: 3 }, () => ({ enonce: 'e', corrige: 'c' })),
   annales: [],

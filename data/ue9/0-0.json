@@ -36,6 +36,11 @@
    "Montrer tous les calculs.",
    "Utiliser les comptes du plan fourni.",
    "Lire l'énoncé : HT ou TTC ? date ? taux ?"
+  ],
+  "savoirFaire": [
+   "Passer du TTC au HT et calculer la TVA (20 % et 8,5 %)",
+   "Passer une écriture équilibrée (débit = crédit)",
+   "Utiliser les bons comptes du plan comptable"
   ]
  },
  "questions": [

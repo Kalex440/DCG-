@@ -24,3 +24,24 @@ function idDuJour(jour, ids, config) {
   if (i < 0) i = jours.length - 1;
   return ids[Math.floor((i * ids.length) / jours.length)];
 }
+
+// Deux UE par jour, en alternance : Éco + Droit, puis SIG + Compta (le dimanche est libre).
+export const BINOMES = [['ue5', 'ue1'], ['ue8', 'ue9']];
+const binomeDe = (ue) => Math.max(0, BINOMES.findIndex((b) => b.includes(ue)));
+
+// Jours de révision réservés à une UE.
+export function joursUe(ue, plan) {
+  return joursDeRevision(plan.debut, plan.fin).filter((_, i) => i % BINOMES.length === binomeDe(ue));
+}
+
+// UE travaillées ce jour-là ([] le dimanche ou hors du plan).
+export function binomeDuJour(jour, plan) {
+  const i = joursDeRevision(plan.debut, plan.fin).indexOf(jour);
+  return i < 0 ? [] : BINOMES[i % BINOMES.length];
+}
+
+// Date prévue de chaque chapitre d'une UE, réparti sur les jours de cette UE.
+export function datesDuPlan(ids, plan, ue = 'ue5') {
+  const jours = joursUe(ue, plan);
+  return Object.fromEntries(ids.map((id, i) => [id, jours[Math.ceil((i * jours.length) / ids.length)] ?? jours.at(-1)]));
+}

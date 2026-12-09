@@ -36,6 +36,11 @@
    "775 prix de cession ; 675 VNC.",
    "Plus-value = 775 − 675.",
    "VMP : 767 gain, 667 perte ; PEPS ou CMP."
+  ],
+  "savoirFaire": [
+   "Calculer amortissements, VNC et plus ou moins-value de cession",
+   "Passer les écritures de cession (complément d'amortissement, 775, 675)",
+   "Calculer le résultat de cession de VMP par PEPS et par CMP"
   ]
  },
  "questions": [

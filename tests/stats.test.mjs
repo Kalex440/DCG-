@@ -22,11 +22,10 @@ test('joursDeTravail : jours distincts du mois en cours', () => {
 });
 
 test('calendrier : chapitres prévus en retard puis à venir, sans les chapitres validés', () => {
-  const plan = { debut: '2026-12-07', fin: '2026-12-12' }; // 6 jours de révision, 6 chapitres
-  const ues = [{ id: 'ue5', titre: 'Éco', chapitres: ['a', 'b', 'c', 'd', 'e', 'f'].map((id) => ({ id, titre: id.toUpperCase() })) }];
-  const chapitres = { a: { statut: 'Vu' } };
-  const c = calendrier(ues, chapitres, '2026-12-09', plan, 4);
-  assert.deepEqual(c.map((x) => [x.id, x.etat]), [['b', 'en retard'], ['c', "aujourd'hui"], ['d', 'à venir'], ['e', 'à venir']]);
+  const plan = { debut: '2026-12-07', fin: '2026-12-12' }; // l'Éco a 3 jours (07, 09, 11) : un jour sur deux
+  const ues = [{ id: 'ue5', titre: 'Éco', chapitres: ['a', 'b', 'c'].map((id) => ({ id, titre: id.toUpperCase() })) }];
+  const c = calendrier(ues, { a: { statut: 'Vu' } }, '2026-12-10', plan, 4);
+  assert.deepEqual(c.map((x) => [x.id, x.date, x.etat]), [['b', '2026-12-09', 'en retard'], ['c', '2026-12-11', 'à venir']]);
 });
 
 test('salutation selon l\'heure', () => {

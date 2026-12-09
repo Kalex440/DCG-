@@ -61,6 +61,11 @@
    "Chômeur BIT : sans emploi, disponible, en recherche active.",
    "Classique = coût du travail trop élevé ; keynésien = débouchés insuffisants.",
    "Numérique : destruction, création, polarisation."
+  ],
+  "savoirFaire": [
+   "Calculer taux d'activité, taux d'emploi et taux de chômage",
+   "Identifier un chômage classique, keynésien ou d'inadéquation et la politique adaptée",
+   "Appliquer la définition du chômeur au sens du BIT"
   ]
  },
  "questions": [

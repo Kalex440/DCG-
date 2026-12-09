@@ -1,6 +1,6 @@
 // Calculs pour le tableau de bord (fonctions pures, testées).
-import { lireCle } from './cles.js?v=1796789825';
-import { joursDeRevision } from './plan.js?v=1796789825';
+import { lireCle } from './cles.js?v=1796790251';
+import { datesDuPlan } from './plan.js?v=1796790251';
 
 const arrondi1 = (x) => Math.round(x * 10) / 10;
 
@@ -32,12 +32,12 @@ export function joursDeTravail(tentatives, aujourdhui) {
 
 // ues : [{ id, titre, chapitres: [{ id, titre }] }] ; chapitres : progrès par clé.
 export function calendrier(ues, chapitres, aujourdhui, plan, max = 5) {
-  const jours = joursDeRevision(plan.debut, plan.fin);
   const items = [];
   for (const u of ues) {
     const ids = u.chapitres.map((c) => c.id);
+    const dates = datesDuPlan(ids, plan, u.id);
     ids.forEach((id, i) => {
-      const premierJour = jours[Math.ceil((i * jours.length) / ids.length)] ?? jours.at(-1);
+      const premierJour = dates[id];
       const cleChap = u.id === 'ue5' ? id : `${u.id}/${id}`;
       if (chapitres[cleChap]?.statut === 'Vu') return;
       const etat = premierJour < aujourdhui ? 'en retard' : premierJour === aujourdhui ? "aujourd'hui" : 'à venir';

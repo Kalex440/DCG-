@@ -45,6 +45,11 @@
    "Clé étrangère (#) : référence la clé primaire d'une autre table.",
    "3FN : pas de dépendance transitive.",
    "Plusieurs à plusieurs → table de liaison avec clé composée."
+  ],
+  "savoirFaire": [
+   "Écrire les dépendances fonctionnelles d'une table",
+   "Normaliser une table jusqu'en 3FN",
+   "Construire un schéma relationnel avec clés primaires et étrangères"
   ]
  },
  "questions": [

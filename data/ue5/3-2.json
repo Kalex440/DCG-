@@ -53,6 +53,11 @@
    "Action = part du capital (dividende, droit de vote) ; obligation = titre de dette (intérêt).",
    "Les crédits font les dépôts : la banque crée de la monnaie en prêtant.",
    "Marché primaire = émission (financement réel) ; secondaire = liquidité."
+  ],
+  "savoirFaire": [
+   "Classer un financement : interne, direct (marchés) ou indirect (banque)",
+   "Expliquer la création monétaire lors d'un prêt bancaire et sa destruction au remboursement",
+   "Comparer action et obligation : rémunération, risque, droits"
   ]
  },
  "questions": [

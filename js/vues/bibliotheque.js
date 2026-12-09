@@ -1,8 +1,8 @@
 // Pages « Bibliothèque » et « Annales » : envoyer, ranger, ouvrir et supprimer des PDF.
-import { h } from '../dom.js?v=1796789825';
-import { chargerUes } from '../donnees.js?v=1796789825';
-import { SEAU, RUBRIQUES, chemin, verifierFichier, anneeValide, titreParDefaut, trier, filtrer, taille } from '../documents.js?v=1796789825';
-import { COURT, couleur } from './commun.js?v=1796789825';
+import { h } from '../dom.js?v=1796790251';
+import { chargerUes } from '../donnees.js?v=1796790251';
+import { SEAU, RUBRIQUES, chemin, verifierFichier, anneeValide, titreParDefaut, trier, filtrer, taille } from '../documents.js?v=1796790251';
+import { COURT, couleur } from './commun.js?v=1796790251';
 
 export async function bibliotheque({ auth }, rubrique) {
   const R = RUBRIQUES[rubrique];

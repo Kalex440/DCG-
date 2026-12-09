@@ -41,6 +41,11 @@
    "Écriture validée = définitive, correction par contre-passation.",
    "Facture électronique : réception 2026, émission PME 2027.",
    "Le comptable devient analyste et conseiller."
+  ],
+  "savoirFaire": [
+   "Appliquer les durées de conservation des documents (10 ans, 6 ans)",
+   "Corriger une écriture validée par contre-passation",
+   "Présenter avantages et risques de l'automatisation comptable"
   ]
  },
  "questions": [

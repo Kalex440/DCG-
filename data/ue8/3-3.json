@@ -41,6 +41,11 @@
    "IoT : capteurs → données → décisions.",
    "No-code : automatiser sans programmer.",
    "Ces technologies posent des questions de fiabilité, d'éthique et de protection des données."
+  ],
+  "savoirFaire": [
+   "Proposer la technologie émergente adaptée à un besoin (blockchain, ML, IoT)",
+   "Expliquer le rôle du machine learning sur un cas",
+   "Donner les points de vigilance d'un chatbot ou d'une IA"
   ]
  },
  "questions": [

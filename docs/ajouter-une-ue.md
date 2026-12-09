@@ -7,7 +7,7 @@ Mode d'emploi pour une nouvelle conversation Claude. Site : https://kalex440.git
 Une UE complète, au même niveau que l'UE 5 (`data/ue5/`) : un fichier JSON par chapitre du programme officiel, dans l'ordre du programme, plus un chapitre `0-0` « Méthode de l'épreuve et ressources ».
 
 Chaque chapitre contient :
-- une fiche : `notions` (terme + définition), `auteurs` (liste, peut être vide en compta/SIG), `aRetenir` ;
+- une fiche : `notions` (terme + définition), `auteurs` (liste, peut être vide en compta/SIG), `aRetenir`, `savoirFaire` (ce qu'il faut savoir faire, 3 ou 4 phrases à l'infinitif) ;
 - au moins 15 questions de QCM `{ q, choix[4], bonne (0-3), explication }` ;
 - au moins 3 exercices progressifs `{ enonce, corrige }` (en compta et SIG : exercices chiffrés, écritures, calculs) ;
 - `annales` : liens vers des pages officielles publiques (rapports du jury sur siec.education.fr).

@@ -45,6 +45,11 @@
    "Crédit-bail : redevances en 612.",
    "Exploitant 108 ; associé 455.",
    "Affacturage et escompte : obtenir de la trésorerie avant l'échéance des créances."
+  ],
+  "savoirFaire": [
+   "Calculer une annuité constante et construire le tableau d'amortissement d'un emprunt",
+   "Passer les écritures d'obtention et d'échéance d'un emprunt (164, 661)",
+   "Enregistrer crédit-bail et apports en compte courant"
   ]
  },
  "questions": [

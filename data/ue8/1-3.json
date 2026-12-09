@@ -45,6 +45,11 @@
    "HTTPS = HTTP chiffré.",
    "Extranet = intranet ouvert aux partenaires.",
    "VPN : accès distant chiffré."
+  ],
+  "savoirFaire": [
+   "Proposer une solution d'accès distant sécurisé (VPN)",
+   "Choisir entre intranet, extranet et internet",
+   "Expliquer le rôle du DNS, du switch et du routeur"
   ]
  },
  "questions": [

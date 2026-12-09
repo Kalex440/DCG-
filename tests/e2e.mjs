@@ -113,16 +113,17 @@ test('accueil : chapitre du jour et progression', async () => {
 
 test('accueil : check-list des missions du jour, barrée automatiquement', async () => {
   const p = await page({ sync: false, largeur: 1920 });
-  // 0-0 d'éco rattrapé aujourd'hui (QCM validé) ; 0-0 de droit toujours en retard.
+  // Le 10/12 est un jour SIG + Compta : 0-0 de SIG validé aujourd'hui, 0-0 de compta à faire.
   await p.addInitScript(() => {
-    localStorage.setItem('dcg.chap', JSON.stringify({ '0-0': { chapitre: '0-0', statut: 'Vu', meilleur_score: 80 } }));
-    localStorage.setItem('dcg.hist', JSON.stringify([{ chapitre: '0-0', question: '0-0#0', juste: true, date: '2026-12-10' }]));
+    localStorage.setItem('dcg.chap', JSON.stringify({ 'ue8/0-0': { chapitre: 'ue8/0-0', statut: 'Vu', meilleur_score: 80 } }));
+    localStorage.setItem('dcg.hist', JSON.stringify([{ chapitre: 'ue8/0-0', question: 'ue8/0-0#0', juste: true, date: '2026-12-10' }]));
   });
   await p.goto(BASE);
   const carte = p.locator('.missions');
-  await carte.getByText('À savoir absolument').waitFor();
-  assert.ok(await carte.locator('li.fait', { hasText: 'Méthode' }).count() >= 1, 'retard rattrapé barré');
-  assert.ok(await carte.locator('li:not(.fait)', { hasText: 'UE 1 Droit' }).count() >= 1);
+  await carte.getByText('À savoir faire absolument').waitFor();
+  assert.equal(await carte.locator('li.fait', { hasText: 'UE 8 SIG · validé' }).count(), 1, 'chapitre validé barré');
+  assert.equal(await carte.locator('li:not(.fait)', { hasText: 'UE 9 Compta · à faire' }).count(), 1);
+  assert.equal(await carte.locator('li', { hasText: 'UE 5 Éco · à faire' }).count(), 0, 'pas d\'éco un jour SIG + Compta');
   const boite = await carte.boundingBox();
   const deco = await p.getByText('Déconnexion').boundingBox();
   assert.ok(boite.y > deco.y && boite.x + boite.width > deco.x, 'carte sous la barre de connexion, à droite');
@@ -132,7 +133,7 @@ test('accueil : check-list des missions du jour, barrée automatiquement', async
   await carte.locator('button.case:not([disabled])').first().click();
   assert.notEqual(await carte.locator('.missions-score strong').innerText(), avant);
   await p.reload();
-  await carte.getByText('À savoir absolument').waitFor();
+  await carte.getByText('À savoir faire absolument').waitFor();
   assert.equal(await carte.locator('button.case[aria-pressed="true"]:not([disabled])').count(), 1);
   assert.deepEqual(p.erreurs, []);
 });

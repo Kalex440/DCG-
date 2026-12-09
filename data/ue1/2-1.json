@@ -49,6 +49,11 @@
    "Conservatoire < administration < disposition.",
    "Curatelle = assistance ; tutelle = représentation.",
    "Acte fait seul par un incapable hors de ses pouvoirs : nullité relative."
+  ],
+  "savoirFaire": [
+   "Classer des biens : meuble / immeuble, patrimonial / extrapatrimonial",
+   "Apprécier la validité d'un acte passé par un mineur ou un majeur protégé",
+   "Qualifier un acte : conservatoire, d'administration ou de disposition"
   ]
  },
  "questions": [

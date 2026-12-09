@@ -36,6 +36,11 @@
    "Protéger les formules, déverrouiller les saisies.",
    "Validation des données pour limiter les erreurs de saisie.",
    "VBA : Sub/End Sub, If/End If, For/Next."
+  ],
+  "savoirFaire": [
+   "Construire un jeu d'essai avec les cas limites",
+   "Écrire une macro VBA avec une boucle et une condition",
+   "Sécuriser une feuille : protection des formules et validation des données"
   ]
  },
  "questions": [

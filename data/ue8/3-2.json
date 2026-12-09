@@ -40,6 +40,11 @@
    "Saisie unique, données cohérentes et en temps réel.",
    "Paramétrage ≠ développement.",
    "Workflow et traçabilité améliorent le contrôle."
+  ],
+  "savoirFaire": [
+   "Identifier les problèmes d'un SI non intégré et proposer un PGI",
+   "Décrire un workflow de validation",
+   "Donner avantages et limites d'un PGI"
   ]
  },
  "questions": [

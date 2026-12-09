@@ -36,6 +36,11 @@
    "Citer les articles du Code civil ou du Code de commerce quand tu les connais.",
    "Une conclusion doit répondre clairement oui ou non, et dire ce que le client peut faire.",
    "Ne jamais réciter le cours sans l'appliquer aux faits."
+  ],
+  "savoirFaire": [
+   "Relever les faits utiles et écarter les faits inutiles",
+   "Formuler le problème juridique sous forme de question",
+   "Rédiger un syllogisme complet : faits → problème → règle → application → conclusion"
   ]
  },
  "questions": [

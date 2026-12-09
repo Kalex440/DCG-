@@ -57,6 +57,11 @@
    "Taux d'épargne = épargne / revenu disponible brut.",
    "Investissement de capacité, de productivité, de renouvellement.",
    "On investit si la rentabilité attendue dépasse le coût du financement."
+  ],
+  "savoirFaire": [
+   "Calculer un taux d'autofinancement et un besoin de financement",
+   "Décider d'un investissement en comparant rentabilité et taux d'intérêt",
+   "Calculer et interpréter un taux d'épargne"
   ]
  },
  "questions": [

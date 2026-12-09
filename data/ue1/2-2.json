@@ -58,6 +58,11 @@
    "Commerçant = actes de commerce, habituels, à titre professionnel.",
    "Conjoint qui travaille dans l'entreprise : collaborateur, salarié ou associé.",
    "Régime légal du mariage : communauté réduite aux acquêts."
+  ],
+  "savoirFaire": [
+   "Déterminer les biens saisissables d'un entrepreneur individuel",
+   "Qualifier une activité de commerciale, artisanale ou libérale",
+   "Déterminer si un bien est propre ou commun et la conséquence pour l'entreprise"
   ]
  },
  "questions": [

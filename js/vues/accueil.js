@@ -1,12 +1,12 @@
-import { h, aujourdhui } from '../dom.js?v=1796789825';
-import { cle, chargerQuestions } from '../donnees.js?v=1796789825';
-import { chapitrePourDate } from '../plan.js?v=1796789825';
-import { choisirRevision } from '../srs.js?v=1796789825';
-import { CONFIG } from '../config.js?v=1796789825';
-import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796789825';
-import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796789825';
-import { courbeNotes, anneau, illustration } from './graphique.js?v=1796789825';
-import { carteMissions } from './missions.js?v=1796789825';
+import { h, aujourdhui } from '../dom.js?v=1796790251';
+import { cle, chargerQuestions } from '../donnees.js?v=1796790251';
+import { missionsDuJour } from '../missions.js?v=1796790251';
+import { choisirRevision } from '../srs.js?v=1796790251';
+import { CONFIG } from '../config.js?v=1796790251';
+import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796790251';
+import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796790251';
+import { courbeNotes, anneau, illustration } from './graphique.js?v=1796790251';
+import { carteMissions } from './missions.js?v=1796790251';
 
 export async function accueil({ store, auth }) {
   const [ues, { tentatives, chapitres }] = await Promise.all([chargerTout(), store.lireTout()]);
@@ -18,7 +18,7 @@ export async function accueil({ store, auth }) {
   const total = ues.reduce((n, u) => n + u.chapitres.length, 0);
 
   // Chapitre du jour de chaque UE ; « cours en cours » = dernier chapitre commencé, sinon chapitre du jour de la 1re UE.
-  const duJour = ues.map((u) => ({ u, c: u.chapitres.find((c) => c.id === chapitrePourDate(jour, u.chapitres.map((x) => x.id), CONFIG).id) })).filter((x) => x.c);
+  const duJour = missionsDuJour({ ues, chapitres, tentatives, jour, plan: CONFIG }).aujourdhui.map((m) => { const u = ues.find((x) => x.id === m.ue); return { u, c: u.chapitres.find((c) => c.id === m.id) }; });
   const enCours = derniereEnCours(ues, tentatives, chapitres) || duJour[0];
   const avancement = enCours ? avancementChapitre(enCours.u, enCours.c, tentatives) : 0;
 
@@ -40,7 +40,7 @@ export async function accueil({ store, auth }) {
         h('div', {}, h('p', { class: 'muted', style: 'margin:0' }, 'Ton parcours vers 15/20'),
           h('p', { style: 'font-weight:800;font-size:1.1rem;margin:.2em 0' }, moy14 === null ? 'Pas encore de note' : `Moyenne des 14 derniers jours : ${moy14}/20`),
           h('div', { class: 'barre-prog' }, h('span', { style: `width:${moy14 === null ? 0 : Math.min(100, (moy14 / 15) * 100)}%;background:#16a34a` })),
-          duJour[0] ? h('p', { class: 'muted', style: 'margin:.4em 0 0' }, 'Chapitre du jour : ', h('strong', {}, `${COURT[duJour[0].u.id]} · ${duJour[0].c.titre}`)) : null)),
+          duJour.length ? h('p', { class: 'muted', style: 'margin:.4em 0 0' }, `Chapitre${duJour.length > 1 ? 's' : ''} du jour : `, duJour.map((d, i) => [i ? ' + ' : '', h('strong', {}, `${COURT[d.u.id]} · ${d.c.titre}`)])) : null)),
       stat('▶', '#dbeafe', String(tentatives.length), 'questions répondues'),
       stat('🏅', '#fef3c7', `${valides}/${total}`, 'chapitres validés'),
       stat('🔥', '#ffedd5', ((n) => `${n} jour${n > 1 ? 's' : ''}`)(joursDeTravail(tentatives, jour)), 'de travail ce mois-ci')),

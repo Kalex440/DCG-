@@ -49,6 +49,11 @@
    "Avoir : 609 / 709.",
    "Devises : 666 perte, 766 gain.",
    "Salaire : brut 641 = cotisations salariales + PAS + net."
+  ],
+  "savoirFaire": [
+   "Établir une facture avec remise, escompte et TVA puis passer l'écriture",
+   "Passer les écritures de paie (brut, cotisations, prélèvement à la source)",
+   "Enregistrer un écart de change (666 / 766) et calculer la TVA à décaisser"
   ]
  },
  "questions": [

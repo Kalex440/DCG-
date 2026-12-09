@@ -11,6 +11,7 @@ export function validerChapitre(c) {
   if (!f || !Array.isArray(f.notions) || !f.notions.length) e.push(`${id} : fiche.notions vide`);
   if (!f || !Array.isArray(f.auteurs)) e.push(`${id} : fiche.auteurs manquant`);
   if (!f || !Array.isArray(f.aRetenir) || !f.aRetenir.length) e.push(`${id} : fiche.aRetenir vide`);
+  if (!f || !Array.isArray(f.savoirFaire) || !f.savoirFaire.length) e.push(`${id} : fiche.savoirFaire vide`);
   const qs = Array.isArray(c?.questions) ? c.questions : [];
   if (qs.length < 15) e.push(`${id} : ${qs.length} questions (15 minimum)`);
   const vues = new Set();

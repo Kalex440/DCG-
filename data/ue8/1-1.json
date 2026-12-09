@@ -41,6 +41,11 @@
    "Qualité : accessible, exacte, actuelle, pertinente, exhaustive.",
    "Fonctions : collecter, traiter, stocker, diffuser, sécuriser.",
    "Le SI ≠ l'informatique : il inclut procédures et personnes."
+  ],
+  "savoirFaire": [
+   "Distinguer donnée, information et connaissance",
+   "Identifier le critère de qualité de l'information non respecté et sa conséquence",
+   "Donner un exemple de chaque fonction du SI dans une entreprise"
   ]
  },
  "questions": [

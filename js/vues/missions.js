@@ -1,9 +1,9 @@
 // Carte « Missions du jour » de l'accueil : check-list qui se barre toute seule.
-import { h } from '../dom.js?v=1796789825';
-import { chargerChapitre } from '../donnees.js?v=1796789825';
-import { missionsDuJour } from '../missions.js?v=1796789825';
-import { CONFIG } from '../config.js?v=1796789825';
-import { COURT } from './commun.js?v=1796789825';
+import { h } from '../dom.js?v=1796790251';
+import { chargerChapitre } from '../donnees.js?v=1796790251';
+import { missionsDuJour } from '../missions.js?v=1796790251';
+import { CONFIG } from '../config.js?v=1796790251';
+import { COURT } from './commun.js?v=1796790251';
 
 const MAX_RETARD = 6;
 const cleCoches = (jour) => `dcg.missions.${jour}`;
@@ -14,7 +14,7 @@ export async function carteMissions({ ues, chapitres, tentatives, jour }) {
   const base = { ues, chapitres, tentatives, jour, plan: CONFIG };
   const prevus = missionsDuJour(base).aujourdhui;
   const fiches = Object.fromEntries(await Promise.all(prevus.map(async (m) => {
-    try { return [m.cle, (await chargerChapitre(m.id, m.ue)).fiche?.aRetenir || []]; } catch { return [m.cle, []]; }
+    try { return [m.cle, (await chargerChapitre(m.id, m.ue)).fiche?.savoirFaire || []]; } catch { return [m.cle, []]; }
   })));
 
   const carte = h('section', { class: 'carte missions', 'aria-label': 'Missions du jour' });
@@ -35,19 +35,19 @@ export async function carteMissions({ ues, chapitres, tentatives, jour }) {
 
       ruban('Chapitres du jour'),
       m.aujourdhui.length ? h('ul', { class: 'missions-liste' }, m.aujourdhui.map((x) => ligneChapitre(x)))
-        : h('p', { class: 'missions-vide' }, 'Pas de nouveau chapitre prévu aujourd\'hui.'),
+        : h('p', { class: 'missions-vide' }, 'Jour de repos : pas de chapitre prévu.'),
 
       ruban(`À rattraper${m.retard.length ? ` (${m.retard.filter((x) => !x.fait).length})` : ''}`, 'retard'),
       m.retard.length ? h('ul', { class: 'missions-liste' }, m.retard.slice(0, MAX_RETARD).map((x) => ligneChapitre(x, true)),
         m.retard.length > MAX_RETARD ? h('li', { class: 'missions-plus' }, h('a', { href: '#/cours' }, `+ ${m.retard.length - MAX_RETARD} autres chapitres en retard →`)) : null)
         : h('p', { class: 'missions-vide' }, 'Aucun retard, continue comme ça !'),
 
-      ruban('À savoir absolument'),
+      ruban('À savoir faire absolument'),
       m.aSavoir.length ? h('ul', { class: 'missions-liste' }, m.aSavoir.map((x) => h('li', { class: x.fait ? 'fait' : '' },
         h('button', { type: 'button', class: 'case', 'aria-pressed': String(x.fait), disabled: x.auto,
-          title: x.auto ? 'Chapitre validé' : 'Cocher quand tu le sais par cœur', onclick: () => basculer(x.id) }, x.fait ? '✓' : ''),
+          title: x.auto ? 'Chapitre validé' : 'Cocher quand tu sais le faire', onclick: () => basculer(x.id) }, x.fait ? '✓' : ''),
         h('span', {}, h('small', {}, `${COURT[x.ue] || x.ue} · ${x.chapitre}`), x.texte))))
-        : h('p', { class: 'missions-vide' }, 'Rien de nouveau à apprendre aujourd\'hui.'),
+        : h('p', { class: 'missions-vide' }, 'Pas de savoir-faire prévu aujourd\'hui.'),
 
       h('p', { class: 'missions-note' }, 'Les chapitres se barrent quand tu valides le QCM (15/20 ou plus).')].filter(Boolean));
   };

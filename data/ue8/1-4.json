@@ -41,6 +41,11 @@
    "XML structure les données pour l'interopérabilité.",
    "Facture électronique : réception obligatoire depuis septembre 2026.",
    "DSN : déclaration sociale mensuelle dématérialisée."
+  ],
+  "savoirFaire": [
+   "Comparer une solution SaaS et un développement sur mesure",
+   "Écrire un document XML simple (ex. une facture)",
+   "Identifier la MOA et la MOE d'un projet"
   ]
  },
  "questions": [

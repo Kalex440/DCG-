@@ -36,6 +36,11 @@
    "Emploi au débit, ressource au crédit.",
    "Actif et charges : + au débit.",
    "Passif et produits : + au crédit."
+  ],
+  "savoirFaire": [
+   "Identifier l'emploi et la ressource d'une opération",
+   "Enregistrer une opération simple au débit et au crédit",
+   "Appliquer les règles de fonctionnement des comptes d'actif, passif, charges, produits"
   ]
  },
  "questions": [

@@ -41,6 +41,11 @@
    "RECHERCHEV(…;FAUX) pour une correspondance exacte.",
    "SOMME.SI / NB.SI pour des totaux sous condition.",
    "TCD pour synthétiser."
+  ],
+  "savoirFaire": [
+   "Écrire une formule avec référence absolue ($F$1) à recopier",
+   "Écrire une formule SI imbriquée (avec ET / OU)",
+   "Utiliser RECHERCHEV en correspondance exacte, SOMME.SI et NB.SI"
   ]
  },
  "questions": [

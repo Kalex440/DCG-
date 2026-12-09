@@ -41,6 +41,11 @@
    "Signature électronique : clé privée signe, clé publique vérifie.",
    "Sauvegarde 3-2-1 et tests de restauration.",
    "Le facteur humain est la première faille."
+  ],
+  "savoirFaire": [
+   "Identifier le critère DIC touché par un incident",
+   "Réagir à une fraude au président et proposer des mesures préventives",
+   "Proposer une politique de sauvegarde (règle 3-2-1)"
   ]
  },
  "questions": [

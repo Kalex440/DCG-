@@ -36,6 +36,11 @@
    "Coût = prix net + frais directement attribuables.",
    "Fournisseur d'immobilisation : 404 ; TVA : 44562.",
    "VMP : 503 / 506 ; revenus 764."
+  ],
+  "savoirFaire": [
+   "Calculer le coût d'acquisition d'une immobilisation et passer l'écriture (404, 44562)",
+   "Enregistrer l'achat de VMP et ses frais",
+   "Distinguer charge et immobilisation"
   ]
  },
  "questions": [

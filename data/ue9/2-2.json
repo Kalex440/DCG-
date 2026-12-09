@@ -36,6 +36,11 @@
    "Classes 1-5 = bilan ; 6-7 = résultat.",
    "Engagement : on enregistre à la facture, pas au paiement.",
    "Balance : total débits = total crédits."
+  ],
+  "savoirFaire": [
+   "Classer des comptes en bilan ou compte de résultat",
+   "Calculer le résultat et vérifier l'équilibre du bilan",
+   "Décrire le circuit journal → grand livre → balance → comptes annuels"
   ]
  },
  "questions": [

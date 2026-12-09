@@ -65,6 +65,11 @@
    "Solow : progrès technique exogène, « résidu ».",
    "Croissance endogène : Romer (recherche), Lucas (capital humain), Barro (infrastructures).",
    "Schumpeter : innovations en grappes, destruction créatrice."
+  ],
+  "savoirFaire": [
+   "Calculer la contribution de la productivité globale des facteurs (résidu de Solow)",
+   "Calculer une productivité horaire et son évolution",
+   "Distinguer croissance extensive et intensive, Solow et croissance endogène"
   ]
  },
  "questions": [

@@ -37,6 +37,11 @@
    "Passerelle exclusive = un seul chemin ; parallèle = tous les chemins.",
    "CRUD = créer, lire, modifier, supprimer.",
    "Moindre privilège."
+  ],
+  "savoirFaire": [
+   "Représenter un processus en BPMN (piscines, passerelles, flux)",
+   "Attribuer les droits CRUD selon les rôles",
+   "Écrire une instruction GRANT"
   ]
  },
  "questions": [

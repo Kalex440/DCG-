@@ -1,28 +1,28 @@
 // Check-list « Missions du jour » (fonctions pures, testées).
 // Une mission est barrée automatiquement quand le chapitre est validé (QCM ≥ 15/20).
-import { joursDeRevision } from './plan.js?v=1796789825';
-import { cle } from './cles.js?v=1796789825';
+import { datesDuPlan, binomeDuJour } from './plan.js?v=1796790251';
+import { cle } from './cles.js?v=1796790251';
 
-// Date prévue de chaque chapitre (même règle que le calendrier de l'accueil).
-export function datesDuPlan(ids, plan) {
-  const jours = joursDeRevision(plan.debut, plan.fin);
-  return Object.fromEntries(ids.map((id, i) => [id, jours[Math.ceil((i * jours.length) / ids.length)] ?? jours.at(-1)]));
-}
+export { datesDuPlan };
 
 // ues : [{ id, chapitres: [{ id, titre }] }] ; chapitres : progrès par clé ; tentatives : [{ chapitre, date }].
-// fiches : { cle: [phrases à retenir] } ; coches : Set des points « à savoir » cochés à la main.
-export function missionsDuJour({ ues, chapitres, tentatives, jour, plan, fiches = {}, coches = new Set(), maxSavoir = 3 }) {
+// fiches : { cle: [savoir-faire] } ; coches : Set des points « à savoir » cochés à la main.
+export function missionsDuJour({ ues, chapitres, tentatives, jour, plan, fiches = {}, coches = new Set(), maxSavoir = 4 }) {
   const vu = (k) => chapitres[k]?.statut === 'Vu';
   const travailleAujourdhui = new Set(tentatives.filter((t) => t.date === jour).map((t) => t.chapitre));
   const aujourdhui = [];
   const retard = [];
 
+  const binome = binomeDuJour(jour, plan);
+
   for (const u of ues) {
-    const dates = datesDuPlan(u.chapitres.map((c) => c.id), plan);
-    // Chapitre du jour = le dernier chapitre dont la date prévue est arrivée ; les précédents sont « en retard ».
+    const dates = datesDuPlan(u.chapitres.map((c) => c.id), plan, u.id);
+    // Chapitre du jour (UE du binôme du jour) = le dernier chapitre dont la date est arrivée.
+    // Les chapitres d'avant qui ne sont pas validés sont « en retard ».
     const courant = u.chapitres.findLastIndex((c) => dates[c.id] <= jour);
+    const duJour = binome.includes(u.id);
     u.chapitres.forEach((c, i) => {
-      if (i > courant) return;
+      if (i > courant || (i === courant && !duJour)) return;
       const k = cle(u.id, c.id);
       const m = { ue: u.id, id: c.id, titre: c.titre, cle: k, date: dates[c.id], fait: vu(k), enCours: chapitres[k]?.statut === 'En cours' };
       if (i === courant) aujourdhui.push(m);

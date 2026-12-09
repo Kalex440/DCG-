@@ -36,6 +36,11 @@
    "Externes : clients, fournisseurs, ESN, éditeurs.",
    "Data analyst = analyse ; data scientist = modèles prédictifs.",
    "RSSI = politique de sécurité."
+  ],
+  "savoirFaire": [
+   "Identifier le bon profil (data analyst, data scientist, RSSI, DSI) pour un besoin",
+   "Classer les acteurs du SI en internes et externes",
+   "Décrire le rôle du RSSI après un incident de sécurité"
   ]
  },
  "questions": [

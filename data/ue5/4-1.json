@@ -53,6 +53,11 @@
    "Volume ≈ valeur − inflation.",
    "PIB par les dépenses : C + I + ΔS + X − M.",
    "L'IDH combine santé, éducation et niveau de vie."
+  ],
+  "savoirFaire": [
+   "Calculer le PIB par les dépenses (C + I + ΔS + X − M)",
+   "Passer d'une croissance en valeur à une croissance en volume avec l'inflation",
+   "Donner les limites du PIB comme mesure du bien-être (IDH, environnement)"
   ]
  },
  "questions": [

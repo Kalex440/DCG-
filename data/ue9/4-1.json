@@ -41,6 +41,11 @@
    "Dépréciation de créance : sur le HT.",
    "Provision = passif incertain (15).",
    "CCA 486 / PCA 487 ; FNP 408 / FAE 418."
+  ],
+  "savoirFaire": [
+   "Calculer une dotation aux amortissements au prorata temporis",
+   "Passer les écritures de variation de stock",
+   "Passer CCA, PCA, FNP et dépréciation de créance"
   ]
  },
  "questions": [

@@ -37,6 +37,11 @@
    "SLA = engagement de niveau de service.",
    "Réversibilité : pouvoir récupérer ses données.",
    "Urbanisation : faire évoluer le SI par blocs."
+  ],
+  "savoirFaire": [
+   "Argumenter pour internaliser ou externaliser le SI",
+   "Calculer l'indisponibilité annuelle maximale à partir d'un SLA",
+   "Lister les clauses à vérifier dans un contrat SaaS (SLA, réversibilité, sécurité)"
   ]
  },
  "questions": [
