@@ -1,5 +1,5 @@
 // Chargement du contenu (fichiers JSON du dépôt).
-import { cle, lireCle } from './cles.js?v=1796792807';
+import { cle, lireCle } from './cles.js?v=1796793646';
 
 const cache = new Map();
 const charger = async (url) => {

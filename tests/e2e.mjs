@@ -108,6 +108,7 @@ test('accueil : chapitre du jour et progression', async () => {
   await p.getByText(/Chapitres? du jour/).first().waitFor();
   assert.ok((await p.locator('.phrase-jour').innerText()).length > 20, 'phrase de motivation du jour');
   assert.doesNotMatch(await p.locator('#app').innerText(), /object HTMLElement|undefined|null/);
+  assert.match(await p.locator('#app').innerText(), /0\/56\s+chapitres validés\s+il en reste 56/);
   assert.match(await p.locator('#app').innerText(), /\d+ ?%/);
   await p.screenshot({ path: '/tmp/dcg-accueil.png', fullPage: true });
   assert.deepEqual(p.erreurs, []);

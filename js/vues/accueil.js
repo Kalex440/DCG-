@@ -1,14 +1,14 @@
-import { h, aujourdhui } from '../dom.js?v=1796792807';
-import { cle, chargerQuestions } from '../donnees.js?v=1796792807';
-import { missionsDuJour } from '../missions.js?v=1796792807';
-import { choisirRevision } from '../srs.js?v=1796792807';
-import { CONFIG } from '../config.js?v=1796792807';
-import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796792807';
-import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796792807';
-import { courbeNotes, anneau, illustration } from './graphique.js?v=1796792807';
-import { carteMissions } from './missions.js?v=1796792807';
-import { phraseDuJour } from '../motivation.js?v=1796792807';
-import { dansLePlan } from '../plan.js?v=1796792807';
+import { h, aujourdhui } from '../dom.js?v=1796793646';
+import { cle, chargerQuestions } from '../donnees.js?v=1796793646';
+import { missionsDuJour } from '../missions.js?v=1796793646';
+import { choisirRevision } from '../srs.js?v=1796793646';
+import { CONFIG } from '../config.js?v=1796793646';
+import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796793646';
+import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796793646';
+import { courbeNotes, anneau, illustration } from './graphique.js?v=1796793646';
+import { carteMissions } from './missions.js?v=1796793646';
+import { phraseDuJour } from '../motivation.js?v=1796793646';
+import { dansLePlan } from '../plan.js?v=1796793646';
 
 export async function accueil({ store, auth }) {
   const [ues, { tentatives, chapitres }] = await Promise.all([chargerTout(), store.lireTout()]);
@@ -16,8 +16,11 @@ export async function accueil({ store, auth }) {
   const notes = notesParJour(tentatives);
   const recentes = tentatives.filter((t) => t.date >= decaler(jour, -13));
   const moy14 = recentes.length ? Math.round((recentes.filter((t) => t.juste).length / recentes.length) * 200) / 10 : null;
-  const valides = Object.values(chapitres).filter((c) => c.statut === 'Vu').length;
   const total = ues.reduce((n, u) => n + u.chapitres.length, 0);
+  // Carte « chapitres validés » : seulement les leçons du plan (sans les chapitres de méthode).
+  const lecons = ues.flatMap((u) => u.chapitres.filter(dansLePlan).map((c) => cle(u.id, c.id)));
+  const valides = lecons.filter((k) => chapitres[k]?.statut === 'Vu').length;
+  const reste = lecons.length - valides;
 
   // Chapitre du jour de chaque UE ; « cours en cours » = dernier chapitre commencé, sinon chapitre du jour de la 1re UE.
   const duJour = missionsDuJour({ ues, chapitres, tentatives, jour, plan: CONFIG }).aujourdhui.map((m) => { const u = ues.find((x) => x.id === m.ue); return { u, c: u.chapitres.find((c) => c.id === m.id) }; });
@@ -45,7 +48,7 @@ export async function accueil({ store, auth }) {
           h('div', { class: 'barre-prog' }, h('span', { style: `width:${moy14 === null ? 0 : Math.min(100, (moy14 / 15) * 100)}%;background:#16a34a` })),
           duJour.length ? h('p', { class: 'muted', style: 'margin:.4em 0 0' }, `Chapitre${duJour.length > 1 ? 's' : ''} du jour : `, duJour.flatMap((d, i) => [i ? ' + ' : null, h('strong', {}, `${COURT[d.u.id]} · ${d.c.titre}`)])) : null)),
       stat('▶', '#dbeafe', String(tentatives.length), 'questions répondues'),
-      stat('🏅', '#fef3c7', `${valides}/${total}`, 'chapitres validés'),
+      stat('🏅', '#fef3c7', `${valides}/${lecons.length}`, ['chapitres validés', h('br'), h('strong', { class: 'reste' }, reste ? `il en reste ${reste}` : 'tout est validé 🎉')]),
       stat('🔥', '#ffedd5', ((n) => `${n} jour${n > 1 ? 's' : ''}`)(joursDeTravail(tentatives, jour)), 'de travail ce mois-ci')),
 
     h('div', { class: 'grille-accueil' },
