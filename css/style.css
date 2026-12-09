@@ -305,3 +305,39 @@ button.avatar:hover,button.avatar[aria-expanded=true]{box-shadow:0 0 0 3px var(-
 .dash-legende{display:flex;gap:14px;font-size:.72rem;color:var(--d-gris)}
 .dash-legende i{display:inline-block;width:14px;height:0;margin-right:5px;vertical-align:middle;border-top:2px solid #fb923c}
 .dash-legende i.pointille{border-top:2px dashed #8b8b93}
+
+/* Roue fermée et examen blanc */
+.roue-fermee{text-align:center;padding:36px 20px}
+.roue-cadenas{font-size:3rem}
+.roue-fermee h2{margin:.3em 0}
+.examen-regles{margin:.4em 0 1em;padding-left:1.2em}.examen-regles li{margin:.3em 0}
+.examen-barre{position:sticky;top:0;z-index:20;display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:var(--nuit);color:#fff;border-radius:14px;padding:10px 16px;margin-bottom:16px;box-shadow:0 8px 20px rgba(16,29,66,.25)}
+.examen-barre .bouton{margin:0 0 0 auto;background:#f97316}
+.examen-barre .bouton:hover{background:#ea580c}
+.examen-temps{font-size:1.35rem;font-variant-numeric:tabular-nums}
+.examen-temps.urgent{color:#fca5a5;animation:clignote 1s steps(2) infinite}
+@keyframes clignote{50%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){.examen-temps.urgent{animation:none}}
+.examen-compteur{color:#cbd5e1;font-size:.9rem}
+.examen-question{border:0;margin:0 0 14px}
+.examen-question legend{float:left;width:100%;display:flex;gap:10px;font-weight:700;margin-bottom:10px;padding:0}
+.examen-num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--bleu-clair);color:var(--bleu-fonce);display:grid;place-items:center;font-size:.85rem}
+.examen-choix{clear:both;display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid #cbd5e1;border-radius:12px;margin:6px 0;cursor:pointer}
+.examen-choix:has(input:checked){border-color:var(--bleu);background:var(--bleu-clair)}
+.examen-choix input{margin-top:3px;accent-color:var(--bleu)}
+.examen-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.examen-actions button{background:none;border:1px solid #cbd5e1;border-radius:999px;padding:5px 12px;font:inherit;font-size:.85rem;cursor:pointer;color:var(--texte)}
+.examen-actions button:disabled{opacity:.6;cursor:default}
+.examen-indice{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:#fef9c3;color:#713f12}
+.examen-score{text-align:center}
+.examen-note{font-size:3rem;font-weight:800;color:var(--bleu)}
+.examen-corrige{border-left:5px solid #cbd5e1}
+.examen-corrige.ok{border-left-color:var(--vert)}.examen-corrige.ko{border-left-color:var(--rouge)}.examen-corrige.vide{border-left-color:#94a3b8}
+.examen-corrige-tete{display:flex;justify-content:space-between;gap:10px;margin-top:0}
+.examen-corrige-tete span{font-weight:800;white-space:nowrap}
+.examen-corrige ul{list-style:none;padding:0;margin:.4em 0}
+.examen-corrige li{padding:5px 10px;border-radius:8px;margin:3px 0}
+.examen-corrige li.bonne{background:#dcfce7;font-weight:600}.examen-corrige li.choisie{background:#fee2e2}
+[data-theme=sombre] .examen-choix,[data-theme=sombre] .examen-actions button{border-color:#334155}
+[data-theme=sombre] .examen-indice{background:#3a3210;color:#fde68a}
+[data-theme=sombre] .examen-corrige li.bonne{background:#0f3a24}[data-theme=sombre] .examen-corrige li.choisie{background:#4a1616}

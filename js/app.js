@@ -1,18 +1,19 @@
-import { h } from './dom.js?v=1796797513';
-import { creerStore } from './store.js?v=1796797513';
-import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796797513';
-import { accueil } from './vues/accueil.js?v=1796797513';
-import { seance } from './vues/seance.js?v=1796797513';
-import { revision } from './vues/revision.js?v=1796797513';
-import { progression } from './vues/progression.js?v=1796797513';
-import { drive } from './vues/drive.js?v=1796797513';
-import { cours } from './vues/cours.js?v=1796797513';
-import { badges } from './vues/badges.js?v=1796797513';
-import { bibliotheque } from './vues/bibliotheque.js?v=1796797513';
-import { dashboard } from './vues/dashboard.js?v=1796797513';
-import { roue } from './vues/roue.js?v=1796797513';
-import { boutonTheme } from './theme.js?v=1796797513';
-import { robot } from './vues/robot.js?v=1796797513';
+import { h } from './dom.js?v=1796798606';
+import { creerStore } from './store.js?v=1796798606';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796798606';
+import { accueil } from './vues/accueil.js?v=1796798606';
+import { seance } from './vues/seance.js?v=1796798606';
+import { revision } from './vues/revision.js?v=1796798606';
+import { progression } from './vues/progression.js?v=1796798606';
+import { drive } from './vues/drive.js?v=1796798606';
+import { cours } from './vues/cours.js?v=1796798606';
+import { badges } from './vues/badges.js?v=1796798606';
+import { bibliotheque } from './vues/bibliotheque.js?v=1796798606';
+import { dashboard } from './vues/dashboard.js?v=1796798606';
+import { roue } from './vues/roue.js?v=1796798606';
+import { examen } from './vues/examen.js?v=1796798606';
+import { boutonTheme } from './theme.js?v=1796798606';
+import { robot } from './vues/robot.js?v=1796798606';
 
 const app = document.getElementById('app');
 const auth = await initAuth();
@@ -47,6 +48,7 @@ async function afficher() {
       : route === 'bibliotheque' || route === 'annales' ? await bibliotheque(ctx, route)
       : route === 'dashboard' ? await dashboard(ctx)
       : route === 'roue' ? await roue(ctx)
+      : route === 'examen' && a && b ? await examen(ctx, a, b)
       : await accueil(ctx);
     app.replaceChildren(vue);
     for (const a of document.querySelectorAll('#menu a')) a.classList.toggle('actif', a.dataset.route === (route || ''));

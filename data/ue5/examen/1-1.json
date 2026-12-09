@@ -1,0 +1,846 @@
+{
+ "id": "1-1",
+ "titre": "Identifier l'objet de la science économique",
+ "questions": [
+  {
+   "q": "Quel problème fondamental la science économique étudie-t-elle ?",
+   "choix": [
+    "La fixation des prix par l'État",
+    "La circulation de la monnaie uniquement",
+    "L'abondance des ressources naturelles",
+    "La rareté des ressources face à des besoins illimités"
+   ],
+   "bonne": 3,
+   "indice": "Pourquoi faut-il faire des choix ?",
+   "explication": "Les ressources sont limitées alors que les besoins sont illimités : c'est la rareté qui oblige à arbitrer, objet même de l'économie."
+  },
+  {
+   "q": "Selon Lionel Robbins (1932), l'économie étudie :",
+   "choix": [
+    "l'histoire des crises financières",
+    "le comportement humain comme relation entre des fins et des moyens rares à usages alternatifs",
+    "les règles comptables des entreprises",
+    "la production industrielle d'un pays"
+   ],
+   "bonne": 1,
+   "indice": "Sa définition met en avant les « moyens rares ».",
+   "explication": "Robbins définit l'économie par la rareté des moyens et la multiplicité des fins : c'est la définition de référence."
+  },
+  {
+   "q": "Le coût d'opportunité d'un choix est :",
+   "choix": [
+    "la valeur de la meilleure option à laquelle on renonce",
+    "la somme de toutes les options possibles",
+    "le coût de production du bien",
+    "le prix payé en euros"
+   ],
+   "bonne": 0,
+   "indice": "Pense à ce que tu sacrifies en choisissant.",
+   "explication": "Choisir une option, c'est renoncer à la meilleure alternative : sa valeur est le coût d'opportunité."
+  },
+  {
+   "q": "Un étudiant renonce à un job payé 400 € pour réviser. Le coût d'opportunité de ses révisions est :",
+   "choix": [
+    "le prix de ses livres",
+    "400 €",
+    "0 €, car réviser est gratuit",
+    "400 € plus le prix des livres"
+   ],
+   "bonne": 1,
+   "indice": "Que perd-il en choisissant de réviser ?",
+   "explication": "Il renonce au salaire de 400 € : c'est la valeur de la meilleure option abandonnée."
+  },
+  {
+   "q": "Pourquoi chaque agent économique doit-il arbitrer ?",
+   "choix": [
+    "Parce que ses besoins sont limités",
+    "Parce que les prix sont fixes",
+    "Parce que ses ressources (temps, revenu) sont limitées",
+    "Parce que l'État l'y oblige"
+   ],
+   "bonne": 2,
+   "indice": "Lien entre rareté et choix.",
+   "explication": "La rareté des ressources (revenu, temps) impose des choix entre usages concurrents."
+  },
+  {
+   "q": "Quel agent économique a pour fonction principale de consommer ?",
+   "choix": [
+    "Les ménages",
+    "Les sociétés financières",
+    "Les administrations publiques",
+    "Les sociétés non financières"
+   ],
+   "bonne": 0,
+   "indice": "Qui achète les biens pour satisfaire ses besoins ?",
+   "explication": "Les ménages consomment, épargnent et offrent leur travail."
+  },
+  {
+   "q": "Quelle est la fonction principale des sociétés non financières ?",
+   "choix": [
+    "Redistribuer les revenus",
+    "Produire des biens et services marchands",
+    "Consommer des biens finaux",
+    "Financer l'économie"
+   ],
+   "bonne": 1,
+   "indice": "Ce sont les entreprises « classiques ».",
+   "explication": "Les SNF (entreprises industrielles, commerciales) produisent des biens et services destinés à être vendus."
+  },
+  {
+   "q": "Quelle est la fonction principale des sociétés financières (banques, assurances) ?",
+   "choix": [
+    "Produire des biens industriels",
+    "Fixer les impôts",
+    "Financer l'économie et collecter l'épargne",
+    "Produire des services non marchands"
+   ],
+   "bonne": 2,
+   "indice": "Elles mettent en relation épargnants et emprunteurs.",
+   "explication": "Les sociétés financières collectent l'épargne et accordent des financements (crédits, placements, assurance)."
+  },
+  {
+   "q": "Les administrations publiques produisent principalement :",
+   "choix": [
+    "des services non marchands et redistribuent les revenus",
+    "des crédits aux entreprises",
+    "des biens agricoles",
+    "des biens vendus à leur coût de production"
+   ],
+   "bonne": 0,
+   "indice": "Pense à l'école publique, l'hôpital public.",
+   "explication": "Les APU fournissent des services gratuits ou quasi gratuits (non marchands) financés par les prélèvements, et redistribuent."
+  },
+  {
+   "q": "Un service est dit non marchand lorsqu'il est :",
+   "choix": [
+    "produit par une entreprise privée",
+    "fourni gratuitement ou à un prix inférieur à la moitié de son coût de production",
+    "échangé contre de la monnaie",
+    "vendu avec un bénéfice"
+   ],
+   "bonne": 1,
+   "indice": "C'est le critère de la comptabilité nationale (50 %).",
+   "explication": "Un service non marchand est gratuit ou vendu à un prix économiquement non significatif (moins de 50 % du coût)."
+  },
+  {
+   "q": "Une association caritative qui aide les familles appartient au secteur :",
+   "choix": [
+    "des administrations publiques",
+    "des sociétés non financières",
+    "des sociétés financières",
+    "des institutions sans but lucratif au service des ménages (ISBLSM)"
+   ],
+   "bonne": 3,
+   "indice": "Elle ne cherche pas le profit et sert les ménages.",
+   "explication": "Les ISBLSM (associations, fondations) produisent des services non marchands pour les ménages."
+  },
+  {
+   "q": "En comptabilité nationale, le « reste du monde » regroupe :",
+   "choix": [
+    "les agents non résidents qui échangent avec les agents résidents",
+    "les régions françaises d'outre-mer",
+    "les ménages pauvres",
+    "les entreprises publiques"
+   ],
+   "bonne": 0,
+   "indice": "Il sert à retracer les échanges avec l'étranger.",
+   "explication": "Le reste du monde regroupe les non-résidents : il permet d'enregistrer exportations, importations et flux financiers internationaux."
+  },
+  {
+   "q": "La valeur ajoutée d'une entreprise se calcule ainsi :",
+   "choix": [
+    "Chiffre d'affaires − salaires",
+    "Production − consommations intermédiaires",
+    "Production + consommations intermédiaires",
+    "Bénéfice − impôts"
+   ],
+   "bonne": 1,
+   "indice": "On retire ce qui a été acheté à d'autres entreprises et transformé.",
+   "explication": "VA = production (ou CA) − consommations intermédiaires : c'est la richesse réellement créée par l'entreprise."
+  },
+  {
+   "q": "Les consommations intermédiaires sont :",
+   "choix": [
+    "les biens et services détruits ou transformés au cours de la production",
+    "les salaires versés",
+    "les machines achetées par l'entreprise",
+    "les biens achetés par les ménages"
+   ],
+   "bonne": 0,
+   "indice": "La farine pour un boulanger, l'électricité…",
+   "explication": "Ce sont les intrants utilisés et transformés pendant la production (matières premières, énergie, services achetés)."
+  },
+  {
+   "q": "Une machine achetée par une entreprise fait-elle partie des consommations intermédiaires ?",
+   "choix": [
+    "Oui, toujours",
+    "Non, c'est un investissement (FBCF) utilisé sur plusieurs cycles",
+    "Oui, si elle coûte moins de 10 000 €",
+    "Non, c'est une consommation finale"
+   ],
+   "bonne": 1,
+   "indice": "Elle n'est pas détruite en un seul cycle de production.",
+   "explication": "Les biens durables utilisés plus d'un an relèvent de la formation brute de capital fixe, pas des consommations intermédiaires."
+  },
+  {
+   "q": "Un garage facture 50 000 € de réparations et achète 18 000 € de pièces et d'énergie. Sa valeur ajoutée est :",
+   "choix": [
+    "68 000 €",
+    "18 000 €",
+    "32 000 €",
+    "50 000 €"
+   ],
+   "bonne": 2,
+   "indice": "Production − consommations intermédiaires.",
+   "explication": "VA = 50 000 − 18 000 = 32 000 €."
+  },
+  {
+   "q": "Une boulangerie : CA 180 000 €, consommations intermédiaires 60 000 €, salaires et cotisations 70 000 €, impôts sur la production 5 000 €. Sa VA est :",
+   "choix": [
+    "45 000 €",
+    "180 000 €",
+    "120 000 €",
+    "110 000 €"
+   ],
+   "bonne": 2,
+   "indice": "Les salaires ne se retirent pas pour calculer la VA.",
+   "explication": "VA = 180 000 − 60 000 = 120 000 € ; les salaires sont une part de la VA, pas une consommation intermédiaire."
+  },
+  {
+   "q": "Avec les mêmes chiffres (VA 120 000 €, salaires 70 000 €, impôts sur la production 5 000 €), l'EBE est :",
+   "choix": [
+    "45 000 €",
+    "60 000 €",
+    "115 000 €",
+    "50 000 €"
+   ],
+   "bonne": 0,
+   "indice": "EBE = VA − rémunération des salariés − impôts sur la production.",
+   "explication": "EBE = 120 000 − 70 000 − 5 000 = 45 000 €."
+  },
+  {
+   "q": "La part des salaires dans la valeur ajoutée de cette boulangerie (salaires 70 000 €, VA 120 000 €) est d'environ :",
+   "choix": [
+    "39 %",
+    "70 %",
+    "42 %",
+    "58 %"
+   ],
+   "bonne": 3,
+   "indice": "Salaires / VA × 100.",
+   "explication": "70 000 / 120 000 ≈ 0,583, soit environ 58 %."
+  },
+  {
+   "q": "L'excédent brut d'exploitation (EBE) rémunère principalement :",
+   "choix": [
+    "les fournisseurs",
+    "l'État",
+    "les salariés",
+    "le capital (profit, investissement, remboursements)"
+   ],
+   "bonne": 3,
+   "indice": "C'est ce qui reste à l'entreprise.",
+   "explication": "L'EBE est la part de la VA qui revient aux apporteurs de capitaux et finance l'investissement."
+  },
+  {
+   "q": "La répartition primaire de la valeur ajoutée se fait entre :",
+   "choix": [
+    "les salariés, les apporteurs de capitaux et l'État",
+    "les fournisseurs et les clients",
+    "les ménages et les banques uniquement",
+    "l'État et les collectivités locales"
+   ],
+   "bonne": 0,
+   "indice": "Trois parts : travail, capital, impôts.",
+   "explication": "La VA se partage en rémunération des salariés, EBE (capital) et impôts sur la production (État)."
+  },
+  {
+   "q": "Les cotisations sociales patronales font partie de :",
+   "choix": [
+    "la rémunération des salariés dans la valeur ajoutée",
+    "les consommations intermédiaires",
+    "l'EBE",
+    "des impôts sur les produits"
+   ],
+   "bonne": 0,
+   "indice": "Elles sont liées au travail.",
+   "explication": "La rémunération des salariés comprend salaires bruts et cotisations patronales."
+  },
+  {
+   "q": "La somme des valeurs ajoutées de toutes les unités résidentes permet d'obtenir :",
+   "choix": [
+    "le chiffre d'affaires national",
+    "la masse monétaire",
+    "la consommation finale",
+    "l'essentiel du PIB"
+   ],
+   "bonne": 3,
+   "indice": "PIB = somme des VA + impôts sur les produits − subventions.",
+   "explication": "Le PIB est essentiellement la somme des VA, à laquelle on ajoute les impôts nets sur les produits."
+  },
+  {
+   "q": "Pourquoi additionner les chiffres d'affaires de toutes les entreprises surestimerait-il la richesse créée ?",
+   "choix": [
+    "Parce que les prix augmentent",
+    "Parce que certaines entreprises sont étrangères",
+    "Parce qu'on compterait plusieurs fois les consommations intermédiaires",
+    "Parce que l'État prélève des impôts"
+   ],
+   "bonne": 2,
+   "indice": "La farine est comptée chez le meunier et chez le boulanger.",
+   "explication": "Additionner les CA compte plusieurs fois les mêmes biens intermédiaires : la VA évite ces doubles comptes."
+  },
+  {
+   "q": "Le secteur primaire regroupe :",
+   "choix": [
+    "les services financiers",
+    "l'agriculture, la pêche et l'exploitation forestière",
+    "l'industrie manufacturière",
+    "le commerce"
+   ],
+   "bonne": 1,
+   "indice": "Activités qui exploitent directement la nature.",
+   "explication": "Le primaire = activités d'extraction de ressources naturelles (agriculture, pêche, sylviculture ; parfois mines)."
+  },
+  {
+   "q": "Le secteur secondaire regroupe :",
+   "choix": [
+    "l'enseignement et la santé",
+    "l'agriculture",
+    "les transports",
+    "l'industrie et la construction"
+   ],
+   "bonne": 3,
+   "indice": "Transformation de matières premières.",
+   "explication": "Le secondaire correspond aux activités de transformation : industrie, BTP, énergie."
+  },
+  {
+   "q": "Le secteur tertiaire regroupe :",
+   "choix": [
+    "l'agriculture et la pêche",
+    "les services (commerce, transport, santé, finance…)",
+    "la construction",
+    "l'industrie lourde"
+   ],
+   "bonne": 1,
+   "indice": "Tout ce qui n'est ni agriculture ni industrie.",
+   "explication": "Le tertiaire rassemble l'ensemble des activités de services, marchands et non marchands."
+  },
+  {
+   "q": "Qui a proposé le classement de l'économie en trois secteurs ?",
+   "choix": [
+    "Adam Smith",
+    "Colin Clark (1940)",
+    "Karl Marx",
+    "John Maynard Keynes"
+   ],
+   "bonne": 1,
+   "indice": "Économiste australien, années 1940.",
+   "explication": "Colin Clark distingue primaire, secondaire et tertiaire et observe le déplacement des emplois vers le tertiaire."
+  },
+  {
+   "q": "Jean Fourastié parle du « grand espoir du XXe siècle » car :",
+   "choix": [
+    "l'industrie va absorber tous les emplois",
+    "le chômage va disparaître grâce à l'État",
+    "l'agriculture redevient le premier employeur",
+    "les gains de productivité font passer la population active vers le tertiaire"
+   ],
+   "bonne": 3,
+   "indice": "Le tertiaire serait moins exposé aux gains de productivité.",
+   "explication": "Pour Fourastié, le progrès technique libère des emplois dans l'agriculture et l'industrie, qui se déversent vers les services."
+  },
+  {
+   "q": "La tertiarisation désigne :",
+   "choix": [
+    "la baisse du nombre d'entreprises",
+    "le retour de l'agriculture",
+    "la hausse de la part des services dans l'emploi et la production",
+    "la hausse des impôts"
+   ],
+   "bonne": 2,
+   "indice": "Le mot vient de « tertiaire ».",
+   "explication": "La tertiarisation est la montée en puissance des services dans l'économie."
+  },
+  {
+   "q": "Aujourd'hui en France, les services représentent environ :",
+   "choix": [
+    "les trois quarts ou plus des emplois",
+    "10 % des emplois",
+    "la moitié des emplois",
+    "un tiers des emplois"
+   ],
+   "bonne": 0,
+   "indice": "C'est la grande majorité.",
+   "explication": "Les services regroupent environ 3/4 à 4/5 des emplois en France."
+  },
+  {
+   "q": "La désindustrialisation correspond à :",
+   "choix": [
+    "la nationalisation des usines",
+    "la disparition totale de l'industrie",
+    "la baisse relative de la part de l'industrie dans l'emploi et la VA",
+    "la hausse des emplois industriels"
+   ],
+   "bonne": 2,
+   "indice": "« Relative » est le mot clé.",
+   "explication": "La part de l'industrie diminue dans l'emploi et la VA, même si la production industrielle peut continuer à croître."
+  },
+  {
+   "q": "Laquelle n'est PAS une cause de la désindustrialisation ?",
+   "choix": [
+    "L'évolution de la demande vers les services",
+    "Les gains de productivité industriels",
+    "L'externalisation de services vers des prestataires",
+    "La baisse de la productivité dans l'industrie"
+   ],
+   "bonne": 3,
+   "indice": "Une cause est « à l'envers ».",
+   "explication": "C'est la hausse (et non la baisse) de la productivité industrielle qui réduit les besoins en main-d'œuvre."
+  },
+  {
+   "q": "Une usine confie désormais son nettoyage à une entreprise spécialisée. Statistiquement, cela :",
+   "choix": [
+    "ne change rien aux statistiques",
+    "crée des emplois agricoles",
+    "augmente les emplois industriels",
+    "transfère des emplois de l'industrie vers les services"
+   ],
+   "bonne": 3,
+   "indice": "Le prestataire de nettoyage est une entreprise de services.",
+   "explication": "L'externalisation reclasse ces emplois dans le tertiaire : c'est une partie de la désindustrialisation statistique."
+  },
+  {
+   "q": "Pourquoi la désindustrialisation n'est-elle pas forcément une perte de richesse ?",
+   "choix": [
+    "Car l'État compense toutes les pertes",
+    "Car la productivité industrielle augmente et les emplois se déplacent vers des services créateurs de valeur",
+    "Car les services ne sont pas comptés dans le PIB",
+    "Car l'industrie ne crée aucune richesse"
+   ],
+   "bonne": 1,
+   "indice": "Pense à Fourastié.",
+   "explication": "On produit autant ou plus avec moins de travailleurs ; la richesse créée peut augmenter, dans les services notamment."
+  },
+  {
+   "q": "Quel exemple illustre le mieux une consommation finale ?",
+   "choix": [
+    "Une usine achète une machine",
+    "Une entreprise achète de l'acier pour fabriquer des voitures",
+    "Une banque accorde un crédit",
+    "Un ménage achète un réfrigérateur pour son usage"
+   ],
+   "bonne": 3,
+   "indice": "Le bien sort du circuit de production.",
+   "explication": "La consommation finale satisfait directement les besoins des ménages ; l'acier serait une consommation intermédiaire, la machine un investissement."
+  },
+  {
+   "q": "Les besoins humains sont considérés comme illimités parce que :",
+   "choix": [
+    "les ressources sont abondantes",
+    "les prix baissent toujours",
+    "de nouveaux besoins apparaissent dès que les anciens sont satisfaits",
+    "l'État les fixe chaque année"
+   ],
+   "bonne": 2,
+   "indice": "Pense aux nouveaux produits technologiques.",
+   "explication": "Les besoins se renouvellent et se multiplient sans cesse, alors que les ressources restent limitées."
+  },
+  {
+   "q": "Un bien économique se distingue d'un bien libre (comme l'air) parce qu'il est :",
+   "choix": [
+    "fourni par la nature sans effort",
+    "rare et nécessite un travail de production",
+    "toujours produit par l'État",
+    "gratuit et abondant"
+   ],
+   "bonne": 1,
+   "indice": "L'air est disponible en abondance.",
+   "explication": "Un bien économique est rare, donc il a un coût et un prix ; un bien libre est abondant et gratuit."
+  },
+  {
+   "q": "Quelle situation illustre un arbitrage ?",
+   "choix": [
+    "Un salarié reçoit son salaire",
+    "L'État publie une loi",
+    "Une banque calcule des intérêts",
+    "Une entreprise choisit entre embaucher ou acheter une machine avec le même budget"
+   ],
+   "bonne": 3,
+   "indice": "Un arbitrage = choisir entre des usages concurrents d'une ressource.",
+   "explication": "Avec un budget limité, l'entreprise doit choisir entre deux usages : c'est un arbitrage."
+  },
+  {
+   "q": "La microéconomie étudie :",
+   "choix": [
+    "les comportements des agents individuels (ménage, entreprise)",
+    "uniquement les politiques de l'État",
+    "les relations internationales",
+    "les grands agrégats comme le PIB et le chômage"
+   ],
+   "bonne": 0,
+   "indice": "« Micro » = petit.",
+   "explication": "La microéconomie analyse les décisions individuelles et les marchés particuliers."
+  },
+  {
+   "q": "La macroéconomie étudie :",
+   "choix": [
+    "la comptabilité d'une PME",
+    "les grands agrégats (PIB, inflation, chômage, croissance)",
+    "le comportement d'un seul consommateur",
+    "la gestion interne d'une entreprise"
+   ],
+   "bonne": 1,
+   "indice": "« Macro » = grand.",
+   "explication": "La macroéconomie raisonne au niveau de l'économie nationale ou mondiale."
+  },
+  {
+   "q": "Les ménages participent à la production en :",
+   "choix": [
+    "offrant leur force de travail",
+    "votant le budget de l'État",
+    "fixant les taux d'intérêt",
+    "produisant des services non marchands"
+   ],
+   "bonne": 0,
+   "indice": "Que vendent-ils aux entreprises ?",
+   "explication": "Les ménages offrent leur travail (et parfois leur épargne) ; ils reçoivent des revenus en échange."
+  },
+  {
+   "q": "Un entrepreneur individuel (plombier à son compte) est classé, en comptabilité nationale, parmi :",
+   "choix": [
+    "les administrations publiques",
+    "les sociétés non financières",
+    "les ISBLSM",
+    "les ménages"
+   ],
+   "bonne": 3,
+   "indice": "Il n'a pas de personnalité morale distincte.",
+   "explication": "Les entrepreneurs individuels sont rattachés au secteur des ménages en comptabilité nationale."
+  },
+  {
+   "q": "Le circuit économique simplifié montre que :",
+   "choix": [
+    "seul l'État fait circuler la monnaie",
+    "les revenus versés par les entreprises reviennent sous forme de dépenses de consommation",
+    "les entreprises ne versent aucun revenu",
+    "l'argent est détruit à chaque achat"
+   ],
+   "bonne": 1,
+   "indice": "Flux réels et flux monétaires circulent en sens inverse.",
+   "explication": "Les entreprises versent des revenus aux ménages, qui les dépensent en achetant leur production : la boucle est bouclée."
+  },
+  {
+   "q": "Dans le circuit économique, les flux réels et les flux monétaires :",
+   "choix": [
+    "circulent en sens inverse",
+    "circulent dans le même sens",
+    "sont sans lien",
+    "n'existent qu'entre entreprises"
+   ],
+   "bonne": 0,
+   "indice": "Le bien va dans un sens, l'argent dans l'autre.",
+   "explication": "Quand un bien passe de l'entreprise au ménage, la monnaie passe du ménage à l'entreprise."
+  },
+  {
+   "q": "Un hôpital public qui soigne gratuitement produit :",
+   "choix": [
+    "un bien marchand",
+    "une consommation intermédiaire",
+    "un service non marchand",
+    "un service financier"
+   ],
+   "bonne": 2,
+   "indice": "Il n'est pas vendu à un prix couvrant son coût.",
+   "explication": "Les soins gratuits de l'hôpital public sont des services non marchands financés par les prélèvements obligatoires."
+  },
+  {
+   "q": "Les impôts sur la production (taxe foncière d'entreprise, CFE…) reviennent :",
+   "choix": [
+    "aux actionnaires",
+    "à l'État et aux collectivités",
+    "aux fournisseurs",
+    "aux salariés"
+   ],
+   "bonne": 1,
+   "indice": "C'est la part « publique » de la VA.",
+   "explication": "Ils constituent la part de la VA prélevée par les administrations publiques."
+  },
+  {
+   "q": "Si les salaires augmentent alors que la VA reste stable, l'EBE :",
+   "choix": [
+    "diminue",
+    "reste stable",
+    "double",
+    "augmente"
+   ],
+   "bonne": 0,
+   "indice": "Les parts se partagent un même gâteau.",
+   "explication": "À VA constante, plus de salaires signifie moins d'EBE : c'est le partage de la valeur ajoutée."
+  },
+  {
+   "q": "Le taux de marge d'une entreprise se mesure par :",
+   "choix": [
+    "VA / CA",
+    "EBE / VA",
+    "Salaires / CA",
+    "Impôts / EBE"
+   ],
+   "bonne": 1,
+   "indice": "Part du profit brut dans la richesse créée.",
+   "explication": "Le taux de marge = EBE / VA : il indique la part de la VA qui rémunère le capital."
+  },
+  {
+   "q": "Une entreprise a une VA de 200 000 € et un EBE de 60 000 €. Son taux de marge est :",
+   "choix": [
+    "30 %",
+    "3,3 %",
+    "60 %",
+    "20 %"
+   ],
+   "bonne": 0,
+   "indice": "EBE / VA × 100.",
+   "explication": "60 000 / 200 000 = 0,30, soit 30 %."
+  },
+  {
+   "q": "Le taux de valeur ajoutée (VA / CA) d'une entreprise de négoce est généralement :",
+   "choix": [
+    "nul",
+    "toujours supérieur à 90 %",
+    "égal à 100 %",
+    "faible, car elle revend surtout des marchandises achetées"
+   ],
+   "bonne": 3,
+   "indice": "Un commerçant transforme peu ce qu'il vend.",
+   "explication": "Le négoce achète pour revendre : les consommations intermédiaires sont élevées, donc le taux de VA est faible."
+  },
+  {
+   "q": "Une société de conseil a généralement un taux de valeur ajoutée :",
+   "choix": [
+    "négatif",
+    "élevé, car elle consomme peu de biens intermédiaires",
+    "très faible",
+    "identique à celui d'un supermarché"
+   ],
+   "bonne": 1,
+   "indice": "Sa richesse vient surtout du travail de ses consultants.",
+   "explication": "Les services intellectuels utilisent peu d'intrants : l'essentiel du CA est de la valeur ajoutée."
+  },
+  {
+   "q": "Quelle activité appartient au secteur secondaire ?",
+   "choix": [
+    "Une banque",
+    "Une entreprise de BTP qui construit des immeubles",
+    "Une école",
+    "Un agriculteur"
+   ],
+   "bonne": 1,
+   "indice": "Construction = transformation.",
+   "explication": "La construction (BTP) fait partie du secteur secondaire, avec l'industrie."
+  },
+  {
+   "q": "Un éleveur de La Réunion qui produit du lait appartient au secteur :",
+   "choix": [
+    "secondaire",
+    "tertiaire",
+    "quaternaire",
+    "primaire"
+   ],
+   "bonne": 3,
+   "indice": "Activité directement liée à la nature.",
+   "explication": "L'élevage, comme l'agriculture et la pêche, relève du secteur primaire."
+  },
+  {
+   "q": "Une sucrerie qui transforme la canne en sucre appartient au secteur :",
+   "choix": [
+    "non marchand",
+    "primaire",
+    "tertiaire",
+    "secondaire"
+   ],
+   "bonne": 3,
+   "indice": "Elle transforme une matière première.",
+   "explication": "La transformation industrielle de la canne relève du secondaire (industrie agroalimentaire)."
+  },
+  {
+   "q": "Un hôtel en bord de mer appartient au secteur :",
+   "choix": [
+    "primaire",
+    "secondaire",
+    "tertiaire",
+    "financier"
+   ],
+   "bonne": 2,
+   "indice": "Il vend un service.",
+   "explication": "L'hébergement et la restauration sont des services : secteur tertiaire."
+  },
+  {
+   "q": "L'expression « économie de services » signifie que :",
+   "choix": [
+    "les services sont gratuits",
+    "la majorité de la production et de l'emploi relève des services",
+    "l'État fournit tous les services",
+    "l'industrie a disparu"
+   ],
+   "bonne": 1,
+   "indice": "Lien avec la tertiarisation.",
+   "explication": "Une économie de services est une économie où le tertiaire domine l'emploi et la VA."
+  },
+  {
+   "q": "Pourquoi les gains de productivité sont-ils plus faibles dans certains services (coiffure, soins) ?",
+   "choix": [
+    "Parce qu'ils sont interdits par la loi",
+    "Parce qu'ils utilisent beaucoup de machines",
+    "Parce qu'ils reposent sur un temps de travail humain difficile à réduire",
+    "Parce qu'ils sont toujours non marchands"
+   ],
+   "bonne": 2,
+   "indice": "Combien de temps faut-il pour une coupe de cheveux ?",
+   "explication": "Ces services exigent une présence humaine : on ne peut pas facilement produire plus par heure (idée reprise par Fourastié)."
+  },
+  {
+   "q": "La rareté est une notion :",
+   "choix": [
+    "relative : une ressource est rare par rapport aux besoins",
+    "qui ne concerne que les matières premières",
+    "propre aux pays pauvres",
+    "absolue : un bien est rare s'il en reste peu"
+   ],
+   "bonne": 0,
+   "indice": "Rare par rapport à quoi ?",
+   "explication": "La rareté se mesure par rapport aux besoins : même un bien abondant peut être rare si les besoins sont supérieurs."
+  },
+  {
+   "q": "Le temps est-il une ressource rare ?",
+   "choix": [
+    "Non, il est illimité",
+    "Oui, car il est limité et doit être réparti entre plusieurs usages",
+    "Seulement pour les entreprises",
+    "Non, il n'a aucune valeur économique"
+   ],
+   "bonne": 1,
+   "indice": "Tu ne peux pas réviser et travailler en même temps.",
+   "explication": "Le temps disponible est limité : chaque heure utilisée à une activité est retirée à une autre (coût d'opportunité)."
+  },
+  {
+   "q": "Une ressource « à usages alternatifs » signifie que :",
+   "choix": [
+    "elle est renouvelable",
+    "elle peut servir à plusieurs utilisations différentes",
+    "elle appartient à l'État",
+    "elle ne sert qu'à un seul usage"
+   ],
+   "bonne": 1,
+   "indice": "Robbins insiste sur ce point.",
+   "explication": "Une même ressource (terre, argent, temps) peut être affectée à des emplois concurrents : il faut choisir."
+  },
+  {
+   "q": "La science économique est une science :",
+   "choix": [
+    "naturelle, comme la biologie",
+    "sociale, qui étudie des comportements humains",
+    "uniquement juridique",
+    "exacte, comme les mathématiques"
+   ],
+   "bonne": 1,
+   "indice": "Elle étudie les sociétés humaines.",
+   "explication": "L'économie est une science sociale : elle utilise des outils mathématiques mais étudie les comportements humains."
+  },
+  {
+   "q": "Les trois grandes opérations économiques sont :",
+   "choix": [
+    "produire, répartir et consommer",
+    "acheter, vendre et voler",
+    "importer, exporter et taxer",
+    "épargner, emprunter et rembourser"
+   ],
+   "bonne": 0,
+   "indice": "Cf. la définition de la science économique.",
+   "explication": "La science économique étudie la production, la répartition (des revenus) et la consommation des richesses."
+  },
+  {
+   "q": "La redistribution désigne :",
+   "choix": [
+    "la vente de biens d'occasion",
+    "les prélèvements et prestations qui modifient la répartition primaire des revenus",
+    "le remboursement d'un crédit",
+    "le partage de la VA entre salaires et profits"
+   ],
+   "bonne": 1,
+   "indice": "Elle intervient après la répartition primaire.",
+   "explication": "La redistribution (impôts, cotisations, prestations sociales) corrige la répartition primaire issue de la production."
+  },
+  {
+   "q": "Quel indicateur mesure la richesse créée par l'ensemble des producteurs d'un pays sur une année ?",
+   "choix": [
+    "Le chiffre d'affaires total",
+    "Le PIB",
+    "La balance commerciale",
+    "La masse monétaire"
+   ],
+   "bonne": 1,
+   "indice": "Produit intérieur brut.",
+   "explication": "Le PIB mesure la valeur de la production de biens et services finaux réalisée sur le territoire en un an."
+  },
+  {
+   "q": "Dans une économie, si la VA totale augmente plus vite que la population :",
+   "choix": [
+    "le niveau de vie baisse forcément",
+    "le chômage disparaît",
+    "la richesse créée par habitant augmente",
+    "les prix augmentent forcément"
+   ],
+   "bonne": 2,
+   "indice": "Pense au PIB par habitant.",
+   "explication": "PIB / population augmente : la production par habitant progresse (même si sa répartition peut être inégale)."
+  },
+  {
+   "q": "Les sociétés non financières peuvent être :",
+   "choix": [
+    "uniquement publiques",
+    "privées ou publiques, à condition de produire des biens et services marchands",
+    "uniquement des associations",
+    "uniquement des banques"
+   ],
+   "bonne": 1,
+   "indice": "Le critère est l'activité, pas le propriétaire.",
+   "explication": "Une entreprise publique comme une entreprise privée est une SNF si elle vend sa production à un prix significatif."
+  },
+  {
+   "q": "L'épargne des ménages correspond à :",
+   "choix": [
+    "l'argent emprunté à la banque",
+    "la part du revenu disponible non consommée",
+    "le total des impôts payés",
+    "la totalité du salaire brut"
+   ],
+   "bonne": 1,
+   "indice": "Revenu disponible − consommation.",
+   "explication": "Épargne = revenu disponible − consommation finale."
+  },
+  {
+   "q": "Un ménage a un revenu disponible de 2 500 € et consomme 2 200 €. Son taux d'épargne est :",
+   "choix": [
+    "12 %",
+    "88 %",
+    "30 %",
+    "300 %"
+   ],
+   "bonne": 0,
+   "indice": "Épargne / revenu disponible × 100.",
+   "explication": "Épargne = 300 € ; 300 / 2 500 = 0,12, soit 12 %."
+  },
+  {
+   "q": "Dans un sujet de DCG, pour illustrer la tertiarisation, il est pertinent de citer :",
+   "choix": [
+    "Kelsen et la pyramide des normes",
+    "Clark et Fourastié, avec la part des services dans l'emploi",
+    "Pacioli et la partie double",
+    "Robert Reix et le système d'information"
+   ],
+   "bonne": 1,
+   "indice": "Ce sont les auteurs de ce chapitre sur les secteurs.",
+   "explication": "Clark (trois secteurs) et Fourastié (déversement vers le tertiaire) sont les références attendues, appuyées sur des chiffres."
+  }
+ ]
+}

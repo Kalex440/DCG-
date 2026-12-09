@@ -67,7 +67,7 @@ export function createClient() {
   };
 }`;
 
-async function page({ connecte = true, sync = true, largeur = 375 } = {}) {
+async function page({ connecte = true, sync = true, largeur = 375, date = '2026-12-10T08:00:00' } = {}) {
   const ctx = await navigateur.newContext({ viewport: { width: largeur, height: largeur > 900 ? 940 : 800 } });
   await ctx.route('**/@supabase/supabase-js@2/+esm', (r) => r.fulfill({ contentType: 'application/javascript', body: FAUX_SUPABASE }));
   // Empreinte de test (testeur / secret-test) à la place de la vraie.
@@ -88,7 +88,7 @@ async function page({ connecte = true, sync = true, largeur = 375 } = {}) {
   if (connecte) await ctx.addInitScript(() => { localStorage.setItem('dcg.connecte', '1'); });
   if (connecte && sync) await ctx.addInitScript(() => { sessionStorage.setItem('faux', JSON.stringify({ user: { id: 'u-test', email: 'testeur@kalex440.github.io' } })); });
   const p = await ctx.newPage();
-  await p.clock.setFixedTime(new Date('2026-12-10T08:00:00'));
+  await p.clock.setFixedTime(new Date(date));
   const erreurs = [];
   p.on('pageerror', (e) => erreurs.push(e.message));
   p.erreurs = erreurs;
@@ -235,11 +235,57 @@ test('menu K : Dashboard et Roue de révision', async () => {
   await p.screenshot({ path: '/tmp/dcg-dashboard.png', fullPage: true });
   await k.click();
   await p.getByRole('menuitem', { name: 'Roue de révision' }).click();
-  await p.emulateMedia({ reducedMotion: 'reduce' });
-  await p.getByRole('button', { name: /Lancer la roue/ }).click();
-  await p.getByRole('link', { name: 'Faire la séance →' }).waitFor();
-  await p.screenshot({ path: '/tmp/dcg-roue.png' });
+  await p.getByText('La roue ouvre le samedi').waitFor();
+  await p.getByText('Encore 2 jours').waitFor();
   assert.deepEqual(p.erreurs, []);
+});
+
+test('samedi : roue des chapitres de la semaine, puis examen de 70 questions chronométré', async () => {
+  const p = await page({ sync: false, largeur: 1280, date: '2026-12-12T09:00:00' });
+  await p.goto(BASE + '#/roue');
+  await p.emulateMedia({ reducedMotion: 'reduce' });
+  await p.getByText('Sur la roue cette semaine (4)').waitFor();
+  await p.getByRole('button', { name: /Lancer la roue/ }).click();
+  await p.getByRole('link', { name: 'Passer l\'examen →' }).click();
+  await p.getByRole('button', { name: /Commencer le QCM/ }).click();
+  await p.locator('.examen-temps').getByText('90:00').waitFor();
+  assert.equal(await p.locator('.examen-question').count(), 70);
+  // Q1 : bonne réponse ; Q2 : bonne réponse après indice ; Q3 : mauvaise réponse ; le reste vide.
+  const bonnes = await p.evaluate(async () => {
+    const k = Object.keys(localStorage).find((x) => x.startsWith('dcg.examen.'));
+    const [, ue, id] = k.match(/dcg\.examen\.(ue\d)\/(.+)$/);
+    const ex = await (await fetch(`data/${ue}/examen/${id}.json`)).json();
+    return ex.questions.slice(0, 3).map((q) => q.bonne);
+  });
+  const q = (i) => p.locator(`#question-${i}`);
+  await q(0).locator('input').nth(bonnes[0]).check();
+  await q(1).getByRole('button', { name: '💡 Indice' }).click();
+  await q(1).locator('.examen-indice').waitFor();
+  await q(1).locator('input').nth(bonnes[1]).check();
+  await q(2).locator('input').nth((bonnes[2] + 1) % 4).check();
+  await p.getByText('3/70 répondues').waitFor();
+  await p.screenshot({ path: '/tmp/dcg-examen.png' });
+  // La copie survit à un rechargement (chrono non remis à zéro).
+  await p.reload();
+  await p.getByText('3/70 répondues').waitFor();
+  p.once('dialog', (d) => d.accept());
+  await p.getByRole('button', { name: 'Rendre ma copie' }).click();
+  await p.locator('.examen-note').waitFor();
+  // 1 + 0,5 − 0,5 = 1 point sur 70 → 0,3/20
+  assert.equal(await p.locator('.examen-note').innerText(), '0,3/20');
+  assert.match(await p.locator('.examen-score').innerText(), /1 point sur 70 · 1 juste · 1 juste avec indice · 1 fausse/);
+  await p.getByRole('button', { name: 'Voir seulement mes erreurs' }).click();
+  assert.equal(await p.locator('.examen-corrige').count(), 68);
+  await p.screenshot({ path: '/tmp/dcg-correction.png' });
+  await p.goto(BASE + '#/roue');
+  await p.getByText('Mes derniers examens').waitFor();
+  assert.deepEqual(p.erreurs, []);
+});
+
+test('examen fermé en semaine', async () => {
+  const p = await page({ sync: false });
+  await p.goto(BASE + '#/examen/ue5/1-1');
+  await p.getByText('s\'ouvrent le samedi').waitFor();
 });
 
 test('connexion : carte centrée dans l\'écran', async () => {

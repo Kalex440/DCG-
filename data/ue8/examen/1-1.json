@@ -1,0 +1,846 @@
+{
+ "id": "1-1",
+ "titre": "Appréhender le rôle du système d'information",
+ "questions": [
+  {
+   "q": "Selon Robert Reix, le système d'information est :",
+   "choix": [
+    "un ensemble organisé de ressources pour acquérir, traiter, stocker et communiquer des informations",
+    "un logiciel de gestion",
+    "l'ensemble des ordinateurs d'une entreprise",
+    "le service informatique"
+   ],
+   "bonne": 0,
+   "indice": "Sa définition insiste sur les ressources et les fonctions.",
+   "explication": "Pour Reix, le SI combine matériel, logiciels, données, procédures et personnes au service de l'information."
+  },
+  {
+   "q": "Le SI se confond-il avec l'informatique ?",
+   "choix": [
+    "Non, il exclut les ordinateurs",
+    "Oui, dans les PME",
+    "Oui, ce sont des synonymes",
+    "Non, il inclut aussi les procédures et les personnes"
+   ],
+   "bonne": 3,
+   "indice": "Un SI peut même exister sur papier.",
+   "explication": "L'informatique (système informatique) est un sous-ensemble du SI, qui comprend aussi les règles et les acteurs."
+  },
+  {
+   "q": "Une donnée est :",
+   "choix": [
+    "un fait brut, sans interprétation",
+    "une information assimilée qui permet d'agir",
+    "un logiciel",
+    "une décision stratégique"
+   ],
+   "bonne": 0,
+   "indice": "Exemple : « 152 ».",
+   "explication": "La donnée est l'élément brut ; elle devient information quand elle est mise en contexte."
+  },
+  {
+   "q": "« 152 commandes en novembre » est :",
+   "choix": [
+    "une donnée brute",
+    "une information",
+    "une connaissance",
+    "un processus"
+   ],
+   "bonne": 1,
+   "indice": "La donnée est mise en contexte.",
+   "explication": "Le chiffre 152 est interprété (commandes, novembre) : c'est une information."
+  },
+  {
+   "q": "« Les ventes doublent chaque novembre, il faut recruter des intérimaires » est :",
+   "choix": [
+    "une donnée",
+    "une connaissance",
+    "une procédure",
+    "une information"
+   ],
+   "bonne": 1,
+   "indice": "Elle permet d'agir.",
+   "explication": "La connaissance est une information assimilée et interprétée qui guide la décision."
+  },
+  {
+   "q": "Quel est l'ordre correct, du plus brut au plus élaboré ?",
+   "choix": [
+    "information → donnée → connaissance",
+    "donnée → information → connaissance",
+    "donnée → connaissance → information",
+    "connaissance → donnée → information"
+   ],
+   "bonne": 1,
+   "indice": "Du plus brut au plus élaboré.",
+   "explication": "La donnée est interprétée en information, qui est assimilée en connaissance."
+  },
+  {
+   "q": "Quelles sont les fonctions du SI ?",
+   "choix": [
+    "Acheter, stocker et vendre des marchandises",
+    "Recruter, former et payer",
+    "Produire, vendre et livrer",
+    "Collecter, traiter, stocker, diffuser et sécuriser l'information"
+   ],
+   "bonne": 3,
+   "indice": "Le cycle de vie de l'information.",
+   "explication": "Le SI collecte l'information, la traite, la stocke, la diffuse aux bons destinataires et la protège."
+  },
+  {
+   "q": "La saisie d'un bon de commande par un commercial relève de la fonction :",
+   "choix": [
+    "stocker",
+    "collecter",
+    "sécuriser",
+    "diffuser"
+   ],
+   "bonne": 1,
+   "indice": "Faire entrer l'information dans le SI.",
+   "explication": "La saisie fait entrer l'information dans le système : c'est la collecte."
+  },
+  {
+   "q": "Le calcul automatique du total d'une facture relève de la fonction :",
+   "choix": [
+    "stocker",
+    "traiter",
+    "diffuser",
+    "collecter"
+   ],
+   "bonne": 1,
+   "indice": "Transformer l'information.",
+   "explication": "Les calculs, tris et agrégations sont des traitements."
+  },
+  {
+   "q": "L'enregistrement des clients dans une base de données relève de la fonction :",
+   "choix": [
+    "diffuser",
+    "stocker",
+    "traiter",
+    "collecter"
+   ],
+   "bonne": 1,
+   "indice": "Conserver pour réutiliser.",
+   "explication": "La base de données conserve l'information pour un usage ultérieur : stockage (mémorisation)."
+  },
+  {
+   "q": "L'envoi d'un tableau de bord mensuel au directeur relève de la fonction :",
+   "choix": [
+    "collecter",
+    "stocker",
+    "traiter",
+    "diffuser"
+   ],
+   "bonne": 3,
+   "indice": "Transmettre aux bons destinataires.",
+   "explication": "Communiquer l'information aux utilisateurs concernés, c'est la diffuser."
+  },
+  {
+   "q": "La mise en place de sauvegardes et de mots de passe relève de la fonction :",
+   "choix": [
+    "diffuser",
+    "collecter",
+    "traiter",
+    "sécuriser"
+   ],
+   "bonne": 3,
+   "indice": "Protéger contre la perte et le vol.",
+   "explication": "La sécurisation garantit disponibilité, intégrité et confidentialité de l'information."
+  },
+  {
+   "q": "Les critères de qualité de l'information sont :",
+   "choix": [
+    "ancienneté, rareté, coût",
+    "accessibilité, exactitude, actualité, pertinence, exhaustivité",
+    "rapidité, prix, couleur, taille",
+    "volume, format, langue"
+   ],
+   "bonne": 1,
+   "indice": "Cinq critères.",
+   "explication": "Une information de qualité est accessible, exacte, à jour, pertinente et complète."
+  },
+  {
+   "q": "Une agence immobilière publie des annonces de biens déjà vendus. Quel critère n'est pas respecté ?",
+   "choix": [
+    "L'accessibilité",
+    "La sécurité",
+    "L'actualité",
+    "La pertinence"
+   ],
+   "bonne": 2,
+   "indice": "L'information est périmée.",
+   "explication": "L'information n'est plus à jour : le critère d'actualité n'est pas respecté (perte de crédibilité, clients mécontents)."
+  },
+  {
+   "q": "Un fichier clients contient des adresses erronées. Quel critère n'est pas respecté ?",
+   "choix": [
+    "L'accessibilité",
+    "L'exactitude (fiabilité)",
+    "L'actualité",
+    "L'exhaustivité"
+   ],
+   "bonne": 1,
+   "indice": "L'information est fausse.",
+   "explication": "Des données fausses nuisent à la fiabilité : courriers perdus, factures non reçues."
+  },
+  {
+   "q": "Un rapport de ventes oublie un magasin sur trois. Quel critère n'est pas respecté ?",
+   "choix": [
+    "L'exactitude",
+    "La pertinence",
+    "L'exhaustivité",
+    "L'actualité"
+   ],
+   "bonne": 2,
+   "indice": "Il manque des données.",
+   "explication": "L'information est incomplète : les décisions prises seront biaisées."
+  },
+  {
+   "q": "Un directeur reçoit chaque jour 200 pages de détails inutiles pour décider. Quel critère pose problème ?",
+   "choix": [
+    "La pertinence",
+    "L'exhaustivité",
+    "L'actualité",
+    "L'accessibilité"
+   ],
+   "bonne": 0,
+   "indice": "Trop d'informations inutiles.",
+   "explication": "L'information doit être adaptée au besoin du décideur : trop de détails nuit à la pertinence."
+  },
+  {
+   "q": "Les commerciaux ne peuvent pas consulter le stock depuis l'extérieur. Quel critère pose problème ?",
+   "choix": [
+    "La pertinence",
+    "L'exactitude",
+    "L'accessibilité",
+    "L'exhaustivité"
+   ],
+   "bonne": 2,
+   "indice": "L'information existe mais n'est pas disponible.",
+   "explication": "L'information doit être disponible au bon moment et au bon endroit pour ceux qui en ont besoin."
+  },
+  {
+   "q": "Le rôle opérationnel du SI consiste à :",
+   "choix": [
+    "définir la stratégie à 10 ans",
+    "gérer les opérations quotidiennes (commandes, factures, paie)",
+    "choisir les marchés à conquérir",
+    "fixer les objectifs annuels"
+   ],
+   "bonne": 1,
+   "indice": "Le court terme, le quotidien.",
+   "explication": "Au niveau opérationnel, le SI supporte l'activité courante."
+  },
+  {
+   "q": "Le rôle tactique (de pilotage) du SI consiste à :",
+   "choix": [
+    "contrôler et piloter à moyen terme (tableaux de bord, budgets)",
+    "imprimer les bulletins de paie",
+    "saisir les commandes",
+    "fixer la mission de l'entreprise"
+   ],
+   "bonne": 0,
+   "indice": "Niveau du management intermédiaire.",
+   "explication": "Le SI fournit des indicateurs pour piloter et contrôler l'activité."
+  },
+  {
+   "q": "Le rôle stratégique du SI consiste à :",
+   "choix": [
+    "enregistrer les factures",
+    "gérer les congés",
+    "aider aux grandes décisions de long terme",
+    "calculer la TVA"
+   ],
+   "bonne": 2,
+   "indice": "Ex. : ouvrir un nouveau marché.",
+   "explication": "Le SI apporte des informations (internes et externes) pour éclairer les choix stratégiques."
+  },
+  {
+   "q": "Un tableau de bord commercial mensuel sert surtout le niveau :",
+   "choix": [
+    "tactique (pilotage)",
+    "stratégique uniquement",
+    "technique",
+    "opérationnel"
+   ],
+   "bonne": 0,
+   "indice": "Suivi et contrôle.",
+   "explication": "Le tableau de bord permet de suivre les résultats et de corriger les écarts : c'est du pilotage."
+  },
+  {
+   "q": "La décision d'implanter une filiale en Afrique relève du niveau :",
+   "choix": [
+    "technique",
+    "tactique",
+    "opérationnel",
+    "stratégique"
+   ],
+   "bonne": 3,
+   "indice": "Long terme, engage l'entreprise.",
+   "explication": "C'est une décision de long terme qui engage l'avenir de l'entreprise."
+  },
+  {
+   "q": "L'édition des bulletins de paie relève du niveau :",
+   "choix": [
+    "tactique",
+    "stratégique",
+    "opérationnel",
+    "politique"
+   ],
+   "bonne": 2,
+   "indice": "Tâche courante et répétitive.",
+   "explication": "La paie est une opération quotidienne/mensuelle de gestion."
+  },
+  {
+   "q": "Les ressources du SI comprennent :",
+   "choix": [
+    "uniquement les personnes",
+    "uniquement les logiciels",
+    "uniquement le matériel",
+    "matériel, logiciels, données, procédures et personnes"
+   ],
+   "bonne": 3,
+   "indice": "Cinq types de ressources.",
+   "explication": "Le SI mobilise des ressources techniques, informationnelles, organisationnelles et humaines."
+  },
+  {
+   "q": "Un serveur est une ressource :",
+   "choix": [
+    "humaine",
+    "procédurale",
+    "logicielle",
+    "matérielle"
+   ],
+   "bonne": 3,
+   "indice": "C'est une machine.",
+   "explication": "Serveurs, ordinateurs, réseaux sont des ressources matérielles."
+  },
+  {
+   "q": "Un progiciel de gestion de la paie est une ressource :",
+   "choix": [
+    "matérielle",
+    "logicielle",
+    "humaine",
+    "de données"
+   ],
+   "bonne": 1,
+   "indice": "C'est un programme.",
+   "explication": "Applications et systèmes d'exploitation sont des ressources logicielles."
+  },
+  {
+   "q": "La règle « toute facture fournisseur doit être validée par le responsable avant paiement » est une ressource :",
+   "choix": [
+    "de données",
+    "matérielle",
+    "logicielle",
+    "procédurale (procédure)"
+   ],
+   "bonne": 3,
+   "indice": "Une règle d'utilisation.",
+   "explication": "Les procédures fixent la manière d'utiliser le SI et de traiter l'information."
+  },
+  {
+   "q": "Le comptable qui saisit les factures est une ressource :",
+   "choix": [
+    "matérielle",
+    "logicielle",
+    "procédurale",
+    "humaine"
+   ],
+   "bonne": 3,
+   "indice": "Une personne.",
+   "explication": "Les utilisateurs et les informaticiens sont les ressources humaines du SI."
+  },
+  {
+   "q": "Le fichier des clients est une ressource :",
+   "choix": [
+    "procédurale",
+    "humaine",
+    "de données",
+    "matérielle"
+   ],
+   "bonne": 2,
+   "indice": "Ce que le SI conserve.",
+   "explication": "Les données (bases, fichiers) sont une ressource essentielle du SI."
+  },
+  {
+   "q": "Le système informatique est :",
+   "choix": [
+    "l'ensemble du SI",
+    "le système de production",
+    "le service RH",
+    "la partie technique (matériel, logiciels, réseaux) du SI"
+   ],
+   "bonne": 3,
+   "indice": "Sous-ensemble du SI.",
+   "explication": "Le système informatique est l'infrastructure technique qui automatise une partie du SI."
+  },
+  {
+   "q": "Le SI est souvent décrit comme une interface entre :",
+   "choix": [
+    "les clients et les fournisseurs uniquement",
+    "le système de pilotage et le système opérant",
+    "l'État et l'entreprise",
+    "les salariés et les syndicats"
+   ],
+   "bonne": 1,
+   "indice": "Approche systémique (Le Moigne).",
+   "explication": "Le SI relie le système opérant (production) et le système de pilotage (décision) en leur transmettant les informations."
+  },
+  {
+   "q": "Le système opérant d'une entreprise est :",
+   "choix": [
+    "la direction générale",
+    "le service informatique",
+    "le conseil d'administration",
+    "la partie qui réalise l'activité (produire, vendre, livrer)"
+   ],
+   "bonne": 3,
+   "indice": "Là où se fait le travail concret.",
+   "explication": "Le système opérant transforme les ressources en produits et services."
+  },
+  {
+   "q": "Le système de pilotage est :",
+   "choix": [
+    "le stock de marchandises",
+    "la partie qui fixe les objectifs, décide et contrôle",
+    "l'atelier de production",
+    "le réseau informatique"
+   ],
+   "bonne": 1,
+   "indice": "La direction.",
+   "explication": "Le système de pilotage prend les décisions grâce aux informations fournies par le SI."
+  },
+  {
+   "q": "Une PME envoie des fichiers Excel par mail entre services ; les données sont en double et pas à jour. Une critique pertinente est :",
+   "choix": [
+    "le trop grand nombre de salariés",
+    "l'utilisation du français",
+    "l'absence de logo sur les fichiers",
+    "le risque d'incohérence des données et de perte d'actualité"
+   ],
+   "bonne": 3,
+   "indice": "Plusieurs versions d'un même fichier…",
+   "explication": "Sans base commune, les données se dupliquent, divergent et vieillissent : fiabilité et actualité baissent."
+  },
+  {
+   "q": "Quelle solution répond le mieux au problème de données dupliquées entre services ?",
+   "choix": [
+    "Une base de données commune ou un PGI",
+    "Envoyer plus de mails",
+    "Interdire Excel sans solution de remplacement",
+    "Imprimer tous les fichiers"
+   ],
+   "bonne": 0,
+   "indice": "Une seule version de la vérité.",
+   "explication": "Une base unique partagée garantit la cohérence et l'actualité des données (principe du PGI)."
+  },
+  {
+   "q": "Pourquoi le SI est-il une source d'avantage concurrentiel ?",
+   "choix": [
+    "Il remplace tous les salariés",
+    "Il supprime les concurrents",
+    "Il garantit des bénéfices",
+    "Il permet des décisions plus rapides et mieux informées et des processus plus efficaces"
+   ],
+   "bonne": 3,
+   "indice": "Information = pouvoir de décision.",
+   "explication": "Un SI performant améliore la réactivité, la qualité de service et la prise de décision."
+  },
+  {
+   "q": "Dans un supermarché, la lecture du code-barres en caisse illustre la fonction :",
+   "choix": [
+    "diffuser",
+    "sécuriser",
+    "stocker",
+    "collecter"
+   ],
+   "bonne": 3,
+   "indice": "L'information entre dans le système.",
+   "explication": "Le scan capte l'information de vente : c'est la collecte."
+  },
+  {
+   "q": "Dans un supermarché, le calcul des réapprovisionnements à partir des ventes illustre la fonction :",
+   "choix": [
+    "collecter",
+    "sécuriser",
+    "diffuser",
+    "traiter"
+   ],
+   "bonne": 3,
+   "indice": "On transforme les données de vente.",
+   "explication": "Le système calcule les quantités à commander : traitement."
+  },
+  {
+   "q": "Dans un supermarché, l'envoi automatique des commandes aux fournisseurs illustre la fonction :",
+   "choix": [
+    "collecter",
+    "diffuser",
+    "sécuriser",
+    "stocker"
+   ],
+   "bonne": 1,
+   "indice": "L'information sort vers un partenaire.",
+   "explication": "Transmettre la commande au fournisseur, c'est diffuser l'information."
+  },
+  {
+   "q": "Une information « redondante » est :",
+   "choix": [
+    "une information sécurisée",
+    "une information confidentielle",
+    "une information stratégique",
+    "une information répétée inutilement à plusieurs endroits"
+   ],
+   "bonne": 3,
+   "indice": "Doublons.",
+   "explication": "La redondance non maîtrisée crée des risques d'incohérence entre les copies."
+  },
+  {
+   "q": "Le terme « système » dans « système d'information » signifie :",
+   "choix": [
+    "un logiciel",
+    "un ordinateur",
+    "un service de l'entreprise",
+    "un ensemble d'éléments en interaction, organisé vers un but"
+   ],
+   "bonne": 3,
+   "indice": "Approche systémique.",
+   "explication": "Un système est un ensemble d'éléments interdépendants poursuivant une finalité."
+  },
+  {
+   "q": "Une information est « confidentielle » lorsque :",
+   "choix": [
+    "elle est fausse",
+    "elle est ancienne",
+    "elle est publique",
+    "seules les personnes autorisées peuvent y accéder"
+   ],
+   "bonne": 3,
+   "indice": "Critère de sécurité.",
+   "explication": "La confidentialité limite l'accès aux personnes habilitées (ex. salaires, données médicales)."
+  },
+  {
+   "q": "L'intégrité de l'information signifie qu'elle :",
+   "choix": [
+    "est stockée sur papier",
+    "est accessible à tous",
+    "est récente",
+    "n'a pas été modifiée de façon non autorisée"
+   ],
+   "bonne": 3,
+   "indice": "Elle reste exacte et complète.",
+   "explication": "L'intégrité garantit que les données ne sont ni altérées ni falsifiées."
+  },
+  {
+   "q": "La disponibilité de l'information signifie qu'elle :",
+   "choix": [
+    "est chiffrée",
+    "est gratuite",
+    "est accessible au moment où on en a besoin",
+    "est imprimée"
+   ],
+   "bonne": 2,
+   "indice": "Le service fonctionne quand on en a besoin.",
+   "explication": "La disponibilité est assurée par des systèmes fiables, des sauvegardes et une maintenance."
+  },
+  {
+   "q": "Un SI peut-il exister sans informatique ?",
+   "choix": [
+    "Seulement dans l'administration",
+    "Non, jamais",
+    "Seulement dans les banques",
+    "Oui, par exemple avec des fiches papier, des classeurs et des procédures"
+   ],
+   "bonne": 3,
+   "indice": "Pense aux entreprises d'avant les ordinateurs.",
+   "explication": "Le SI existe dès qu'il y a des informations organisées ; l'informatique l'automatise."
+  },
+  {
+   "q": "La dématérialisation consiste à :",
+   "choix": [
+    "imprimer davantage",
+    "remplacer des documents et échanges papier par des formats numériques",
+    "embaucher des archivistes",
+    "supprimer tous les documents"
+   ],
+   "bonne": 1,
+   "indice": "Ex. : facture électronique.",
+   "explication": "Les documents (factures, bulletins) deviennent numériques, ce qui accélère les échanges et réduit les coûts."
+  },
+  {
+   "q": "Quel est l'intérêt d'automatiser un traitement répétitif ?",
+   "choix": [
+    "Augmenter les erreurs humaines",
+    "Ralentir le travail",
+    "Gagner du temps et réduire les erreurs",
+    "Supprimer le contrôle"
+   ],
+   "bonne": 2,
+   "indice": "Les machines ne se fatiguent pas.",
+   "explication": "L'automatisation libère du temps pour des tâches à valeur ajoutée et fiabilise les traitements."
+  },
+  {
+   "q": "Un indicateur de performance (KPI) est :",
+   "choix": [
+    "une règle juridique",
+    "une mesure chiffrée qui permet de suivre l'atteinte d'un objectif",
+    "un logiciel de comptabilité",
+    "un matériel informatique"
+   ],
+   "bonne": 1,
+   "indice": "Ex. : taux de satisfaction client.",
+   "explication": "Le KPI alimente les tableaux de bord et le pilotage."
+  },
+  {
+   "q": "Le SI aide la décision en fournissant :",
+   "choix": [
+    "des informations fiables, pertinentes et à jour",
+    "des décisions toutes faites",
+    "des informations sans contrôle",
+    "des opinions personnelles"
+   ],
+   "bonne": 0,
+   "indice": "Il éclaire, il ne décide pas.",
+   "explication": "Le SI fournit la matière de la décision ; la décision reste humaine."
+  },
+  {
+   "q": "Les informations externes utiles au SI proviennent par exemple :",
+   "choix": [
+    "uniquement du stock",
+    "uniquement des salariés",
+    "uniquement du service comptable",
+    "des clients, fournisseurs, concurrents, administrations, études de marché"
+   ],
+   "bonne": 3,
+   "indice": "Ce qui vient de l'environnement.",
+   "explication": "Le SI collecte aussi des informations sur l'environnement (marché, réglementation, concurrence)."
+  },
+  {
+   "q": "La veille informationnelle consiste à :",
+   "choix": [
+    "imprimer les rapports",
+    "contrôler les horaires des salariés",
+    "sauvegarder les données la nuit",
+    "surveiller en continu l'environnement pour anticiper les évolutions"
+   ],
+   "bonne": 3,
+   "indice": "Ex. : veille concurrentielle, juridique.",
+   "explication": "La veille collecte et analyse les informations externes utiles à la stratégie."
+  },
+  {
+   "q": "Un SI qui ne fournit pas l'information à temps peut entraîner :",
+   "choix": [
+    "aucune conséquence",
+    "une hausse automatique des ventes",
+    "de mauvaises décisions ou des décisions tardives",
+    "une baisse des impôts"
+   ],
+   "bonne": 2,
+   "indice": "Information en retard = décision en retard.",
+   "explication": "Une information tardive fait perdre des opportunités et nuit à la réactivité."
+  },
+  {
+   "q": "Pour la comptabilité d'une PME, le SI comptable sert notamment à :",
+   "choix": [
+    "fabriquer les produits",
+    "recruter les salariés",
+    "enregistrer les opérations et produire les états financiers",
+    "fixer les prix des concurrents"
+   ],
+   "bonne": 2,
+   "indice": "Lien avec l'UE 9.",
+   "explication": "Le SI comptable collecte, traite et restitue l'information financière (journal, grand livre, comptes annuels)."
+  },
+  {
+   "q": "Une donnée de référence (fichier des articles, des clients) doit être :",
+   "choix": [
+    "unique et partagée pour éviter les incohérences",
+    "copiée dans chaque service",
+    "supprimée chaque mois",
+    "modifiée par tous sans contrôle"
+   ],
+   "bonne": 0,
+   "indice": "Une seule source de vérité.",
+   "explication": "Les données de référence doivent être gérées en un seul endroit et partagées."
+  },
+  {
+   "q": "L'urbanisation du SI consiste à :",
+   "choix": [
+    "supprimer les logiciels",
+    "déménager le service informatique",
+    "organiser le SI en blocs cohérents pour le faire évoluer progressivement",
+    "construire des bureaux"
+   ],
+   "bonne": 2,
+   "indice": "Comme on organise une ville.",
+   "explication": "On découpe le SI en zones et quartiers fonctionnels pour faciliter son évolution."
+  },
+  {
+   "q": "Le cycle de vie de l'information va de :",
+   "choix": [
+    "sa vente à son achat",
+    "son vol à sa récupération",
+    "son impression à sa photocopie",
+    "sa création/collecte à son archivage ou sa destruction"
+   ],
+   "bonne": 3,
+   "indice": "Naissance → mort de l'information.",
+   "explication": "L'information est créée, utilisée, conservée puis archivée ou détruite (durées légales)."
+  },
+  {
+   "q": "Dans un sujet de DCG, pour critiquer un SI, il faut surtout :",
+   "choix": [
+    "réciter toutes les définitions sans exemple",
+    "parler uniquement du matériel",
+    "donner son avis personnel sans justification",
+    "relier chaque critique au contexte de l'entreprise et à un critère (qualité, fonction, rôle)"
+   ],
+   "bonne": 3,
+   "indice": "Le correcteur attend du contexte.",
+   "explication": "Une bonne réponse identifie le problème, le relie à un critère du cours et propose une solution adaptée."
+  },
+  {
+   "q": "Le « big data » désigne :",
+   "choix": [
+    "un très gros ordinateur",
+    "une base de données vide",
+    "un logiciel de comptabilité",
+    "des volumes très importants de données, variées et produites rapidement"
+   ],
+   "bonne": 3,
+   "indice": "Volume, variété, vélocité.",
+   "explication": "Le big data se caractérise par les 3 V : volume, variété, vitesse."
+  },
+  {
+   "q": "Une donnée structurée est par exemple :",
+   "choix": [
+    "un message vocal",
+    "une photo",
+    "une ligne d'une table clients (nom, ville, code postal)",
+    "une vidéo"
+   ],
+   "bonne": 2,
+   "indice": "Organisée en champs.",
+   "explication": "Les données structurées sont organisées selon un modèle (tables, colonnes)."
+  },
+  {
+   "q": "Une donnée non structurée est par exemple :",
+   "choix": [
+    "un code postal",
+    "une ligne de facture",
+    "un numéro de client",
+    "un e-mail rédigé librement ou une vidéo"
+   ],
+   "bonne": 3,
+   "indice": "Pas de format prédéfini.",
+   "explication": "Textes libres, images, sons sont des données non structurées, plus difficiles à traiter."
+  },
+  {
+   "q": "Le rôle du SI dans la coordination des services est de :",
+   "choix": [
+    "isoler chaque service",
+    "remplacer les réunions par des sanctions",
+    "partager la même information entre les acteurs pour qu'ils travaillent ensemble",
+    "supprimer la communication"
+   ],
+   "bonne": 2,
+   "indice": "Tout le monde voit la même chose.",
+   "explication": "Le SI facilite la coordination en partageant l'information en temps réel."
+  },
+  {
+   "q": "La traçabilité, dans un SI, permet de :",
+   "choix": [
+    "réduire le nombre d'utilisateurs",
+    "accélérer l'impression",
+    "supprimer l'historique",
+    "savoir qui a fait quoi et quand"
+   ],
+   "bonne": 3,
+   "indice": "Garder des traces.",
+   "explication": "Les journaux (logs) conservent l'historique des actions, utiles au contrôle et à la preuve."
+  },
+  {
+   "q": "Le coût d'une information de mauvaise qualité inclut :",
+   "choix": [
+    "uniquement le prix du papier",
+    "aucun coût",
+    "des erreurs de décision, des pertes de clients et du temps de correction",
+    "uniquement le coût des ordinateurs"
+   ],
+   "bonne": 2,
+   "indice": "Coûts cachés.",
+   "explication": "Une mauvaise information coûte en décisions erronées, en image et en temps perdu."
+  },
+  {
+   "q": "Un ERP (PGI) se caractérise par :",
+   "choix": [
+    "un tableur partagé par mail",
+    "un réseau social d'entreprise",
+    "des modules intégrés autour d'une base de données unique",
+    "un logiciel isolé par service"
+   ],
+   "bonne": 2,
+   "indice": "Progiciel de gestion intégré.",
+   "explication": "Le PGI partage une base unique entre ses modules (ventes, achats, comptabilité, RH)."
+  },
+  {
+   "q": "La gouvernance du SI vise à :",
+   "choix": [
+    "écrire des programmes",
+    "aligner le SI sur la stratégie de l'entreprise et maîtriser ses risques et coûts",
+    "réparer les ordinateurs",
+    "choisir la couleur des écrans"
+   ],
+   "bonne": 1,
+   "indice": "Le SI au service de la stratégie.",
+   "explication": "La gouvernance fixe les priorités, le budget et les règles du SI en cohérence avec les objectifs."
+  },
+  {
+   "q": "Le DSI (directeur des systèmes d'information) est chargé de :",
+   "choix": [
+    "tenir la comptabilité",
+    "gérer la paie",
+    "piloter le SI et ses évolutions au service de la stratégie",
+    "vendre les produits"
+   ],
+   "bonne": 2,
+   "indice": "Responsable du SI.",
+   "explication": "Le DSI dirige les équipes informatiques, les projets et l'alignement du SI sur la stratégie."
+  },
+  {
+   "q": "Un exemple de rôle stratégique du SI dans un supermarché :",
+   "choix": [
+    "réapprovisionner un rayon",
+    "analyser les ventes par zone pour décider d'ouvrir un nouveau magasin",
+    "imprimer un ticket",
+    "encaisser un client"
+   ],
+   "bonne": 1,
+   "indice": "Décision de long terme.",
+   "explication": "L'analyse des données de vente éclaire une décision d'implantation à long terme."
+  },
+  {
+   "q": "Quelle proposition décrit le mieux le SI ?",
+   "choix": [
+    "Il se limite au service informatique",
+    "Il produit de l'information utile à l'action et à la décision",
+    "Il est réservé aux grandes entreprises",
+    "Il ne sert qu'à archiver"
+   ],
+   "bonne": 1,
+   "indice": "Synthèse du chapitre.",
+   "explication": "Le SI transforme des données en informations utiles à tous les niveaux de l'organisation."
+  },
+  {
+   "q": "Une information « pertinente » est une information :",
+   "choix": [
+    "la plus détaillée possible",
+    "celle qui coûte le plus cher",
+    "la plus ancienne",
+    "utile au destinataire pour la décision qu'il doit prendre"
+   ],
+   "bonne": 3,
+   "indice": "Adaptée au besoin.",
+   "explication": "La pertinence dépend de l'usage : la bonne information, pour la bonne personne, au bon niveau de détail."
+  }
+ ]
+}

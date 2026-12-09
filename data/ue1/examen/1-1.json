@@ -1,0 +1,846 @@
+{
+ "id": "1-1",
+ "titre": "Rechercher les règles applicables à la situation du client",
+ "questions": [
+  {
+   "q": "Quels sont les caractères de la règle de droit ?",
+   "choix": [
+    "Morale, religieuse et facultative",
+    "Générale, impersonnelle, obligatoire et sanctionnée par l'État",
+    "Écrite uniquement et sans sanction",
+    "Individuelle, secrète et provisoire"
+   ],
+   "bonne": 1,
+   "indice": "Quatre caractères, le dernier la distingue de la morale.",
+   "explication": "La règle de droit s'applique à tous (générale, impersonnelle), s'impose (obligatoire) et son non-respect est sanctionné par l'autorité publique."
+  },
+  {
+   "q": "Qu'est-ce qui distingue la règle de droit de la règle morale ?",
+   "choix": [
+    "Le fait qu'elle soit juste",
+    "Le fait d'être écrite",
+    "La sanction par l'autorité publique (l'État)",
+    "Son ancienneté"
+   ],
+   "bonne": 2,
+   "indice": "Que se passe-t-il si on ne la respecte pas ?",
+   "explication": "La violation d'une règle morale entraîne au plus une réprobation ; celle d'une règle de droit est sanctionnée par l'État (juge, amende…)."
+  },
+  {
+   "q": "Une règle « impersonnelle » est une règle qui :",
+   "choix": [
+    "n'a pas d'auteur",
+    "n'est pas écrite",
+    "ne vise pas une personne nommément désignée",
+    "ne prévoit pas de sanction"
+   ],
+   "bonne": 2,
+   "indice": "Elle vise des catégories de personnes.",
+   "explication": "Elle s'applique à toute personne qui se trouve dans la situation visée, sans désigner quelqu'un en particulier."
+  },
+  {
+   "q": "Laquelle de ces normes a la valeur la plus élevée en droit français ?",
+   "choix": [
+    "La Constitution de 1958",
+    "Une loi votée par le Parlement",
+    "Un décret du Premier ministre",
+    "Un arrêté préfectoral"
+   ],
+   "bonne": 0,
+   "indice": "Sommet de la pyramide de Kelsen.",
+   "explication": "La Constitution (avec le bloc de constitutionnalité) est au sommet de la hiérarchie des normes internes."
+  },
+  {
+   "q": "Le bloc de constitutionnalité comprend notamment :",
+   "choix": [
+    "les lois et les ordonnances",
+    "les décrets et les arrêtés",
+    "la Constitution de 1958, la DDHC de 1789, le préambule de 1946 et la Charte de l'environnement",
+    "les règlements européens"
+   ],
+   "bonne": 2,
+   "indice": "Quatre textes à valeur constitutionnelle.",
+   "explication": "Ces textes ont tous valeur constitutionnelle et servent de référence au Conseil constitutionnel."
+  },
+  {
+   "q": "La Déclaration des droits de l'homme et du citoyen date de :",
+   "choix": [
+    "1804",
+    "1789",
+    "1946",
+    "1958"
+   ],
+   "bonne": 1,
+   "indice": "Révolution française.",
+   "explication": "La DDHC de 1789 fait partie du bloc de constitutionnalité."
+  },
+  {
+   "q": "Le préambule de la Constitution de 1946 contient surtout :",
+   "choix": [
+    "l'organisation du Parlement",
+    "le Code civil",
+    "les règles de procédure pénale",
+    "des droits économiques et sociaux (droit de grève, droit syndical…)"
+   ],
+   "bonne": 3,
+   "indice": "Après la Seconde Guerre mondiale.",
+   "explication": "Le préambule de 1946 consacre des droits sociaux : droit de grève, liberté syndicale, droit à l'emploi, protection de la santé."
+  },
+  {
+   "q": "Qui a théorisé la pyramide des normes ?",
+   "choix": [
+    "Portalis",
+    "Hans Kelsen",
+    "Jean Bodin",
+    "Montesquieu"
+   ],
+   "bonne": 1,
+   "indice": "Juriste autrichien du XXe siècle.",
+   "explication": "Hans Kelsen a présenté l'ordre juridique comme une pyramide où chaque norme tire sa validité de la norme supérieure."
+  },
+  {
+   "q": "Selon l'article 55 de la Constitution, les traités régulièrement ratifiés ont une autorité :",
+   "choix": [
+    "supérieure à celle des lois",
+    "supérieure à la Constitution",
+    "égale à celle des décrets",
+    "inférieure à celle des lois"
+   ],
+   "bonne": 0,
+   "indice": "Ils se placent entre Constitution et lois.",
+   "explication": "L'article 55 place les traités au-dessus des lois (sous réserve de réciprocité), mais en dessous de la Constitution en droit interne."
+  },
+  {
+   "q": "Quel est l'ordre correct de la hiérarchie des normes ?",
+   "choix": [
+    "Règlements > lois > traités > Constitution",
+    "Lois > Constitution > traités > règlements",
+    "Traités > Constitution > règlements > lois",
+    "Constitution > traités > lois > règlements"
+   ],
+   "bonne": 3,
+   "indice": "Pyramide de Kelsen, du haut vers le bas.",
+   "explication": "Chaque norme doit respecter les normes supérieures : Constitution, puis traités, puis lois, puis règlements (décrets, arrêtés)."
+  },
+  {
+   "q": "Un décret est :",
+   "choix": [
+    "un acte réglementaire pris par le Président de la République ou le Premier ministre",
+    "une décision de justice",
+    "un traité international",
+    "un texte voté par le Parlement"
+   ],
+   "bonne": 0,
+   "indice": "Il émane du pouvoir exécutif.",
+   "explication": "Les décrets sont des règlements de l'exécutif ; ils sont inférieurs à la loi dans la hiérarchie."
+  },
+  {
+   "q": "Un arrêté préfectoral doit respecter :",
+   "choix": [
+    "rien, il est autonome",
+    "les décrets, les lois, les traités et la Constitution",
+    "uniquement la Constitution",
+    "uniquement les contrats"
+   ],
+   "bonne": 1,
+   "indice": "Il est tout en bas de la pyramide.",
+   "explication": "L'arrêté est une norme inférieure : il doit être conforme à toutes les normes supérieures."
+  },
+  {
+   "q": "Une directive européenne :",
+   "choix": [
+    "est votée par l'Assemblée nationale",
+    "fixe un objectif que chaque État doit transposer dans son droit national",
+    "s'applique directement sans transposition",
+    "n'a aucune valeur juridique"
+   ],
+   "bonne": 1,
+   "indice": "Elle lie les États quant au résultat.",
+   "explication": "La directive impose un résultat à atteindre ; les États choisissent la forme et les moyens par une loi de transposition."
+  },
+  {
+   "q": "Un règlement européen :",
+   "choix": [
+    "n'a qu'une valeur de recommandation",
+    "ne s'applique qu'aux institutions européennes",
+    "doit toujours être transposé par une loi",
+    "est obligatoire dans tous ses éléments et directement applicable dans tous les États membres"
+   ],
+   "bonne": 3,
+   "indice": "Pas besoin de transposition.",
+   "explication": "Le règlement européen s'applique directement, comme une loi nationale, dans tous les États membres."
+  },
+  {
+   "q": "La loi est votée par :",
+   "choix": [
+    "le Conseil d'État",
+    "le Gouvernement seul",
+    "le Conseil constitutionnel",
+    "le Parlement (Assemblée nationale et Sénat)"
+   ],
+   "bonne": 3,
+   "indice": "Pouvoir législatif.",
+   "explication": "Le Parlement, composé de l'Assemblée nationale et du Sénat, vote la loi (art. 24 de la Constitution)."
+  },
+  {
+   "q": "Un projet de loi est déposé par :",
+   "choix": [
+    "un sénateur",
+    "le Conseil constitutionnel",
+    "un député",
+    "le Gouvernement"
+   ],
+   "bonne": 3,
+   "indice": "Projet ≠ proposition.",
+   "explication": "Le projet de loi vient du Gouvernement ; la proposition de loi vient des parlementaires."
+  },
+  {
+   "q": "Une proposition de loi est déposée par :",
+   "choix": [
+    "le Premier ministre",
+    "un ou plusieurs parlementaires",
+    "le Président de la République",
+    "un ministre"
+   ],
+   "bonne": 1,
+   "indice": "Projet = Gouvernement, proposition = …",
+   "explication": "La proposition de loi est d'initiative parlementaire (députés ou sénateurs)."
+  },
+  {
+   "q": "La « navette parlementaire » désigne :",
+   "choix": [
+    "la publication d'une loi au Journal officiel",
+    "le contrôle d'une loi par le Conseil constitutionnel",
+    "la transposition d'une directive",
+    "les allers-retours d'un texte entre l'Assemblée nationale et le Sénat jusqu'à un texte identique"
+   ],
+   "bonne": 3,
+   "indice": "Deux chambres doivent s'accorder.",
+   "explication": "Le texte circule entre les deux chambres jusqu'à adoption dans les mêmes termes."
+  },
+  {
+   "q": "En cas de désaccord persistant entre les deux chambres, on réunit :",
+   "choix": [
+    "le Conseil des ministres",
+    "le Conseil d'État",
+    "une commission mixte paritaire (CMP)",
+    "la Cour de cassation"
+   ],
+   "bonne": 2,
+   "indice": "Sept députés, sept sénateurs.",
+   "explication": "La CMP cherche un texte commun ; à défaut, le Gouvernement peut demander à l'Assemblée nationale de statuer définitivement."
+  },
+  {
+   "q": "En cas d'échec de la CMP, qui peut avoir le dernier mot ?",
+   "choix": [
+    "Le Sénat",
+    "Le Conseil constitutionnel",
+    "Le Président de la République",
+    "L'Assemblée nationale, à la demande du Gouvernement"
+   ],
+   "bonne": 3,
+   "indice": "C'est la chambre élue au suffrage universel direct.",
+   "explication": "L'article 45 permet au Gouvernement de demander à l'Assemblée nationale de statuer définitivement."
+  },
+  {
+   "q": "Qui promulgue la loi ?",
+   "choix": [
+    "Le Premier ministre",
+    "Le président de l'Assemblée nationale",
+    "Le Conseil constitutionnel",
+    "Le Président de la République"
+   ],
+   "bonne": 3,
+   "indice": "Il a 15 jours après l'adoption.",
+   "explication": "Le Président promulgue la loi dans les 15 jours qui suivent sa transmission au Gouvernement (art. 10)."
+  },
+  {
+   "q": "Une loi devient opposable à tous après :",
+   "choix": [
+    "son vote par l'Assemblée nationale seulement",
+    "sa présentation au Conseil des ministres",
+    "sa publication au Journal officiel",
+    "son examen par le Sénat"
+   ],
+   "bonne": 2,
+   "indice": "Nul n'est censé ignorer la loi… une fois publiée.",
+   "explication": "La publication au JO rend la loi opposable ; elle entre en vigueur à la date fixée ou le lendemain de sa publication."
+  },
+  {
+   "q": "Le contrôle de constitutionnalité est exercé par :",
+   "choix": [
+    "le Conseil constitutionnel",
+    "le Conseil d'État",
+    "la Cour de cassation",
+    "le tribunal judiciaire"
+   ],
+   "bonne": 0,
+   "indice": "Institution créée en 1958.",
+   "explication": "Seul le Conseil constitutionnel vérifie la conformité des lois à la Constitution."
+  },
+  {
+   "q": "Le contrôle a priori (art. 61) a lieu :",
+   "choix": [
+    "après la promulgation de la loi",
+    "après dix ans d'application",
+    "pendant un procès",
+    "avant la promulgation de la loi"
+   ],
+   "bonne": 3,
+   "indice": "« A priori » = avant.",
+   "explication": "Le Conseil constitutionnel peut être saisi entre le vote et la promulgation, notamment par 60 députés ou 60 sénateurs."
+  },
+  {
+   "q": "La question prioritaire de constitutionnalité (QPC) existe depuis :",
+   "choix": [
+    "1974",
+    "1958",
+    "2010",
+    "1789"
+   ],
+   "bonne": 2,
+   "indice": "Révision constitutionnelle de 2008, entrée en vigueur ensuite.",
+   "explication": "La QPC (art. 61-1), issue de la révision de 2008, est entrée en vigueur le 1er mars 2010."
+  },
+  {
+   "q": "La QPC permet :",
+   "choix": [
+    "de contester un contrat",
+    "au Président de dissoudre l'Assemblée",
+    "à un justiciable de contester, lors d'un procès, une loi déjà en vigueur qui porte atteinte à ses droits et libertés",
+    "de saisir directement le Conseil constitutionnel sans procès"
+   ],
+   "bonne": 2,
+   "indice": "Contrôle a posteriori, à l'occasion d'un litige.",
+   "explication": "La QPC est soulevée au cours d'une instance, filtrée par la Cour de cassation ou le Conseil d'État, puis transmise au Conseil constitutionnel."
+  },
+  {
+   "q": "Qui filtre les QPC avant leur transmission au Conseil constitutionnel ?",
+   "choix": [
+    "Le Premier ministre",
+    "Le Sénat",
+    "La CNIL",
+    "La Cour de cassation ou le Conseil d'État"
+   ],
+   "bonne": 3,
+   "indice": "Les cours suprêmes des deux ordres de juridiction.",
+   "explication": "Selon l'ordre de juridiction, la Cour de cassation ou le Conseil d'État vérifie que la question est sérieuse et nouvelle."
+  },
+  {
+   "q": "Si le Conseil constitutionnel déclare une disposition législative inconstitutionnelle après une QPC :",
+   "choix": [
+    "elle reste applicable",
+    "elle devient un décret",
+    "elle est soumise à référendum",
+    "la disposition est abrogée"
+   ],
+   "bonne": 3,
+   "indice": "Effet de la décision.",
+   "explication": "La disposition est abrogée à compter de la publication de la décision ou d'une date ultérieure fixée par le Conseil."
+  },
+  {
+   "q": "Le contrôle de conventionnalité consiste à vérifier :",
+   "choix": [
+    "qu'une loi respecte la Constitution",
+    "qu'un décret respecte un arrêté",
+    "qu'un contrat respecte la loi",
+    "qu'une loi respecte les traités internationaux et le droit européen"
+   ],
+   "bonne": 3,
+   "indice": "Convention = traité.",
+   "explication": "C'est la vérification de la conformité de la loi aux engagements internationaux de la France."
+  },
+  {
+   "q": "Qui exerce le contrôle de conventionnalité ?",
+   "choix": [
+    "Les juges ordinaires (judiciaires et administratifs)",
+    "Le Parlement",
+    "Le Président de la République",
+    "Le Conseil constitutionnel"
+   ],
+   "bonne": 0,
+   "indice": "Le Conseil constitutionnel l'a refusé en 1975.",
+   "explication": "Depuis 1975, le Conseil constitutionnel refuse ce contrôle ; il est exercé par les juridictions judiciaires et administratives."
+  },
+  {
+   "q": "L'arrêt Jacques Vabre (1975) a été rendu par :",
+   "choix": [
+    "le Conseil constitutionnel",
+    "la Cour de cassation",
+    "le Conseil d'État",
+    "la Cour de justice de l'UE"
+   ],
+   "bonne": 1,
+   "indice": "Juridiction judiciaire.",
+   "explication": "Par l'arrêt Jacques Vabre, la Cour de cassation accepte d'écarter une loi postérieure contraire à un traité."
+  },
+  {
+   "q": "L'arrêt Nicolo (1989) a été rendu par :",
+   "choix": [
+    "la Cour européenne des droits de l'homme",
+    "le Conseil constitutionnel",
+    "la Cour de cassation",
+    "le Conseil d'État"
+   ],
+   "bonne": 3,
+   "indice": "Juridiction administrative.",
+   "explication": "Avec l'arrêt Nicolo, le Conseil d'État accepte à son tour de contrôler la conformité d'une loi, même postérieure, à un traité."
+  },
+  {
+   "q": "Lorsqu'un juge constate qu'une loi est contraire à un traité, il :",
+   "choix": [
+    "saisit le Parlement",
+    "écarte la loi dans le litige qu'il juge",
+    "modifie le traité",
+    "abroge la loi pour tous"
+   ],
+   "bonne": 1,
+   "indice": "Il ne peut pas annuler une loi.",
+   "explication": "Le juge ordinaire n'abroge pas la loi : il refuse simplement de l'appliquer au litige."
+  },
+  {
+   "q": "Une loi impérative (d'ordre public) :",
+   "choix": [
+    "ne peut pas être écartée par un contrat",
+    "n'est jamais sanctionnée",
+    "ne concerne que les commerçants",
+    "s'applique seulement si les parties n'ont rien prévu"
+   ],
+   "bonne": 0,
+   "indice": "Les parties ne peuvent pas y déroger.",
+   "explication": "Toute clause contraire à une règle impérative est nulle ou réputée non écrite."
+  },
+  {
+   "q": "Une loi supplétive :",
+   "choix": [
+    "est contraire à l'ordre public",
+    "s'applique seulement si les parties n'ont rien prévu d'autre",
+    "a une valeur constitutionnelle",
+    "s'impose toujours aux parties"
+   ],
+   "bonne": 1,
+   "indice": "Elle « supplée » le silence des parties.",
+   "explication": "Les parties peuvent l'écarter par une clause ; sinon, elle s'applique par défaut."
+  },
+  {
+   "q": "Un contrat de travail prévoit un salaire inférieur au SMIC avec l'accord du salarié. Cette clause est :",
+   "choix": [
+    "valable pour un an seulement",
+    "valable, car les deux parties sont d'accord",
+    "valable si elle est écrite",
+    "nulle, car le SMIC est une règle impérative"
+   ],
+   "bonne": 3,
+   "indice": "Peut-on renoncer à une règle d'ordre public ?",
+   "explication": "Le SMIC est d'ordre public social : un accord contraire ne peut pas l'écarter."
+  },
+  {
+   "q": "Deux entreprises fixent une date de livraison différente de celle que le Code civil prévoit par défaut. C'est :",
+   "choix": [
+    "valable seulement si un juge l'autorise",
+    "nul de plein droit",
+    "valable, car la règle du Code civil est ici supplétive",
+    "interdit, car le Code civil est impératif"
+   ],
+   "bonne": 2,
+   "indice": "Que se passe-t-il quand la loi ne s'applique qu'à défaut d'accord ?",
+   "explication": "Beaucoup de règles du droit des contrats sont supplétives : les parties peuvent prévoir autre chose."
+  },
+  {
+   "q": "Une ordonnance (art. 38) est :",
+   "choix": [
+    "un traité international",
+    "un texte pris par le Gouvernement dans le domaine de la loi, après habilitation du Parlement",
+    "un jugement de première instance",
+    "une décision du Conseil constitutionnel"
+   ],
+   "bonne": 1,
+   "indice": "Le Parlement délègue temporairement.",
+   "explication": "Après une loi d'habilitation, le Gouvernement prend des ordonnances ; ratifiées, elles ont valeur législative."
+  },
+  {
+   "q": "Le domaine de la loi est défini par :",
+   "choix": [
+    "l'article 55 de la Constitution",
+    "l'article 34 de la Constitution",
+    "l'article 1103 du Code civil",
+    "l'article 1 du Code civil"
+   ],
+   "bonne": 1,
+   "indice": "Le domaine du règlement est à l'article 37.",
+   "explication": "L'article 34 liste les matières réservées à la loi ; le reste relève du règlement (art. 37)."
+  },
+  {
+   "q": "La jurisprudence désigne :",
+   "choix": [
+    "les écrits des professeurs de droit",
+    "les textes votés par le Parlement",
+    "les usages commerciaux",
+    "l'ensemble des décisions rendues par les juridictions, qui interprètent le droit"
+   ],
+   "bonne": 3,
+   "indice": "Ce que disent les juges.",
+   "explication": "La jurisprudence, surtout celle des cours suprêmes, précise et complète la loi."
+  },
+  {
+   "q": "La doctrine désigne :",
+   "choix": [
+    "les décisions des juges",
+    "les lois votées",
+    "les contrats signés",
+    "les opinions et analyses des juristes (professeurs, praticiens)"
+   ],
+   "bonne": 3,
+   "indice": "Elle n'est pas obligatoire.",
+   "explication": "La doctrine commente et critique le droit ; elle influence mais ne s'impose pas."
+  },
+  {
+   "q": "La coutume est une source du droit qui repose sur :",
+   "choix": [
+    "un texte voté",
+    "une décision de la Cour de cassation",
+    "une pratique répétée, considérée comme obligatoire",
+    "une circulaire ministérielle"
+   ],
+   "bonne": 2,
+   "indice": "Usage + conviction d'obligation.",
+   "explication": "La coutume suppose un usage ancien et constant, ressenti comme obligatoire par ceux qui le pratiquent."
+  },
+  {
+   "q": "Pour trouver la règle applicable à la situation d'un client, la première étape est :",
+   "choix": [
+    "rédiger la conclusion",
+    "chercher un jugement au hasard",
+    "qualifier juridiquement les faits",
+    "contacter le Conseil constitutionnel"
+   ],
+   "bonne": 2,
+   "indice": "Il faut savoir de quoi on parle.",
+   "explication": "On traduit les faits en catégories juridiques (contrat de vente, salarié, commerçant…) pour identifier la règle."
+  },
+  {
+   "q": "Légifrance est :",
+   "choix": [
+    "un tribunal en ligne",
+    "un syndicat d'avocats",
+    "le service public de diffusion du droit (lois, codes, jurisprudence)",
+    "un journal économique"
+   ],
+   "bonne": 2,
+   "indice": "Outil de recherche des textes officiels.",
+   "explication": "Légifrance permet de consulter gratuitement les textes officiels, les codes et la jurisprudence."
+  },
+  {
+   "q": "Le Code civil date de :",
+   "choix": [
+    "1946",
+    "1789",
+    "1958",
+    "1804"
+   ],
+   "bonne": 3,
+   "indice": "Code Napoléon.",
+   "explication": "Le Code civil a été promulgué en 1804 ; il a été souvent modifié, notamment en 2016 pour le droit des contrats."
+  },
+  {
+   "q": "« Nul n'est censé ignorer la loi » signifie que :",
+   "choix": [
+    "seuls les juristes doivent connaître la loi",
+    "la loi n'est pas obligatoire si on l'ignore",
+    "tout le monde connaît toutes les lois",
+    "on ne peut pas échapper à une loi en prétendant ne pas la connaître"
+   ],
+   "bonne": 3,
+   "indice": "C'est une présomption.",
+   "explication": "Une fois publiée, la loi s'applique à tous, même à ceux qui l'ignorent."
+  },
+  {
+   "q": "Le principe de non-rétroactivité de la loi signifie que :",
+   "choix": [
+    "la loi s'applique uniquement au passé",
+    "la loi nouvelle ne s'applique pas, en principe, aux situations passées",
+    "les lois anciennes sont abrogées automatiquement",
+    "la loi ne peut jamais être modifiée"
+   ],
+   "bonne": 1,
+   "indice": "Article 2 du Code civil.",
+   "explication": "Selon l'article 2 du Code civil, la loi ne dispose que pour l'avenir et n'a point d'effet rétroactif (principe à exceptions)."
+  },
+  {
+   "q": "La loi pénale plus douce :",
+   "choix": [
+    "s'applique seulement aux nouveaux délits",
+    "ne s'applique jamais aux faits passés",
+    "s'applique immédiatement aux faits non encore jugés définitivement",
+    "est interdite"
+   ],
+   "bonne": 2,
+   "indice": "Exception favorable à la personne poursuivie.",
+   "explication": "C'est la rétroactivité in mitius : une loi pénale plus douce bénéficie aux faits commis avant son entrée en vigueur."
+  },
+  {
+   "q": "En cas de conflit entre une loi et un décret, le juge applique :",
+   "choix": [
+    "le texte le plus court",
+    "la loi, norme supérieure",
+    "celui choisi par les parties",
+    "le décret, plus récent"
+   ],
+   "bonne": 1,
+   "indice": "Hiérarchie des normes.",
+   "explication": "Le décret doit respecter la loi ; en cas de contradiction, la loi l'emporte."
+  },
+  {
+   "q": "Un décret contraire à une loi peut être annulé par :",
+   "choix": [
+    "le Conseil d'État (juge administratif)",
+    "le conseil de prud'hommes",
+    "le tribunal de commerce",
+    "le Conseil constitutionnel"
+   ],
+   "bonne": 0,
+   "indice": "Contrôle de légalité des actes administratifs.",
+   "explication": "Le juge administratif contrôle la légalité des règlements et peut les annuler."
+  },
+  {
+   "q": "Le principe de primauté du droit de l'Union européenne signifie que :",
+   "choix": [
+    "le droit national l'emporte toujours",
+    "le droit de l'UE l'emporte sur le droit national contraire",
+    "seule la Constitution européenne s'applique",
+    "les deux droits sont sans lien"
+   ],
+   "bonne": 1,
+   "indice": "Arrêt Costa contre ENEL (1964).",
+   "explication": "La CJUE a posé la primauté du droit de l'Union sur le droit des États membres."
+  },
+  {
+   "q": "Les « normes internationales et européennes » se situent dans la pyramide :",
+   "choix": [
+    "au même niveau que les arrêtés",
+    "au-dessous des décrets",
+    "au-dessus de la Constitution",
+    "au-dessous de la Constitution et au-dessus des lois"
+   ],
+   "bonne": 3,
+   "indice": "Article 55.",
+   "explication": "En droit interne français, les traités sont infra-constitutionnels mais supra-législatifs."
+  },
+  {
+   "q": "Une circulaire administrative :",
+   "choix": [
+    "est une décision de justice",
+    "est votée par le Parlement",
+    "explique aux services comment appliquer un texte et n'est en principe pas une source du droit pour les citoyens",
+    "a une valeur supérieure à la loi"
+   ],
+   "bonne": 2,
+   "indice": "Instruction interne de l'administration.",
+   "explication": "Les circulaires interprètent les textes pour l'administration ; elles ne créent pas, en principe, de règles nouvelles."
+  },
+  {
+   "q": "La convention collective est :",
+   "choix": [
+    "une loi votée par le Parlement",
+    "un traité international",
+    "un règlement européen",
+    "un accord négocié entre employeurs et syndicats qui fixe des règles de travail pour un secteur ou une entreprise"
+   ],
+   "bonne": 3,
+   "indice": "Source professionnelle du droit du travail.",
+   "explication": "Elle complète le Code du travail, souvent de façon plus favorable aux salariés."
+  },
+  {
+   "q": "Un client vous demande si une loi peut être contraire à la Constitution alors qu'elle est appliquée depuis cinq ans. Vous lui conseillez :",
+   "choix": [
+    "de soulever une QPC à l'occasion d'un procès",
+    "de demander l'arrêt Nicolo",
+    "de saisir directement le Conseil constitutionnel par courrier",
+    "d'attendre une nouvelle élection"
+   ],
+   "bonne": 0,
+   "indice": "Contrôle a posteriori.",
+   "explication": "Pour contester une loi déjà promulguée, la voie est la QPC, soulevée dans le cadre d'un litige."
+  },
+  {
+   "q": "Un client estime qu'une loi française viole la Convention européenne des droits de l'homme. Il peut demander :",
+   "choix": [
+    "à la CNIL de suspendre la loi",
+    "au Conseil constitutionnel d'annuler le traité",
+    "au juge ordinaire d'écarter la loi au nom du contrôle de conventionnalité",
+    "au Sénat de juger l'affaire"
+   ],
+   "bonne": 2,
+   "indice": "Loi vs traité.",
+   "explication": "Le juge judiciaire ou administratif peut écarter une loi contraire à une convention internationale."
+  },
+  {
+   "q": "Parmi ces exemples, lequel est une règle morale et non une règle de droit ?",
+   "choix": [
+    "Payer ses impôts",
+    "Respecter le Code de la route",
+    "Aider spontanément un inconnu à porter ses courses",
+    "Déclarer la naissance d'un enfant"
+   ],
+   "bonne": 2,
+   "indice": "Lequel n'est pas sanctionné par l'État ?",
+   "explication": "L'entraide spontanée relève de la morale ; les autres comportements sont imposés et sanctionnés par le droit."
+  },
+  {
+   "q": "Le droit objectif désigne :",
+   "choix": [
+    "le droit d'un créancier",
+    "un droit de propriété",
+    "les prérogatives d'une personne",
+    "l'ensemble des règles qui régissent la vie en société"
+   ],
+   "bonne": 3,
+   "indice": "Objectif ≠ subjectif.",
+   "explication": "Le droit objectif = ensemble des règles ; les droits subjectifs = prérogatives des personnes (propriété, créance…)."
+  },
+  {
+   "q": "Un droit subjectif est :",
+   "choix": [
+    "une prérogative reconnue à une personne par le droit objectif",
+    "une loi impérative",
+    "une règle générale",
+    "une décision du Parlement"
+   ],
+   "bonne": 0,
+   "indice": "Exemple : le droit de propriété de Paul.",
+   "explication": "Les droits subjectifs (droit de propriété, de créance) sont les prérogatives individuelles protégées par le droit."
+  },
+  {
+   "q": "Le droit privé régit principalement :",
+   "choix": [
+    "les relations entre personnes privées (particuliers, entreprises)",
+    "l'organisation de l'État",
+    "le fonctionnement des collectivités",
+    "les relations entre États"
+   ],
+   "bonne": 0,
+   "indice": "Droit civil, commercial, du travail…",
+   "explication": "Le droit privé encadre les rapports entre particuliers et entreprises."
+  },
+  {
+   "q": "Le droit public régit principalement :",
+   "choix": [
+    "les relations familiales",
+    "l'organisation de l'État et ses relations avec les particuliers",
+    "le contrat de travail privé",
+    "les contrats entre commerçants"
+   ],
+   "bonne": 1,
+   "indice": "Droit constitutionnel, administratif, fiscal…",
+   "explication": "Le droit public concerne l'État, les collectivités, l'administration et leurs relations avec les citoyens."
+  },
+  {
+   "q": "Le droit fiscal appartient :",
+   "choix": [
+    "au droit de la famille",
+    "au droit commercial",
+    "au droit public",
+    "au droit privé"
+   ],
+   "bonne": 2,
+   "indice": "L'impôt est une prérogative de l'État.",
+   "explication": "Le droit fiscal, qui régit l'impôt, est une branche du droit public."
+  },
+  {
+   "q": "Le Conseil constitutionnel peut être saisi a priori par :",
+   "choix": [
+    "un tribunal de commerce",
+    "un syndicat",
+    "un simple citoyen par courrier",
+    "60 députés ou 60 sénateurs, notamment"
+   ],
+   "bonne": 3,
+   "indice": "Saisine politique ouverte à l'opposition depuis 1974.",
+   "explication": "Depuis 1974, 60 députés ou 60 sénateurs peuvent saisir le Conseil, en plus du Président, du Premier ministre et des présidents des assemblées."
+  },
+  {
+   "q": "La loi organique se distingue de la loi ordinaire car elle :",
+   "choix": [
+    "n'a aucune valeur juridique",
+    "précise l'organisation des pouvoirs publics prévue par la Constitution et est soumise obligatoirement au Conseil constitutionnel",
+    "est toujours adoptée par référendum",
+    "est votée par le Gouvernement seul"
+   ],
+   "bonne": 1,
+   "indice": "Elle complète la Constitution.",
+   "explication": "Les lois organiques précisent les modalités de fonctionnement des institutions ; leur contrôle a priori est obligatoire."
+  },
+  {
+   "q": "En méthode de cas pratique, après avoir identifié la règle, il faut :",
+   "choix": [
+    "citer le plus d'auteurs possible",
+    "l'appliquer aux faits du client, puis conclure",
+    "réciter tout le cours",
+    "s'arrêter sans conclusion"
+   ],
+   "bonne": 1,
+   "indice": "Syllogisme : majeure, mineure, conclusion.",
+   "explication": "La règle (majeure) est confrontée aux faits (mineure) pour aboutir à une conclusion claire."
+  },
+  {
+   "q": "Dans la hiérarchie, où se situent les principes généraux du droit dégagés par le Conseil d'État ?",
+   "choix": [
+    "Au-dessous de la loi et au-dessus des règlements",
+    "Au-dessus de la Constitution",
+    "Au-dessous des arrêtés",
+    "Au niveau des traités"
+   ],
+   "bonne": 0,
+   "indice": "Valeur infra-législative mais supra-décrétale.",
+   "explication": "Les principes généraux du droit s'imposent à l'administration (règlements) mais pas au législateur."
+  },
+  {
+   "q": "Un justiciable peut-il saisir directement le Conseil constitutionnel ?",
+   "choix": [
+    "Oui, par l'intermédiaire de son maire",
+    "Oui, par simple lettre",
+    "Non, il doit passer par une QPC soulevée devant un juge",
+    "Oui, mais uniquement en matière fiscale"
+   ],
+   "bonne": 2,
+   "indice": "Le filtre est obligatoire.",
+   "explication": "Il n'existe pas de saisine directe pour les particuliers : la QPC passe par une juridiction et un filtrage."
+  },
+  {
+   "q": "La Charte de l'environnement a été intégrée au bloc de constitutionnalité en :",
+   "choix": [
+    "1946",
+    "1789",
+    "2005",
+    "1975"
+   ],
+   "bonne": 2,
+   "indice": "Début des années 2000.",
+   "explication": "Adossée à la Constitution par la révision de 2005, elle consacre notamment le principe de précaution."
+  },
+  {
+   "q": "Un règlement intérieur d'entreprise doit respecter :",
+   "choix": [
+    "le Code du travail et les conventions collectives applicables",
+    "uniquement les usages",
+    "uniquement la volonté de l'employeur",
+    "rien, il est libre"
+   ],
+   "bonne": 0,
+   "indice": "Il est inférieur aux normes légales.",
+   "explication": "Le règlement intérieur se situe sous la loi et les conventions collectives : il ne peut pas y déroger défavorablement."
+  },
+  {
+   "q": "Pourquoi la hiérarchie des normes est-elle utile pour conseiller un client ?",
+   "choix": [
+    "Elle donne la durée des procès",
+    "Elle permet de savoir quelle règle l'emporte en cas de conflit entre deux textes",
+    "Elle indique le prix des procédures",
+    "Elle remplace la jurisprudence"
+   ],
+   "bonne": 1,
+   "indice": "Deux textes se contredisent : lequel appliquer ?",
+   "explication": "En cas de contradiction, la norme supérieure l'emporte : c'est un outil d'analyse essentiel."
+  }
+ ]
+}

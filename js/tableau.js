@@ -1,6 +1,6 @@
 // Calculs du Dashboard et de la roue de révision (fonctions pures, testées).
-import { lireCle, cle } from './cles.js?v=1796797513';
-import { dansLePlan, datesDuPlan } from './plan.js?v=1796797513';
+import { lireCle, cle } from './cles.js?v=1796798606';
+import { dansLePlan, datesDuPlan } from './plan.js?v=1796798606';
 
 const decaler = (iso, n) => { const d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const sur20 = (j, n) => (n ? Math.round((j / n) * 200) / 10 : null);
@@ -139,4 +139,16 @@ export function progressionHebdo(u, chapitres, tentatives, jour, plan) {
     semaines.push({ debut: d, fin, valides, pct: passee ? Math.round((valides / total) * 100) : null, prevu: Math.round((prevus / total) * 100), courante: d === lundi(jour) });
   }
   return semaines;
+}
+
+// Roue du samedi : leçons prévues de lundi à aujourd'hui, ou travaillées cette semaine.
+export function chapitresDeLaSemaine(ues, tentatives, jour, plan) {
+  const debut = lundi(jour);
+  const travailles = new Set(tentatives.filter((t) => t.date >= debut && t.date <= jour).map((t) => t.chapitre));
+  return ues.flatMap((u) => {
+    const lecons = u.chapitres.filter(dansLePlan);
+    const dates = datesDuPlan(lecons.map((c) => c.id), plan, u.id);
+    return lecons.filter((c) => (dates[c.id] >= debut && dates[c.id] <= jour) || travailles.has(cle(u.id, c.id)))
+      .map((c) => ({ ue: u.id, id: c.id, titre: c.titre, cle: cle(u.id, c.id), date: dates[c.id] }));
+  });
 }

@@ -1,4 +1,4 @@
-import { couleur } from './commun.js?v=1796797513';
+import { couleur } from './commun.js?v=1796798606';
 
 const NS = 'http://www.w3.org/2000/svg';
 const s = (tag, attrs = {}, ...enfants) => {

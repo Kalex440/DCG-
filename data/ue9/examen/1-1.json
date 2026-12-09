@@ -1,0 +1,846 @@
+{
+ "id": "1-1",
+ "titre": "Définir la comptabilité et ses rôles",
+ "questions": [
+  {
+   "q": "La comptabilité est :",
+   "choix": [
+    "un simple calcul des impôts",
+    "une liste des clients",
+    "un système d'organisation de l'information financière qui saisit, classe, enregistre et présente des données chiffrées",
+    "un logiciel de paie"
+   ],
+   "bonne": 2,
+   "indice": "Définition du chapitre.",
+   "explication": "La comptabilité organise l'information financière pour produire des états (bilan, compte de résultat, annexe)."
+  },
+  {
+   "q": "Les comptes annuels doivent donner :",
+   "choix": [
+    "la valeur de marché de l'entreprise",
+    "une image fidèle du patrimoine, de la situation financière et du résultat",
+    "le cours de bourse",
+    "une prévision des ventes"
+   ],
+   "bonne": 1,
+   "indice": "Expression clé du Code de commerce.",
+   "explication": "L'image fidèle est l'objectif fondamental des comptes annuels (C. com. L.123-14)."
+  },
+  {
+   "q": "Les comptes annuels comprennent :",
+   "choix": [
+    "le journal et le grand livre",
+    "le bilan uniquement",
+    "la balance et les factures",
+    "le bilan, le compte de résultat et l'annexe"
+   ],
+   "bonne": 3,
+   "indice": "Trois documents indissociables.",
+   "explication": "Bilan, compte de résultat et annexe forment un tout indissociable."
+  },
+  {
+   "q": "Le bilan présente :",
+   "choix": [
+    "le patrimoine de l'entreprise à une date donnée (ce qu'elle possède et ce qu'elle doit)",
+    "les ventes du mois",
+    "la liste des salariés",
+    "les charges et produits de l'année"
+   ],
+   "bonne": 0,
+   "indice": "C'est une photographie.",
+   "explication": "Le bilan est un état de stock : actif (emplois) et passif (ressources) à la date de clôture."
+  },
+  {
+   "q": "Le compte de résultat présente :",
+   "choix": [
+    "le patrimoine à une date",
+    "les immobilisations",
+    "les charges et les produits de l'exercice, donc le bénéfice ou la perte",
+    "les dettes uniquement"
+   ],
+   "bonne": 2,
+   "indice": "C'est un film de l'année.",
+   "explication": "Le compte de résultat récapitule les flux de l'exercice : produits − charges = résultat."
+  },
+  {
+   "q": "L'annexe sert à :",
+   "choix": [
+    "compléter et commenter le bilan et le compte de résultat",
+    "lister les clients",
+    "calculer la TVA",
+    "remplacer le bilan"
+   ],
+   "bonne": 0,
+   "indice": "Informations complémentaires.",
+   "explication": "L'annexe donne les méthodes comptables utilisées et des détails nécessaires à la compréhension."
+  },
+  {
+   "q": "La comptabilité est un instrument de preuve car :",
+   "choix": [
+    "elle est tenue par l'État",
+    "elle est toujours publique",
+    "elle remplace tous les contrats",
+    "une comptabilité régulièrement tenue peut être admise par le juge entre commerçants"
+   ],
+   "bonne": 3,
+   "indice": "Dimension juridique.",
+   "explication": "Les documents comptables régulièrement tenus peuvent servir de preuve, notamment entre commerçants."
+  },
+  {
+   "q": "La comptabilité est un outil de gestion car :",
+   "choix": [
+    "elle est obligatoire",
+    "elle fournit des informations pour piloter et décider",
+    "elle sert seulement au fisc",
+    "elle est tenue par un expert"
+   ],
+   "bonne": 1,
+   "indice": "Dimension managériale.",
+   "explication": "Elle permet d'analyser coûts, marges et rentabilité pour décider."
+  },
+  {
+   "q": "La comptabilité est une base de calcul de l'impôt car :",
+   "choix": [
+    "l'impôt est calculé sur le chiffre d'affaires uniquement",
+    "le résultat comptable sert de point de départ au résultat fiscal",
+    "l'administration fixe le bénéfice librement",
+    "elle n'a aucun lien avec l'impôt"
+   ],
+   "bonne": 1,
+   "indice": "Lien avec le droit fiscal.",
+   "explication": "Le résultat fiscal est obtenu à partir du résultat comptable, corrigé de réintégrations et déductions."
+  },
+  {
+   "q": "La comptabilité est une source d'information pour les partenaires car :",
+   "choix": [
+    "elle ne contient aucun chiffre",
+    "seul le dirigeant la consulte",
+    "elle est secrète",
+    "banques, associés, fournisseurs et salariés s'appuient sur les comptes"
+   ],
+   "bonne": 3,
+   "indice": "Dimension informationnelle.",
+   "explication": "Les comptes renseignent les tiers sur la solvabilité, la rentabilité et la pérennité de l'entreprise."
+  },
+  {
+   "q": "Le banquier consulte les comptes surtout pour :",
+   "choix": [
+    "connaître le nom des salariés",
+    "calculer la TVA",
+    "fixer les prix de vente",
+    "apprécier la capacité de l'entreprise à rembourser"
+   ],
+   "bonne": 3,
+   "indice": "Il prête de l'argent.",
+   "explication": "Le banquier évalue la solvabilité et le risque avant d'accorder un crédit."
+  },
+  {
+   "q": "L'associé ou l'investisseur s'intéresse surtout :",
+   "choix": [
+    "aux horaires d'ouverture",
+    "à la rentabilité et aux dividendes possibles",
+    "au planning des congés",
+    "au règlement intérieur"
+   ],
+   "bonne": 1,
+   "indice": "Il a apporté des capitaux.",
+   "explication": "Il veut savoir si son investissement est rentable et sûr."
+  },
+  {
+   "q": "L'administration fiscale utilise la comptabilité pour :",
+   "choix": [
+    "contrôler et calculer l'impôt (IS, TVA)",
+    "accorder des crédits",
+    "recruter des salariés",
+    "fixer les prix"
+   ],
+   "bonne": 0,
+   "indice": "Contrôle fiscal.",
+   "explication": "Elle s'appuie sur les comptes et le fichier des écritures comptables (FEC)."
+  },
+  {
+   "q": "Les salariés et leurs représentants s'intéressent aux comptes pour :",
+   "choix": [
+    "calculer la TVA",
+    "fixer le capital social",
+    "connaître la santé de l'entreprise, l'emploi et la participation",
+    "choisir les fournisseurs"
+   ],
+   "bonne": 2,
+   "indice": "Leur avenir dépend de l'entreprise.",
+   "explication": "Le CSE dispose d'informations économiques ; la participation dépend du bénéfice."
+  },
+  {
+   "q": "Un fournisseur consulte les comptes d'un client pour :",
+   "choix": [
+    "fixer son capital",
+    "évaluer le risque de non-paiement",
+    "connaître ses horaires",
+    "copier ses produits"
+   ],
+   "bonne": 1,
+   "indice": "Il accorde un délai de paiement.",
+   "explication": "Il vérifie la solvabilité avant d'accorder un crédit fournisseur."
+  },
+  {
+   "q": "Les utilisateurs internes de la comptabilité sont :",
+   "choix": [
+    "les dirigeants et les responsables de service",
+    "les fournisseurs",
+    "l'administration fiscale",
+    "les banques"
+   ],
+   "bonne": 0,
+   "indice": "Dans l'entreprise.",
+   "explication": "Les dirigeants utilisent l'information comptable pour gérer ; les autres utilisateurs sont externes."
+  },
+  {
+   "q": "Qui a décrit la méthode de la partie double dans un traité imprimé en 1494 ?",
+   "choix": [
+    "Luca Pacioli",
+    "Colbert",
+    "Adam Smith",
+    "Robbins"
+   ],
+   "bonne": 0,
+   "indice": "Moine et mathématicien italien.",
+   "explication": "Luca Pacioli expose la partie double dans un traité de mathématiques publié à Venise en 1494."
+  },
+  {
+   "q": "La partie double signifie que :",
+   "choix": [
+    "on double les montants",
+    "on tient deux comptabilités séparées",
+    "chaque opération est enregistrée au débit d'un compte et au crédit d'un autre pour le même montant",
+    "chaque opération est enregistrée deux fois dans le même compte"
+   ],
+   "bonne": 2,
+   "indice": "Débit = Crédit.",
+   "explication": "Toute opération a deux aspects (emploi et ressource) : total des débits = total des crédits."
+  },
+  {
+   "q": "Les premières traces de comptabilité remontent :",
+   "choix": [
+    "à la Révolution française",
+    "aux tablettes d'argile de Mésopotamie",
+    "à l'invention de l'ordinateur",
+    "au Code civil de 1804"
+   ],
+   "bonne": 1,
+   "indice": "Plusieurs millénaires avant notre ère.",
+   "explication": "Les tablettes mésopotamiennes enregistraient déjà stocks et échanges."
+  },
+  {
+   "q": "L'ordonnance de Colbert de 1673 :",
+   "choix": [
+    "crée la TVA",
+    "crée l'Autorité des normes comptables",
+    "impose aux marchands de tenir des livres de comptes",
+    "invente la partie double"
+   ],
+   "bonne": 2,
+   "indice": "Ordonnance sur le commerce.",
+   "explication": "L'ordonnance de 1673 (Code Savary) organise la tenue des livres des commerçants."
+  },
+  {
+   "q": "Les premiers plans comptables français datent de :",
+   "choix": [
+    "1804 puis 1958",
+    "2014 puis 2020",
+    "1494 puis 1673",
+    "1947 puis 1982"
+   ],
+   "bonne": 3,
+   "indice": "Après la Seconde Guerre mondiale.",
+   "explication": "Le plan comptable de 1947 est suivi de celui de 1982, puis du PCG actuel."
+  },
+  {
+   "q": "Le plan comptable général actuel résulte du règlement :",
+   "choix": [
+    "Colbert 1673",
+    "CRC 99-02",
+    "ANC n° 2014-03",
+    "IFRS 15"
+   ],
+   "bonne": 2,
+   "indice": "Autorité des normes comptables.",
+   "explication": "Le règlement ANC 2014-03 (régulièrement modifié) constitue le PCG en vigueur."
+  },
+  {
+   "q": "Les normes IFRS sont obligatoires en Europe pour :",
+   "choix": [
+    "toutes les PME",
+    "les entrepreneurs individuels",
+    "les associations",
+    "les comptes consolidés des sociétés cotées"
+   ],
+   "bonne": 3,
+   "indice": "Depuis 2005.",
+   "explication": "Depuis 2005, les groupes cotés de l'UE établissent leurs comptes consolidés en IFRS."
+  },
+  {
+   "q": "Qui élabore les normes IFRS ?",
+   "choix": [
+    "l'ANC",
+    "L'IASB (International Accounting Standards Board)",
+    "la Banque de France",
+    "le Parlement français"
+   ],
+   "bonne": 1,
+   "indice": "Organisme international privé.",
+   "explication": "L'IASB élabore les IFRS ; l'UE les adopte ensuite."
+  },
+  {
+   "q": "En France, l'organisme qui fixe les règles comptables est :",
+   "choix": [
+    "l'ANC (Autorité des normes comptables)",
+    "l'IASB",
+    "la CNIL",
+    "l'URSSAF"
+   ],
+   "bonne": 0,
+   "indice": "Normalisateur national.",
+   "explication": "L'ANC établit les règlements comptables français (dont le PCG)."
+  },
+  {
+   "q": "La comptabilité est liée au droit des sociétés notamment par :",
+   "choix": [
+    "l'établissement des comptes annuels et la distribution des dividendes",
+    "le Code de la route",
+    "le droit pénal uniquement",
+    "le contrat de travail"
+   ],
+   "bonne": 0,
+   "indice": "Les associés approuvent les comptes.",
+   "explication": "Le droit des sociétés impose l'établissement, l'approbation et parfois la publication des comptes, et encadre les dividendes."
+  },
+  {
+   "q": "La comptabilité est liée au droit fiscal notamment par :",
+   "choix": [
+    "le calcul du résultat fiscal et de la TVA",
+    "la durée du travail",
+    "le droit de la famille",
+    "la rédaction des statuts"
+   ],
+   "bonne": 0,
+   "indice": "Impôts.",
+   "explication": "Le droit fiscal utilise les données comptables pour l'IS, l'IR et la TVA."
+  },
+  {
+   "q": "La comptabilité est liée au droit social notamment par :",
+   "choix": [
+    "le dépôt des marques",
+    "la paie et les charges sociales",
+    "la TVA",
+    "les contrats de vente"
+   ],
+   "bonne": 1,
+   "indice": "Salaires.",
+   "explication": "La comptabilisation des salaires et cotisations découle du droit du travail et de la sécurité sociale."
+  },
+  {
+   "q": "La comptabilité générale (financière) est :",
+   "choix": [
+    "tenue uniquement par l'État",
+    "facultative et libre",
+    "réservée au contrôle de gestion interne",
+    "obligatoire et normalisée, tournée vers les tiers"
+   ],
+   "bonne": 3,
+   "indice": "Elle s'adresse à l'extérieur.",
+   "explication": "La comptabilité financière suit le PCG et informe les partenaires externes."
+  },
+  {
+   "q": "La comptabilité de gestion (analytique) est :",
+   "choix": [
+    "obligatoire pour toutes les entreprises",
+    "identique à la comptabilité générale",
+    "facultative et tournée vers le pilotage interne",
+    "destinée uniquement au fisc"
+   ],
+   "bonne": 2,
+   "indice": "Calcul des coûts.",
+   "explication": "Elle calcule coûts et marges par produit ou activité pour aider la direction."
+  },
+  {
+   "q": "Un exercice comptable dure en principe :",
+   "choix": [
+    "5 ans",
+    "12 mois",
+    "1 mois",
+    "24 mois"
+   ],
+   "bonne": 1,
+   "indice": "Souvent du 1er janvier au 31 décembre.",
+   "explication": "L'exercice dure normalement 12 mois (avec des exceptions pour le premier exercice)."
+  },
+  {
+   "q": "Le principe d'image fidèle est inscrit dans :",
+   "choix": [
+    "le Code pénal",
+    "la Constitution",
+    "le Code de la route",
+    "le Code de commerce"
+   ],
+   "bonne": 3,
+   "indice": "Article L.123-14.",
+   "explication": "Le Code de commerce impose des comptes réguliers, sincères et donnant une image fidèle."
+  },
+  {
+   "q": "Des comptes réguliers sont des comptes :",
+   "choix": [
+    "conformes aux règles et procédures en vigueur",
+    "publiés chaque mois",
+    "établis par l'État",
+    "contrôlés par la police"
+   ],
+   "bonne": 0,
+   "indice": "Respect des règles.",
+   "explication": "La régularité = conformité aux règles comptables."
+  },
+  {
+   "q": "Des comptes sincères sont des comptes :",
+   "choix": [
+    "sans erreurs de frappe",
+    "signés par un avocat",
+    "toujours bénéficiaires",
+    "établis de bonne foi, avec une juste connaissance de la réalité"
+   ],
+   "bonne": 3,
+   "indice": "Bonne foi.",
+   "explication": "La sincérité suppose l'application de bonne foi des règles, en fonction de l'information disponible."
+  },
+  {
+   "q": "Qui doit tenir une comptabilité ?",
+   "choix": [
+    "Personne, c'est facultatif",
+    "Uniquement les banques",
+    "Les commerçants, les sociétés et de nombreux professionnels",
+    "Uniquement les grandes entreprises"
+   ],
+   "bonne": 2,
+   "indice": "Obligation légale.",
+   "explication": "Le Code de commerce impose une comptabilité aux commerçants ; d'autres textes visent sociétés, associations, professions libérales."
+  },
+  {
+   "q": "Le livre-journal enregistre :",
+   "choix": [
+    "le bilan de fin d'année",
+    "toutes les opérations au jour le jour, par ordre chronologique",
+    "les comptes classés par numéro",
+    "uniquement les salaires"
+   ],
+   "bonne": 1,
+   "indice": "Chronologique.",
+   "explication": "Le journal est le livre d'enregistrement chronologique de toutes les écritures."
+  },
+  {
+   "q": "Le grand livre regroupe :",
+   "choix": [
+    "les fiches de paie",
+    "les statuts de la société",
+    "l'ensemble des comptes avec leurs mouvements",
+    "les factures papier"
+   ],
+   "bonne": 2,
+   "indice": "Classement par compte.",
+   "explication": "Le grand livre reprend les écritures du journal, classées compte par compte."
+  },
+  {
+   "q": "La balance est :",
+   "choix": [
+    "un compte de banque",
+    "le compte de résultat",
+    "un tableau qui récapitule les totaux et soldes de tous les comptes",
+    "un appareil de mesure"
+   ],
+   "bonne": 2,
+   "indice": "Elle vérifie l'égalité débit = crédit.",
+   "explication": "La balance liste pour chaque compte le total débit, le total crédit et le solde ; elle doit être équilibrée."
+  },
+  {
+   "q": "La durée de conservation des documents comptables (Code de commerce) est de :",
+   "choix": [
+    "10 ans",
+    "1 an",
+    "3 ans",
+    "50 ans"
+   ],
+   "bonne": 0,
+   "indice": "Obligation commerciale.",
+   "explication": "Livres et pièces justificatives se conservent 10 ans (6 ans pour le délai de reprise fiscal)."
+  },
+  {
+   "q": "Une pièce justificative est :",
+   "choix": [
+    "un tableau de bord",
+    "un compte du grand livre",
+    "une écriture comptable",
+    "un document qui prouve une opération (facture, relevé, bulletin de paie)"
+   ],
+   "bonne": 3,
+   "indice": "Pas d'écriture sans pièce.",
+   "explication": "Chaque écriture doit s'appuyer sur une pièce justificative datée et référencée."
+  },
+  {
+   "q": "« Pas d'écriture sans pièce » signifie que :",
+   "choix": [
+    "on peut écrire sans justificatif",
+    "les pièces ne sont jamais conservées",
+    "toute écriture doit être justifiée par un document",
+    "seules les ventes sont justifiées"
+   ],
+   "bonne": 2,
+   "indice": "Principe de preuve.",
+   "explication": "Le justificatif garantit la réalité de l'opération et permet le contrôle."
+  },
+  {
+   "q": "La comptabilité d'engagement signifie que :",
+   "choix": [
+    "on enregistre seulement les encaissements",
+    "on enregistre les opérations à la date de la facture, pas au paiement",
+    "on enregistre à la fin de l'année",
+    "on enregistre seulement les décaissements"
+   ],
+   "bonne": 1,
+   "indice": "Droits et obligations nés.",
+   "explication": "Charges et produits sont rattachés à la date où l'obligation naît (facture), indépendamment du paiement."
+  },
+  {
+   "q": "La comptabilité de trésorerie (recettes-dépenses) enregistre :",
+   "choix": [
+    "les provisions",
+    "les encaissements et décaissements au moment où ils ont lieu",
+    "les factures à leur date d'émission",
+    "les amortissements"
+   ],
+   "bonne": 1,
+   "indice": "Mouvements d'argent.",
+   "explication": "Elle suit les flux de trésorerie ; certaines petites entreprises peuvent l'utiliser en cours d'exercice."
+  },
+  {
+   "q": "Les états financiers servent à :",
+   "choix": [
+    "communiquer une information synthétique sur la situation de l'entreprise",
+    "calculer les salaires",
+    "cacher les dettes",
+    "remplacer les contrats"
+   ],
+   "bonne": 0,
+   "indice": "Synthèse.",
+   "explication": "Ils résument l'activité et la situation pour les utilisateurs internes et externes."
+  },
+  {
+   "q": "Pourquoi la comptabilité doit-elle être normalisée ?",
+   "choix": [
+    "Pour que les comptes soient comparables, compréhensibles et fiables",
+    "Pour augmenter les impôts",
+    "Pour cacher les résultats",
+    "Pour compliquer le travail"
+   ],
+   "bonne": 0,
+   "indice": "Un langage commun.",
+   "explication": "La normalisation crée un langage commun qui rend les comptes comparables entre entreprises et dans le temps."
+  },
+  {
+   "q": "Le résultat comptable est :",
+   "choix": [
+    "la différence entre les produits et les charges de l'exercice",
+    "le capital social",
+    "la trésorerie en banque",
+    "le chiffre d'affaires"
+   ],
+   "bonne": 0,
+   "indice": "Produits − charges.",
+   "explication": "Bénéfice si produits > charges, perte dans le cas contraire."
+  },
+  {
+   "q": "Une entreprise réalise 500 000 € de produits et 430 000 € de charges. Son résultat est :",
+   "choix": [
+    "une perte de 70 000 €",
+    "un bénéfice de 500 000 €",
+    "un bénéfice de 70 000 €",
+    "un bénéfice de 930 000 €"
+   ],
+   "bonne": 2,
+   "indice": "Produits − charges.",
+   "explication": "500 000 − 430 000 = 70 000 € de bénéfice."
+  },
+  {
+   "q": "Un bénéfice comptable signifie-t-il que l'entreprise a de l'argent en banque ?",
+   "choix": [
+    "Oui, si l'entreprise est une SARL",
+    "Pas forcément : résultat et trésorerie sont différents",
+    "Non, jamais",
+    "Oui, toujours"
+   ],
+   "bonne": 1,
+   "indice": "Les clients n'ont peut-être pas encore payé.",
+   "explication": "Le résultat est calculé en droits constatés ; des créances non encaissées ou des investissements peuvent vider la trésorerie."
+  },
+  {
+   "q": "Le patrimoine d'une entreprise correspond à :",
+   "choix": [
+    "l'ensemble de ses biens et créances diminué de ses dettes",
+    "son chiffre d'affaires annuel",
+    "ses salaires versés",
+    "ses prix de vente"
+   ],
+   "bonne": 0,
+   "indice": "Ce qu'elle possède − ce qu'elle doit.",
+   "explication": "Patrimoine (capitaux propres) = actif − dettes."
+  },
+  {
+   "q": "Les capitaux propres représentent :",
+   "choix": [
+    "les stocks de marchandises",
+    "les factures clients",
+    "ce qui appartient aux associés (capital, réserves, résultat)",
+    "les dettes envers les banques"
+   ],
+   "bonne": 2,
+   "indice": "Ressources propres.",
+   "explication": "Les capitaux propres regroupent apports, bénéfices mis en réserve et résultat de l'exercice."
+  },
+  {
+   "q": "L'expert-comptable intervient pour :",
+   "choix": [
+    "juger les litiges commerciaux",
+    "tenir et présenter les comptes de ses clients",
+    "voter les lois fiscales",
+    "certifier les comptes de ses propres clients"
+   ],
+   "bonne": 1,
+   "indice": "Profession réglementée (OEC).",
+   "explication": "L'expert-comptable tient, surveille et présente les comptes ; la certification relève du commissaire aux comptes."
+  },
+  {
+   "q": "Le commissaire aux comptes a pour mission de :",
+   "choix": [
+    "recruter les salariés",
+    "tenir la comptabilité de la société",
+    "fixer les prix",
+    "certifier que les comptes sont réguliers, sincères et donnent une image fidèle"
+   ],
+   "bonne": 3,
+   "indice": "Auditeur légal.",
+   "explication": "Le CAC audite et certifie les comptes ; il ne peut pas tenir la comptabilité qu'il contrôle."
+  },
+  {
+   "q": "Le fichier des écritures comptables (FEC) doit être remis :",
+   "choix": [
+    "aux clients chaque mois",
+    "à la banque à chaque prêt",
+    "aux salariés chaque année",
+    "à l'administration fiscale en cas de contrôle"
+   ],
+   "bonne": 3,
+   "indice": "Format numérique normalisé.",
+   "explication": "Les entreprises tenant une comptabilité informatisée remettent le FEC lors d'un contrôle fiscal."
+  },
+  {
+   "q": "La comptabilité permet de mesurer la performance de l'entreprise grâce :",
+   "choix": [
+    "au compte de résultat (marges, résultat)",
+    "au règlement intérieur",
+    "aux statuts",
+    "au registre du personnel"
+   ],
+   "bonne": 0,
+   "indice": "Performance = résultat.",
+   "explication": "Le compte de résultat et ses soldes intermédiaires mesurent la performance de l'exercice."
+  },
+  {
+   "q": "La comptabilité permet d'apprécier la solvabilité grâce :",
+   "choix": [
+    "au bilan (dettes, trésorerie, capitaux propres)",
+    "au règlement intérieur",
+    "aux bulletins de paie",
+    "au compte de résultat uniquement"
+   ],
+   "bonne": 0,
+   "indice": "Peut-elle payer ses dettes ?",
+   "explication": "Le bilan montre ce que l'entreprise possède et doit : base de l'analyse de solvabilité."
+  },
+  {
+   "q": "Un document comptable falsifié peut entraîner :",
+   "choix": [
+    "une hausse du capital",
+    "aucune conséquence",
+    "une baisse automatique des impôts",
+    "des sanctions pénales (faux, présentation de comptes infidèles)"
+   ],
+   "bonne": 3,
+   "indice": "Dimension juridique.",
+   "explication": "La présentation de comptes infidèles et les faux en écriture sont des infractions pénales."
+  },
+  {
+   "q": "Le rôle d'information externe de la comptabilité suppose souvent :",
+   "choix": [
+    "leur destruction après un an",
+    "la publication des comptes au greffe pour certaines sociétés",
+    "l'envoi des comptes à tous les clients",
+    "l'affichage des comptes dans la rue"
+   ],
+   "bonne": 1,
+   "indice": "Publicité légale.",
+   "explication": "Les sociétés commerciales déposent leurs comptes au greffe du tribunal de commerce."
+  },
+  {
+   "q": "Pourquoi dit-on que la comptabilité est un « langage des affaires » ?",
+   "choix": [
+    "Parce qu'elle est enseignée au lycée",
+    "Parce qu'elle remplace les contrats",
+    "Parce qu'elle s'écrit en anglais",
+    "Parce qu'elle permet à tous les partenaires de comprendre la situation de l'entreprise avec des règles communes"
+   ],
+   "bonne": 3,
+   "indice": "Communication normalisée.",
+   "explication": "Ses règles communes permettent aux dirigeants, banques, investisseurs et État de se comprendre."
+  },
+  {
+   "q": "Une PME utilise un logiciel comptable. Quel avantage principal ?",
+   "choix": [
+    "Automatiser la saisie, les reports et les états, avec moins d'erreurs",
+    "Ne plus avoir besoin de clôturer",
+    "Ne plus conserver les pièces",
+    "Supprimer toute obligation légale"
+   ],
+   "bonne": 0,
+   "indice": "L'outil n'efface pas les obligations.",
+   "explication": "Le logiciel accélère le travail et fiabilise les calculs, mais les obligations légales demeurent."
+  },
+  {
+   "q": "La comptabilité nationale (INSEE) se distingue de la comptabilité d'entreprise car elle :",
+   "choix": [
+    "suit le PCG",
+    "décrit l'économie d'un pays dans son ensemble",
+    "est tenue par l'expert-comptable",
+    "concerne une seule entreprise"
+   ],
+   "bonne": 1,
+   "indice": "Lien avec l'UE 5.",
+   "explication": "La comptabilité nationale agrège les opérations des secteurs institutionnels (PIB, VA)."
+  },
+  {
+   "q": "Le compte de résultat permet de calculer :",
+   "choix": [
+    "le nombre de salariés",
+    "la valeur des actions en bourse",
+    "le bénéfice ou la perte de l'exercice",
+    "la valeur du fonds de commerce"
+   ],
+   "bonne": 2,
+   "indice": "Produits − charges.",
+   "explication": "Le résultat apparaît au compte de résultat et se retrouve au passif du bilan."
+  },
+  {
+   "q": "Où retrouve-t-on le résultat de l'exercice au bilan ?",
+   "choix": [
+    "À l'actif, dans les immobilisations",
+    "Il n'apparaît pas au bilan",
+    "Au passif, dans les capitaux propres",
+    "À l'actif, dans les stocks"
+   ],
+   "bonne": 2,
+   "indice": "Il appartient aux associés.",
+   "explication": "Le résultat est inscrit dans les capitaux propres, au passif, avant son affectation."
+  },
+  {
+   "q": "Un utilisateur externe de la comptabilité est :",
+   "choix": [
+    "le directeur général",
+    "le responsable des achats",
+    "le contrôleur de gestion interne",
+    "un banquier"
+   ],
+   "bonne": 3,
+   "indice": "Hors de l'entreprise.",
+   "explication": "Banques, fisc, fournisseurs, clients et investisseurs sont des utilisateurs externes."
+  },
+  {
+   "q": "La comptabilité « enregistre des données chiffrées ». Lesquelles ?",
+   "choix": [
+    "Uniquement des quantités physiques",
+    "Des horaires de travail",
+    "Des flux et des stocks de valeurs exprimés en unités monétaires",
+    "Des opinions des clients"
+   ],
+   "bonne": 2,
+   "indice": "Tout est exprimé en euros.",
+   "explication": "La comptabilité traduit en monnaie les opérations (flux) et le patrimoine (stocks)."
+  },
+  {
+   "q": "Pourquoi la comptabilité est-elle utile même à un entrepreneur individuel ?",
+   "choix": [
+    "Uniquement si il a plus de 50 salariés",
+    "Pour connaître sa rentabilité, déclarer ses revenus et prouver son activité",
+    "Uniquement pour obtenir un logo",
+    "Elle ne lui sert à rien"
+   ],
+   "bonne": 1,
+   "indice": "Gestion + fiscalité + preuve.",
+   "explication": "Même une petite entreprise a besoin de connaître ses résultats et de justifier ses déclarations."
+  },
+  {
+   "q": "Dans un sujet de DCG sur le rôle de la comptabilité, une bonne réponse :",
+   "choix": [
+    "ne cite aucun utilisateur",
+    "se limite à une définition",
+    "présente ses dimensions (preuve, gestion, fiscalité, information) avec des exemples d'utilisateurs",
+    "récite l'histoire depuis la Mésopotamie sans lien avec la question"
+   ],
+   "bonne": 2,
+   "indice": "Structurer par dimensions.",
+   "explication": "Il faut organiser la réponse autour des rôles et les illustrer par les besoins des utilisateurs."
+  },
+  {
+   "q": "Une écriture comptable comporte au minimum :",
+   "choix": [
+    "le bilan de l'année",
+    "le nom du client et sa signature",
+    "une date, des comptes débités et crédités, un libellé et des montants égaux",
+    "uniquement un montant"
+   ],
+   "bonne": 2,
+   "indice": "Respect de la partie double.",
+   "explication": "Chaque écriture est datée, libellée, justifiée et équilibrée (débit = crédit)."
+  },
+  {
+   "q": "Le principe de prudence conduit à :",
+   "choix": [
+    "surévaluer les stocks",
+    "ignorer les risques",
+    "ne pas comptabiliser les gains probables mais tenir compte des pertes probables",
+    "comptabiliser tous les gains espérés"
+   ],
+   "bonne": 2,
+   "indice": "Ne pas embellir les comptes.",
+   "explication": "La prudence évite de transférer sur l'avenir des risques présents ; les gains latents ne sont pas comptabilisés."
+  },
+  {
+   "q": "La permanence des méthodes signifie que :",
+   "choix": [
+    "l'entreprise change de méthode chaque année",
+    "l'entreprise applique les mêmes méthodes d'un exercice à l'autre, sauf changement justifié",
+    "les méthodes sont choisies par le banquier",
+    "les méthodes sont fixées par contrat"
+   ],
+   "bonne": 1,
+   "indice": "Comparabilité dans le temps.",
+   "explication": "Elle garantit la comparabilité des comptes ; tout changement doit être justifié et expliqué dans l'annexe."
+  },
+  {
+   "q": "Le principe d'indépendance des exercices impose de :",
+   "choix": [
+    "ignorer les factures de décembre reçues en janvier",
+    "rattacher à chaque exercice les charges et produits qui le concernent",
+    "tout enregistrer à la date de paiement",
+    "fusionner deux exercices"
+   ],
+   "bonne": 1,
+   "indice": "Chaque année ses opérations.",
+   "explication": "Une facture d'électricité de décembre N reçue en janvier N+1 est rattachée à N (charge à payer)."
+  }
+ ]
+}

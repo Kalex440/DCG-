@@ -1,9 +1,9 @@
 // Dashboard (menu du bouton K) : style sombre et orange, données de révision de Kendji.
-import { h, aujourdhui } from '../dom.js?v=1796797513';
-import { CONFIG } from '../config.js?v=1796797513';
-import { missionsDuJour } from '../missions.js?v=1796797513';
-import { serieJours, dernieresSeances, progressionUes, progressionHebdo } from '../tableau.js?v=1796797513';
-import { chargerTout, COURT } from './commun.js?v=1796797513';
+import { h, aujourdhui } from '../dom.js?v=1796798606';
+import { CONFIG } from '../config.js?v=1796798606';
+import { missionsDuJour } from '../missions.js?v=1796798606';
+import { serieJours, dernieresSeances, progressionUes, progressionHebdo } from '../tableau.js?v=1796798606';
+import { chargerTout, COURT } from './commun.js?v=1796798606';
 
 const NS = 'http://www.w3.org/2000/svg';
 const s = (tag, attrs = {}, ...enfants) => { const el = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v); el.append(...enfants); return el; };
