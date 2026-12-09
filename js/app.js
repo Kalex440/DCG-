@@ -1,16 +1,18 @@
-import { h } from './dom.js?v=1796793646';
-import { creerStore } from './store.js?v=1796793646';
-import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796793646';
-import { accueil } from './vues/accueil.js?v=1796793646';
-import { seance } from './vues/seance.js?v=1796793646';
-import { revision } from './vues/revision.js?v=1796793646';
-import { progression } from './vues/progression.js?v=1796793646';
-import { drive } from './vues/drive.js?v=1796793646';
-import { cours } from './vues/cours.js?v=1796793646';
-import { badges } from './vues/badges.js?v=1796793646';
-import { bibliotheque } from './vues/bibliotheque.js?v=1796793646';
-import { boutonTheme } from './theme.js?v=1796793646';
-import { robot } from './vues/robot.js?v=1796793646';
+import { h } from './dom.js?v=1796795307';
+import { creerStore } from './store.js?v=1796795307';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796795307';
+import { accueil } from './vues/accueil.js?v=1796795307';
+import { seance } from './vues/seance.js?v=1796795307';
+import { revision } from './vues/revision.js?v=1796795307';
+import { progression } from './vues/progression.js?v=1796795307';
+import { drive } from './vues/drive.js?v=1796795307';
+import { cours } from './vues/cours.js?v=1796795307';
+import { badges } from './vues/badges.js?v=1796795307';
+import { bibliotheque } from './vues/bibliotheque.js?v=1796795307';
+import { dashboard } from './vues/dashboard.js?v=1796795307';
+import { roue } from './vues/roue.js?v=1796795307';
+import { boutonTheme } from './theme.js?v=1796795307';
+import { robot } from './vues/robot.js?v=1796795307';
 
 const app = document.getElementById('app');
 const auth = await initAuth();
@@ -26,7 +28,7 @@ function demarrer() {
 document.getElementById('haut-droite').append(
   boutonTheme(h),
   h('button', { class: 'deconnexion', type: 'button', onclick: () => deconnecter(auth.client) }, 'Déconnexion'),
-  h('span', { class: 'avatar', 'aria-label': 'Kendji' }, 'K'));
+  menuCompte());
 document.body.append(...robot(auth));
 const store = creerStore({ client: auth.session ? auth.client : null, storage: localStorage });
 const ctx = { store, auth };
@@ -43,6 +45,8 @@ async function afficher() {
       : route === 'cours' ? await cours(ctx)
       : route === 'badges' ? await badges(ctx)
       : route === 'bibliotheque' || route === 'annales' ? await bibliotheque(ctx, route)
+      : route === 'dashboard' ? await dashboard(ctx)
+      : route === 'roue' ? await roue(ctx)
       : await accueil(ctx);
     app.replaceChildren(vue);
     for (const a of document.querySelectorAll('#menu a')) a.classList.toggle('actif', a.dataset.route === (route || ''));
@@ -55,4 +59,18 @@ async function afficher() {
 addEventListener('hashchange', afficher);
 addEventListener('online', () => store.synchroniser());
 afficher();
+}
+
+// Bouton K : petit menu avec le Dashboard et la roue de révision.
+function menuCompte() {
+  const liste = h('div', { class: 'menu-compte', id: 'menu-compte', role: 'menu', hidden: true },
+    h('a', { href: '#/dashboard', role: 'menuitem' }, h('span', { 'aria-hidden': 'true' }, '📊'), 'Dashboard'),
+    h('a', { href: '#/roue', role: 'menuitem' }, h('span', { 'aria-hidden': 'true' }, '🎯'), 'Roue de révision'));
+  const bouton = h('button', { class: 'avatar', type: 'button', 'aria-label': 'Menu de Kendji', 'aria-haspopup': 'menu', 'aria-expanded': 'false', 'aria-controls': 'menu-compte' }, 'K');
+  const ouvrir = (oui) => { liste.hidden = !oui; bouton.setAttribute('aria-expanded', String(oui)); };
+  bouton.addEventListener('click', (e) => { e.stopPropagation(); ouvrir(liste.hidden); if (!liste.hidden) liste.querySelector('a').focus(); });
+  liste.addEventListener('click', () => ouvrir(false));
+  document.addEventListener('click', (e) => { if (!liste.hidden && !liste.contains(e.target)) ouvrir(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !liste.hidden) { ouvrir(false); bouton.focus(); } });
+  return h('span', { class: 'compte' }, bouton, liste);
 }

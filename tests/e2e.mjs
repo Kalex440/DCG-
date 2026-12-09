@@ -206,6 +206,41 @@ test('menu : lien externe Les Geeks des Chiffres dans Liens', async () => {
   assert.equal(await annales.getAttribute('target'), '_blank');
 });
 
+test('menu K : Dashboard et Roue de révision', async () => {
+  const p = await page({ sync: false, largeur: 1440 });
+  await p.addInitScript(() => {
+    const t = [];
+    for (let d = 1; d <= 9; d++) for (let i = 0; i < 6; i++) t.push({ chapitre: d % 2 ? '1-1' : 'ue1/1-1', question: `q${d}${i}`, juste: i % 3 !== 0, date: `2026-12-${String(d).padStart(2, '0')}` });
+    localStorage.setItem('dcg.hist', JSON.stringify(t));
+    localStorage.setItem('dcg.chap', JSON.stringify({ '1-1': { chapitre: '1-1', statut: 'Vu', meilleur_score: 80 } }));
+  });
+  await p.goto(BASE);
+  await p.getByText(/Chapitres? du jour/).first().waitFor();
+  const k = p.getByRole('button', { name: 'Menu de Kendji' });
+  await k.click();
+  assert.equal(await k.getAttribute('aria-expanded'), 'true');
+  await p.keyboard.press('Escape');
+  assert.equal(await p.locator('#menu-compte').isHidden(), true);
+  await k.click();
+  await p.getByRole('menuitem', { name: 'Dashboard' }).click();
+  await p.getByText('Dernières séances').waitFor();
+  const texte = await p.locator('.dash').innerText();
+  assert.match(texte, /Questions répondues\s+❓\s+54/);
+  assert.match(texte, /Chapitres validés\s+🏅\s+1\/56/);
+  assert.match(texte, /Série en cours\s+🔥\s+9 jours/);
+  assert.doesNotMatch(texte, /NaN|undefined|object HTMLElement|\bnull\b/);
+  await p.locator('.dash-activite rect[fill="transparent"]').nth(28).hover();
+  await p.locator('.dash-bulle').getByText('6 questions').waitFor();
+  await p.screenshot({ path: '/tmp/dcg-dashboard.png', fullPage: true });
+  await k.click();
+  await p.getByRole('menuitem', { name: 'Roue de révision' }).click();
+  await p.emulateMedia({ reducedMotion: 'reduce' });
+  await p.getByRole('button', { name: /Lancer la roue/ }).click();
+  await p.getByRole('link', { name: 'Faire la séance →' }).waitFor();
+  await p.screenshot({ path: '/tmp/dcg-roue.png' });
+  assert.deepEqual(p.erreurs, []);
+});
+
 test('connexion : carte centrée dans l\'écran', async () => {
   const p = await page({ connecte: false, sync: false, largeur: 1920 });
   await p.goto(BASE);

@@ -231,3 +231,72 @@ main:has(.page-accueil){max-width:1200px}
 .stat-principale > :first-child{flex:none}
 .grille-stats .reste{color:var(--bleu);font-size:.85rem}
 [data-theme=sombre] .grille-stats .reste{color:#93c5fd}
+
+/* Menu du bouton K */
+.compte{position:relative;display:inline-block}
+button.avatar{border:0;cursor:pointer;font:inherit;font-weight:700}
+button.avatar:hover,button.avatar[aria-expanded=true]{box-shadow:0 0 0 3px var(--bleu-clair)}
+.menu-compte{position:absolute;right:0;top:calc(100% + 8px);z-index:60;min-width:210px;background:#fff;border-radius:14px;box-shadow:0 14px 36px rgba(15,23,42,.22);padding:6px}
+.menu-compte a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:10px;color:var(--texte);text-decoration:none;font-weight:600}
+.menu-compte a:hover,.menu-compte a:focus-visible{background:var(--bleu-clair);outline:none}
+[data-theme=sombre] .menu-compte{background:#141c33;box-shadow:0 14px 36px rgba(0,0,0,.5)}
+[data-theme=sombre] .menu-compte a:hover,[data-theme=sombre] .menu-compte a:focus-visible{background:#1f2c52}
+
+/* Dashboard : sombre et orange, quel que soit le thème */
+.dash{--d-fond:#0a0a0b;--d-carte:#141416;--d-bord:#242428;--d-texte:#f4f4f5;--d-gris:#8b8b93;--d-orange:#f97316;--d-orange-clair:#fb923c;background:var(--d-fond);color:var(--d-texte);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:16px}
+.dash h1{font-size:1.5rem;margin:0}.dash h2{font-size:1rem;margin:0;color:var(--d-texte)}
+.dash-gris,.dash-tete p{color:var(--d-gris);font-size:.85rem}
+.dash-tete{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.dash-tete p{margin:.2em 0 0}
+.dash-tete-droite{display:flex;gap:8px;flex-wrap:wrap}
+.dash-pastille{border:1px solid var(--d-bord);background:var(--d-carte);border-radius:999px;padding:6px 12px;font-size:.82rem;font-weight:600}
+.dash-pastille.orange{border-color:var(--d-orange);color:var(--d-orange-clair)}
+.dash-carte{background:var(--d-carte);border:1px solid var(--d-bord);border-radius:16px;padding:16px 18px;position:relative}
+.dash-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.dash-kpi{display:flex;flex-direction:column;gap:4px;overflow:hidden}
+.dash-kpi-tete{display:flex;justify-content:space-between;align-items:center;color:var(--d-gris);font-size:.85rem;font-weight:600}
+.dash-icone{width:36px;height:36px;border-radius:50%;background:rgba(249,115,22,.16);border:1px solid rgba(249,115,22,.45);display:grid;place-items:center;font-size:1rem}
+.dash-valeur{font-size:1.7rem;font-weight:800;letter-spacing:-.01em}
+.dash-tendance{font-size:.78rem;color:var(--d-gris)}.dash-tendance.hausse{color:#4ade80}.dash-tendance.baisse{color:#f87171}
+.dash-etincelle{width:100%;height:44px;margin-top:6px}
+.dash-jauge{height:8px;border-radius:4px;background:#27272b;overflow:hidden;margin-top:auto}
+.dash-kpi .dash-jauge{margin-top:18px}
+.dash-jauge span{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#c2410c,var(--d-orange-clair))}
+.dash-jours{display:grid;grid-template-columns:repeat(14,1fr);gap:3px;margin-top:16px}
+.dash-jours i{height:22px;border-radius:4px;background:#27272b}.dash-jours i.on{background:var(--d-orange)}
+.dash-entete{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px}
+.dash-entete a{color:var(--d-orange-clair);font-size:.85rem;font-weight:600;text-decoration:none}
+.dash-periodes{display:flex;background:#0f0f11;border:1px solid var(--d-bord);border-radius:10px;padding:3px}
+.dash-periodes button{background:none;border:0;color:var(--d-gris);font:inherit;font-size:.8rem;font-weight:600;padding:5px 10px;border-radius:8px;cursor:pointer}
+.dash-periodes button.actif{background:var(--d-orange);color:#fff}
+.dash-chiffres{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:8px}
+.dash-chiffres div{display:flex;flex-direction:column}.dash-chiffres strong{font-size:1.35rem}
+.dash-graphe{position:relative}
+.dash-bulle{position:absolute;top:0;transform:translateX(-50%);background:#232327;border:1px solid #3a3a40;border-radius:10px;padding:7px 10px;font-size:.78rem;display:flex;flex-direction:column;pointer-events:none;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.dash-bas{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px}
+.dash-seances{list-style:none;margin:0;padding:0}
+.dash-seances li{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--d-bord)}.dash-seances li:last-child{border-bottom:0}
+.dash-seances a{flex:1;min-width:0;color:var(--d-texte);text-decoration:none}
+.dash-seances a strong{display:block;font-size:.88rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dash-seances small{color:var(--d-gris);font-size:.75rem}
+.dash-ue-badge{flex:none;font-size:.7rem;font-weight:800;color:#fff;border-radius:8px;padding:6px 8px;min-width:64px;text-align:center}
+.dash-note{text-align:right;font-weight:800;display:flex;flex-direction:column}
+.dash-note small{font-weight:600}.dash-note small.ok{color:#4ade80}.dash-note small.ko{color:var(--d-orange-clair)}
+.dash-ues{display:flex;flex-direction:column;gap:16px}
+.dash-ue-tete{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:6px}.dash-ue-tete small{color:var(--d-gris)}
+.dash-banniere{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-radius:16px;padding:18px 20px;background:linear-gradient(110deg,#1a1208,#2a1607 55%,#431d05);border:1px solid #4a2a10}
+.dash-banniere p{margin:.3em 0 0;color:#fdba74;font-size:.88rem}
+.dash-bouton{background:var(--d-orange);color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:11px 18px;white-space:nowrap}
+.dash-bouton:hover{background:#ea580c}
+@media (max-width:1100px){.dash-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.dash-bas{grid-template-columns:1fr}}
+@media (max-width:560px){.dash{padding:14px;border-radius:16px}.dash-kpis{grid-template-columns:1fr}}
+
+/* Roue de révision */
+.roue-page{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.roue-zone{display:flex;flex-direction:column;align-items:center;gap:16px}
+.roue-svg{width:100%;max-width:400px}
+.roue-disque{transform-box:view-box;transform-origin:160px 160px}
+.roue-bouton{font-size:1.1rem;padding:14px 26px}
+.roue-liste{list-style:none;margin:0;padding:0}
+.roue-liste li{display:grid;grid-template-columns:12px 1fr auto;gap:10px;align-items:center;padding:7px 0;font-size:.9rem;border-bottom:1px solid #e2e8f0}
+[data-theme=sombre] .roue-liste li{border-color:#273352}
+@media (max-width:900px){.roue-page{grid-template-columns:1fr}}
