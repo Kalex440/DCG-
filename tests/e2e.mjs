@@ -200,6 +200,9 @@ test('menu : lien externe Les Geeks des Chiffres dans Liens', async () => {
   assert.equal(await lien.getAttribute('href'), 'https://www.lesgeeksdeschiffres.com/');
   assert.equal(await lien.getAttribute('target'), '_blank');
   assert.equal(await lien.evaluate((a) => a.previousElementSibling.textContent), 'Mes cours Drive');
+  const annales = p.locator('#menu a', { hasText: 'MyProLearning' });
+  assert.equal(await annales.getAttribute('href'), 'https://www.myprolearning.fr/pages/annales-dcg');
+  assert.equal(await annales.getAttribute('target'), '_blank');
 });
 
 test('connexion : carte centrée dans l\'écran', async () => {

@@ -1,13 +1,13 @@
-import { h, aujourdhui } from '../dom.js?v=1796792479';
-import { cle, chargerQuestions } from '../donnees.js?v=1796792479';
-import { missionsDuJour } from '../missions.js?v=1796792479';
-import { choisirRevision } from '../srs.js?v=1796792479';
-import { CONFIG } from '../config.js?v=1796792479';
-import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796792479';
-import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796792479';
-import { courbeNotes, anneau, illustration } from './graphique.js?v=1796792479';
-import { carteMissions } from './missions.js?v=1796792479';
-import { phraseDuJour } from '../motivation.js?v=1796792479';
+import { h, aujourdhui } from '../dom.js?v=1796792601';
+import { cle, chargerQuestions } from '../donnees.js?v=1796792601';
+import { missionsDuJour } from '../missions.js?v=1796792601';
+import { choisirRevision } from '../srs.js?v=1796792601';
+import { CONFIG } from '../config.js?v=1796792601';
+import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796792601';
+import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796792601';
+import { courbeNotes, anneau, illustration } from './graphique.js?v=1796792601';
+import { carteMissions } from './missions.js?v=1796792601';
+import { phraseDuJour } from '../motivation.js?v=1796792601';
 
 export async function accueil({ store, auth }) {
   const [ues, { tentatives, chapitres }] = await Promise.all([chargerTout(), store.lireTout()]);
