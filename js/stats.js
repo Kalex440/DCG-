@@ -1,6 +1,6 @@
 // Calculs pour le tableau de bord (fonctions pures, testées).
-import { lireCle } from './cles.js?v=1796792601';
-import { datesDuPlan } from './plan.js?v=1796792601';
+import { lireCle } from './cles.js?v=1796792807';
+import { datesDuPlan, dansLePlan } from './plan.js?v=1796792807';
 
 const arrondi1 = (x) => Math.round(x * 10) / 10;
 
@@ -34,14 +34,15 @@ export function joursDeTravail(tentatives, aujourdhui) {
 export function calendrier(ues, chapitres, aujourdhui, plan, max = 5) {
   const items = [];
   for (const u of ues) {
-    const ids = u.chapitres.map((c) => c.id);
+    const plan_ = u.chapitres.filter(dansLePlan);
+    const ids = plan_.map((c) => c.id);
     const dates = datesDuPlan(ids, plan, u.id);
     ids.forEach((id, i) => {
       const premierJour = dates[id];
       const cleChap = u.id === 'ue5' ? id : `${u.id}/${id}`;
       if (chapitres[cleChap]?.statut === 'Vu') return;
       const etat = premierJour < aujourdhui ? 'en retard' : premierJour === aujourdhui ? "aujourd'hui" : 'à venir';
-      items.push({ ue: u.id, ueTitre: u.titre, id, titre: u.chapitres[i].titre, date: premierJour, etat });
+      items.push({ ue: u.id, ueTitre: u.titre, id, titre: plan_[i].titre, date: premierJour, etat });
     });
   }
   return items.sort((a, b) => a.date.localeCompare(b.date)).slice(0, max);

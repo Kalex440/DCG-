@@ -1,13 +1,14 @@
-import { h, aujourdhui } from '../dom.js?v=1796792601';
-import { cle, chargerQuestions } from '../donnees.js?v=1796792601';
-import { missionsDuJour } from '../missions.js?v=1796792601';
-import { choisirRevision } from '../srs.js?v=1796792601';
-import { CONFIG } from '../config.js?v=1796792601';
-import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796792601';
-import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796792601';
-import { courbeNotes, anneau, illustration } from './graphique.js?v=1796792601';
-import { carteMissions } from './missions.js?v=1796792601';
-import { phraseDuJour } from '../motivation.js?v=1796792601';
+import { h, aujourdhui } from '../dom.js?v=1796792807';
+import { cle, chargerQuestions } from '../donnees.js?v=1796792807';
+import { missionsDuJour } from '../missions.js?v=1796792807';
+import { choisirRevision } from '../srs.js?v=1796792807';
+import { CONFIG } from '../config.js?v=1796792807';
+import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796792807';
+import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796792807';
+import { courbeNotes, anneau, illustration } from './graphique.js?v=1796792807';
+import { carteMissions } from './missions.js?v=1796792807';
+import { phraseDuJour } from '../motivation.js?v=1796792807';
+import { dansLePlan } from '../plan.js?v=1796792807';
 
 export async function accueil({ store, auth }) {
   const [ues, { tentatives, chapitres }] = await Promise.all([chargerTout(), store.lireTout()]);
@@ -122,7 +123,8 @@ function suggerer(ues, chapitres, notes, duJour) {
   const res = [];
   const faibles = ues.map((u) => ({ u, m: moyenneRecente(notes[u.id] || []) })).filter((x) => x.m !== null && x.m < 15).sort((a, b) => a.m - b.m);
   for (const { u, m } of faibles) {
-    const c = u.chapitres.find((x) => chapitres[cle(u.id, x.id)]?.statut === 'En cours') || u.chapitres.find((x) => !chapitres[cle(u.id, x.id)]);
+    const prevus = u.chapitres.filter(dansLePlan);
+    const c = prevus.find((x) => chapitres[cle(u.id, x.id)]?.statut === 'En cours') || prevus.find((x) => !chapitres[cle(u.id, x.id)]);
     if (c) res.push({ u, c, raison: `moyenne ${m}/20, à renforcer` });
   }
   for (const { u, c } of duJour) if (!res.some((r) => r.u === u)) res.push({ u, c, raison: 'chapitre du jour' });

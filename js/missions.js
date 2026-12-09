@@ -1,7 +1,7 @@
 // Check-list « Missions du jour » (fonctions pures, testées).
 // Une mission est barrée automatiquement quand le chapitre est validé (QCM ≥ 15/20).
-import { datesDuPlan, binomeDuJour } from './plan.js?v=1796792601';
-import { cle } from './cles.js?v=1796792601';
+import { datesDuPlan, binomeDuJour, dansLePlan } from './plan.js?v=1796792807';
+import { cle } from './cles.js?v=1796792807';
 
 export { datesDuPlan };
 
@@ -15,7 +15,8 @@ export function missionsDuJour({ ues, chapitres, tentatives, jour, plan, fiches 
 
   const binome = binomeDuJour(jour, plan);
 
-  for (const u of ues) {
+  for (const u0 of ues) {
+    const u = { ...u0, chapitres: u0.chapitres.filter(dansLePlan) };
     const dates = datesDuPlan(u.chapitres.map((c) => c.id), plan, u.id);
     // Chapitre du jour (UE du binôme du jour) = le dernier chapitre dont la date est arrivée.
     // Les chapitres d'avant qui ne sont pas validés sont « en retard ».

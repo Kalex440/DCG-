@@ -26,6 +26,8 @@ test('calendrier : chapitres prévus en retard puis à venir, sans les chapitres
   const ues = [{ id: 'ue5', titre: 'Éco', chapitres: ['a', 'b', 'c'].map((id) => ({ id, titre: id.toUpperCase() })) }];
   const c = calendrier(ues, { a: { statut: 'Vu' } }, '2026-12-10', plan, 4);
   assert.deepEqual(c.map((x) => [x.id, x.date, x.etat]), [['b', '2026-12-09', 'en retard'], ['c', '2026-12-11', 'à venir']]);
+  const avecMethode = [{ ...ues[0], chapitres: [{ id: '0-0', titre: 'Méthode' }, ...ues[0].chapitres] }];
+  assert.ok(!calendrier(avecMethode, {}, '2026-12-10', plan, 9).some((x) => x.id === '0-0'), 'méthode hors du plan');
 });
 
 test('salutation selon l\'heure', () => {

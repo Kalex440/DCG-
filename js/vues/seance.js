@@ -1,7 +1,7 @@
-import { h, aujourdhui } from '../dom.js?v=1796792601';
-import { chargerIndex, chargerChapitre, idQuestion, cle } from '../donnees.js?v=1796792601';
-import { quiz } from './quiz.js?v=1796792601';
-import { demandeExplique, demandeFeynman, lireFeynman, appelerTuteur } from '../ia.js?v=1796792601';
+import { h, aujourdhui } from '../dom.js?v=1796792807';
+import { chargerIndex, chargerChapitre, idQuestion, cle } from '../donnees.js?v=1796792807';
+import { quiz } from './quiz.js?v=1796792807';
+import { demandeExplique, demandeFeynman, lireFeynman, appelerTuteur } from '../ia.js?v=1796792807';
 
 export async function seance({ store, auth }, ue, id) {
   const [index, c] = await Promise.all([chargerIndex(ue), chargerChapitre(id, ue)]);

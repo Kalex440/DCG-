@@ -45,3 +45,6 @@ export function datesDuPlan(ids, plan, ue = 'ue5') {
   const jours = joursUe(ue, plan);
   return Object.fromEntries(ids.map((id, i) => [id, jours[Math.ceil((i * jours.length) / ids.length)] ?? jours.at(-1)]));
 }
+
+// Les chapitres « 0-x » (méthode de l'épreuve) restent dans Mes cours mais ne sont pas planifiés.
+export const dansLePlan = (c) => !String(c.id ?? c).startsWith('0-');

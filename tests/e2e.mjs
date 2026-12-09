@@ -115,10 +115,10 @@ test('accueil : chapitre du jour et progression', async () => {
 
 test('accueil : check-list des missions du jour, barrée automatiquement', async () => {
   const p = await page({ sync: false, largeur: 1920 });
-  // Le 10/12 est un jour SIG + Compta : 0-0 de SIG validé aujourd'hui, 0-0 de compta à faire.
+  // Le 10/12 est un jour SIG + Compta : 1-1 de SIG validé aujourd'hui, 1-1 de compta à faire.
   await p.addInitScript(() => {
-    localStorage.setItem('dcg.chap', JSON.stringify({ 'ue8/0-0': { chapitre: 'ue8/0-0', statut: 'Vu', meilleur_score: 80 } }));
-    localStorage.setItem('dcg.hist', JSON.stringify([{ chapitre: 'ue8/0-0', question: 'ue8/0-0#0', juste: true, date: '2026-12-10' }]));
+    localStorage.setItem('dcg.chap', JSON.stringify({ 'ue8/1-1': { chapitre: 'ue8/1-1', statut: 'Vu', meilleur_score: 80 } }));
+    localStorage.setItem('dcg.hist', JSON.stringify([{ chapitre: 'ue8/1-1', question: 'ue8/1-1#0', juste: true, date: '2026-12-10' }]));
   });
   await p.goto(BASE);
   const carte = p.locator('.missions');

@@ -47,3 +47,10 @@ test('dimanche et avant le plan : pas de chapitre du jour', () => {
   const avant = missionsDuJour({ ues, chapitres: {}, tentatives: [], jour: '2026-12-01', plan });
   assert.equal(avant.aujourdhui.length + avant.retard.length, 0);
 });
+
+test('les chapitres de méthode (0-x) ne sont pas planifiés', () => {
+  const u = { id: 'ue5', chapitres: [{ id: '0-0', titre: 'Méthode' }, ...six('E')] };
+  const m = missionsDuJour({ ues: [u], chapitres: {}, tentatives: [], jour, plan });
+  assert.deepEqual(m.aujourdhui.map((x) => x.cle), ['c']);
+  assert.ok(!m.retard.some((x) => x.id === '0-0'));
+});
