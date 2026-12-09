@@ -305,6 +305,28 @@ test('roue : planning des samedis et calculateur de note, même en semaine', asy
   assert.deepEqual(p.erreurs, []);
 });
 
+test('rappel de pause après 3 h d\'écran, pas pendant un examen', async () => {
+  const p = await page({ sync: false, largeur: 1280 });
+  await p.addInitScript(() => localStorage.setItem('dcg.ecran', JSON.stringify({ cumul: 10800, dernierTic: Date.now(), prochainRappel: 10800 })));
+  await p.goto(BASE);
+  await p.getByRole('heading', { name: 'Il est temps de faire une pause' }).waitFor();
+  assert.match(await p.locator('.pause-fenetre').innerText(), /depuis 3 h/);
+  await p.getByRole('button', { name: 'Je fais une pause (15 min)' }).click();
+  await p.locator('.pause-chrono').getByText('15:00').waitFor();
+  await p.screenshot({ path: '/tmp/dcg-pause.png' });
+  await p.getByRole('button', { name: 'Reprendre plus tôt' }).click();
+  assert.equal(await p.locator('.pause-fenetre').count(), 0);
+  const e = await p.evaluate(() => JSON.parse(localStorage.getItem('dcg.ecran')));
+  assert.ok(e.prochainRappel >= e.cumul + 899, 'prochain rappel dans 15 min');
+  // Pendant un examen, pas de fenêtre.
+  const q = await page({ sync: false, largeur: 1280 });
+  await q.addInitScript(() => localStorage.setItem('dcg.ecran', JSON.stringify({ cumul: 20000, dernierTic: Date.now(), prochainRappel: 10800 })));
+  await q.goto(BASE + '#/examen/ue5/1-1');
+  await q.getByText('s\'ouvrent le samedi').waitFor();
+  assert.equal(await q.locator('.pause-fenetre').count(), 0);
+  assert.deepEqual(p.erreurs, []);
+});
+
 test('examen fermé en semaine', async () => {
   const p = await page({ sync: false });
   await p.goto(BASE + '#/examen/ue5/1-1');

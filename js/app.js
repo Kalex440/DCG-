@@ -1,25 +1,26 @@
-import { h } from './dom.js?v=1796808597';
-import { creerStore } from './store.js?v=1796808597';
-import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796808597';
-import { accueil } from './vues/accueil.js?v=1796808597';
-import { seance } from './vues/seance.js?v=1796808597';
-import { revision } from './vues/revision.js?v=1796808597';
-import { progression } from './vues/progression.js?v=1796808597';
-import { drive } from './vues/drive.js?v=1796808597';
-import { cours } from './vues/cours.js?v=1796808597';
-import { badges } from './vues/badges.js?v=1796808597';
-import { bibliotheque } from './vues/bibliotheque.js?v=1796808597';
-import { dashboard } from './vues/dashboard.js?v=1796808597';
-import { roue } from './vues/roue.js?v=1796808597';
-import { examen } from './vues/examen.js?v=1796808597';
-import { boutonTheme } from './theme.js?v=1796808597';
-import { robot } from './vues/robot.js?v=1796808597';
-import { methodes } from './vues/methodes.js?v=1796808597';
-import { aujourdhui } from './dom.js?v=1796808597';
-import { prochaineRevision } from './srs.js?v=1796808597';
-import { missionsDuJour } from './missions.js?v=1796808597';
-import { CONFIG } from './config.js?v=1796808597';
-import { chargerTout } from './vues/commun.js?v=1796808597';
+import { h } from './dom.js?v=1796808833';
+import { creerStore } from './store.js?v=1796808833';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796808833';
+import { accueil } from './vues/accueil.js?v=1796808833';
+import { seance } from './vues/seance.js?v=1796808833';
+import { revision } from './vues/revision.js?v=1796808833';
+import { progression } from './vues/progression.js?v=1796808833';
+import { drive } from './vues/drive.js?v=1796808833';
+import { cours } from './vues/cours.js?v=1796808833';
+import { badges } from './vues/badges.js?v=1796808833';
+import { bibliotheque } from './vues/bibliotheque.js?v=1796808833';
+import { dashboard } from './vues/dashboard.js?v=1796808833';
+import { roue } from './vues/roue.js?v=1796808833';
+import { examen } from './vues/examen.js?v=1796808833';
+import { demarrerRappelPause } from './vues/pause.js?v=1796808833';
+import { boutonTheme } from './theme.js?v=1796808833';
+import { robot } from './vues/robot.js?v=1796808833';
+import { methodes } from './vues/methodes.js?v=1796808833';
+import { aujourdhui } from './dom.js?v=1796808833';
+import { prochaineRevision } from './srs.js?v=1796808833';
+import { missionsDuJour } from './missions.js?v=1796808833';
+import { CONFIG } from './config.js?v=1796808833';
+import { chargerTout } from './vues/commun.js?v=1796808833';
 
 const app = document.getElementById('app');
 const auth = await initAuth();
@@ -71,6 +72,7 @@ async function afficher() {
 addEventListener('hashchange', afficher);
 addEventListener('online', () => store.synchroniser());
 afficher();
+demarrerRappelPause();
 }
 
 // Bouton K : petit menu avec le Dashboard et la roue de révision.

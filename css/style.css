@@ -425,3 +425,13 @@ button.avatar:hover,button.avatar[aria-expanded=true]{box-shadow:0 0 0 3px var(-
 [data-theme=sombre] .gtd-form input,[data-theme=sombre] .gtd-actions input,[data-theme=sombre] .gtd-action{background:#0f172a;border-color:#334155}
 [data-theme=sombre] .gtd-action:hover{background:#1f2c52}
 @media (max-width:900px){.methodes-outils{grid-template-columns:1fr}}
+
+/* Rappel de pause */
+.pause-fenetre{border:0;border-radius:22px;padding:28px 26px;max-width:440px;width:calc(100% - 32px);text-align:center;box-shadow:0 24px 60px rgba(15,23,42,.35);background:#fff;color:var(--texte)}
+.pause-fenetre::backdrop{background:rgba(15,23,42,.55);backdrop-filter:blur(3px)}
+.pause-fenetre h2{margin:.3em 0 .5em}
+.pause-icone{font-size:2.8rem}
+.pause-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.pause-actions .bouton{margin:0}
+.pause-chrono{font-size:3rem;font-weight:800;color:var(--bleu);font-variant-numeric:tabular-nums;margin:.2em 0}
+[data-theme=sombre] .pause-fenetre{background:#141c33}
