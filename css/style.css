@@ -382,3 +382,46 @@ button.avatar:hover,button.avatar[aria-expanded=true]{box-shadow:0 0 0 3px var(-
 .calc-resultat strong{font-size:1.2rem}.calc-note{color:var(--bleu);font-size:1.6rem!important}
 [data-theme=sombre] .planning-table th,[data-theme=sombre] .planning-table td{border-color:#273352}
 [data-theme=sombre] .planning-table tbody.courant{background:#1a2a52}
+
+/* Méthodes : Pomodoro, boîte GTD, fiches */
+.methodes-outils{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:18px;align-items:start}
+.methodes-outils .carte{margin:0}
+.pomo{text-align:center}
+.pomo .entete{text-align:left;align-items:center}
+.pomo-phase{margin-top:10px;font-weight:700;color:var(--bleu)}
+.pomo.en-pause .pomo-phase{color:var(--vert)}
+.pomo-temps{font-size:3.6rem;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1;margin:6px 0 14px}
+.pomo-boutons{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.methodes .dash-periodes{display:flex;background:var(--fond);border:1px solid #e2e8f0;border-radius:10px;padding:3px}
+.methodes .dash-periodes button{background:none;border:0;color:var(--gris);font:inherit;font-size:.8rem;font-weight:600;padding:5px 10px;border-radius:8px;cursor:pointer}
+.methodes .dash-periodes button.actif{background:var(--bleu);color:#fff}
+.gtd-form{display:flex;gap:8px;margin:10px 0 4px}
+.gtd-form input{flex:1;min-width:0;padding:10px 12px;border:1px solid #cbd5e1;border-radius:12px;font:inherit;background:#fff;color:var(--texte)}
+.gtd-titre{display:flex;align-items:center;gap:8px;font-size:.9rem;margin:16px 0 6px}
+.gtd-titre .compteur{background:var(--bleu)}
+.gtd-liste{list-style:none;margin:0;padding:0}
+.gtd-ligne{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:10px;background:#f8fafc;margin-bottom:5px}
+.gtd-ligne.fait .gtd-texte{text-decoration:line-through;color:var(--gris)}
+.gtd-texte{flex:1;min-width:0;overflow-wrap:anywhere}.gtd-texte small{display:block;color:var(--gris);font-size:.75rem}
+.gtd-actions{display:flex;gap:4px;align-items:center;flex:none}
+.gtd-actions input{padding:4px 6px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:.85rem;background:#fff;color:var(--texte)}
+.gtd-action{border:1px solid #e2e8f0;background:#fff;border-radius:8px;min-width:32px;height:32px;cursor:pointer;font-size:.9rem;color:var(--texte)}
+.gtd-action:hover{background:var(--bleu-clair)}
+.gtd-vide{margin:0}
+.gtd-nettoyer{background:none;border:0;color:var(--bleu);cursor:pointer;padding:0;margin-top:8px}
+.methodes-entete{margin:22px 0 12px;align-items:center}
+.methodes-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;align-items:start}
+.methode{margin:0}
+.methode summary{display:flex;gap:12px;cursor:pointer;list-style:none}
+.methode summary::-webkit-details-marker{display:none}
+.methode-icone{font-size:1.6rem;line-height:1}
+.methode summary strong{display:block}.methode summary small{display:block;color:var(--bleu);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.methode-but{display:block;color:var(--gris);font-size:.88rem;margin-top:4px}
+.methode[open] summary{margin-bottom:10px}
+.methode ol{margin:0 0 8px;padding-left:20px}.methode p{margin:.4em 0;font-size:.92rem}
+.methode-exemple{background:var(--bleu-clair);border-radius:10px;padding:8px 10px}
+[data-theme=sombre] .methodes .dash-periodes,[data-theme=sombre] .gtd-action{border-color:#334155}
+[data-theme=sombre] .gtd-ligne{background:#1a2340}
+[data-theme=sombre] .gtd-form input,[data-theme=sombre] .gtd-actions input,[data-theme=sombre] .gtd-action{background:#0f172a;border-color:#334155}
+[data-theme=sombre] .gtd-action:hover{background:#1f2c52}
+@media (max-width:900px){.methodes-outils{grid-template-columns:1fr}}

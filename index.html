@@ -6,7 +6,7 @@
   <title>DCG 2027 · Espace de révision</title>
   <meta name="theme-color" content="#101d42">
   <script>try{var t=localStorage.getItem('dcg.theme');document.documentElement.dataset.theme=t==='sombre'||t==='clair'?t:(matchMedia('(prefers-color-scheme: dark)').matches?'sombre':'clair')}catch(e){}</script>
-  <link rel="stylesheet" href="css/style.css?v=1796808197">
+  <link rel="stylesheet" href="css/style.css?v=1796808597">
 </head>
 <body>
   <aside class="lateral" id="lateral">
@@ -21,7 +21,7 @@
       <div class="groupe" id="groupe-reviser">
         <button type="button" class="groupe-tete" aria-expanded="false" aria-controls="groupe-reviser-liste">
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
-          <span class="groupe-titre"><strong>Réviser</strong><small>QCM, erreurs, examen</small></span>
+          <span class="groupe-titre"><strong>Réviser</strong><small>QCM, erreurs, méthodes</small></span>
           <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </button>
         <div class="groupe-liste" id="groupe-reviser-liste" hidden>
@@ -29,6 +29,7 @@
           <a href="#/revision" data-route="revision"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Mes erreurs</span><b class="compteur" id="compteur-erreurs" hidden></b></a>
           <a href="#/roue" data-route="roue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg><span>Anticiper l'examen</span></a>
           <a href="#/dashboard" data-route="dashboard"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Mon suivi</span></a>
+          <a href="#/methodes" data-route="methodes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><span>Méthodes</span></a>
         </div>
       </div>
       <a href="#/badges" data-route="badges">Badges</a>
@@ -52,6 +53,6 @@
     </header>
     <main id="app"><p class="muted">Chargement…</p></main>
   </div>
-  <script type="module" src="js/app.js?v=1796808197"></script>
+  <script type="module" src="js/app.js?v=1796808597"></script>
 </body>
 </html>

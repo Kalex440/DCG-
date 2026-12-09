@@ -1,24 +1,25 @@
-import { h } from './dom.js?v=1796808197';
-import { creerStore } from './store.js?v=1796808197';
-import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796808197';
-import { accueil } from './vues/accueil.js?v=1796808197';
-import { seance } from './vues/seance.js?v=1796808197';
-import { revision } from './vues/revision.js?v=1796808197';
-import { progression } from './vues/progression.js?v=1796808197';
-import { drive } from './vues/drive.js?v=1796808197';
-import { cours } from './vues/cours.js?v=1796808197';
-import { badges } from './vues/badges.js?v=1796808197';
-import { bibliotheque } from './vues/bibliotheque.js?v=1796808197';
-import { dashboard } from './vues/dashboard.js?v=1796808197';
-import { roue } from './vues/roue.js?v=1796808197';
-import { examen } from './vues/examen.js?v=1796808197';
-import { boutonTheme } from './theme.js?v=1796808197';
-import { robot } from './vues/robot.js?v=1796808197';
-import { aujourdhui } from './dom.js?v=1796808197';
-import { prochaineRevision } from './srs.js?v=1796808197';
-import { missionsDuJour } from './missions.js?v=1796808197';
-import { CONFIG } from './config.js?v=1796808197';
-import { chargerTout } from './vues/commun.js?v=1796808197';
+import { h } from './dom.js?v=1796808597';
+import { creerStore } from './store.js?v=1796808597';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796808597';
+import { accueil } from './vues/accueil.js?v=1796808597';
+import { seance } from './vues/seance.js?v=1796808597';
+import { revision } from './vues/revision.js?v=1796808597';
+import { progression } from './vues/progression.js?v=1796808597';
+import { drive } from './vues/drive.js?v=1796808597';
+import { cours } from './vues/cours.js?v=1796808597';
+import { badges } from './vues/badges.js?v=1796808597';
+import { bibliotheque } from './vues/bibliotheque.js?v=1796808597';
+import { dashboard } from './vues/dashboard.js?v=1796808597';
+import { roue } from './vues/roue.js?v=1796808597';
+import { examen } from './vues/examen.js?v=1796808597';
+import { boutonTheme } from './theme.js?v=1796808597';
+import { robot } from './vues/robot.js?v=1796808597';
+import { methodes } from './vues/methodes.js?v=1796808597';
+import { aujourdhui } from './dom.js?v=1796808597';
+import { prochaineRevision } from './srs.js?v=1796808597';
+import { missionsDuJour } from './missions.js?v=1796808597';
+import { CONFIG } from './config.js?v=1796808597';
+import { chargerTout } from './vues/commun.js?v=1796808597';
 
 const app = document.getElementById('app');
 const auth = await initAuth();
@@ -54,6 +55,7 @@ async function afficher() {
       : route === 'bibliotheque' || route === 'annales' ? await bibliotheque(ctx, route)
       : route === 'dashboard' ? await dashboard(ctx)
       : route === 'roue' ? await roue(ctx)
+      : route === 'methodes' ? methodes()
       : route === 'examen' && a && b ? await examen(ctx, a, b)
       : await accueil(ctx);
     app.replaceChildren(vue);

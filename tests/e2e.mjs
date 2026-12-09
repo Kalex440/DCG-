@@ -493,3 +493,33 @@ test('mode sombre : bouton, fond sombre, choix gardé après rechargement', asyn
   assert.equal(await p.locator('html').getAttribute('data-theme'), 'sombre');
   assert.deepEqual(p.erreurs, []);
 });
+
+test('méthodes : boîte GTD, Pomodoro et fiches', async () => {
+  const p = await page({ largeur: 1440 });
+  await p.goto(BASE + '#/methodes');
+  await p.getByRole('heading', { name: 'Méthodes de travail' }).waitFor();
+  assert.equal(await p.locator('#menu a.actif').innerText(), 'Méthodes');
+  await p.getByLabel('Nouvelle note').fill('Imprimer le sujet UE 9');
+  await p.getByRole('button', { name: 'Ajouter' }).click();
+  await p.getByLabel('Nouvelle note').fill('Ranger mes PDF');
+  await p.keyboard.press('Enter');
+  const boite = p.locator('.gtd');
+  await boite.getByText('Ranger mes PDF').waitFor();
+  await boite.locator('[data-id]', { hasText: 'Imprimer' }).getByRole('button', { name: 'Planifier' }).click();
+  await boite.getByLabel('Date prévue').fill('2026-12-12');
+  await boite.getByRole('button', { name: 'Planifier à cette date' }).click();
+  await boite.getByRole('heading', { name: /À venir/ }).waitFor();
+  await boite.locator('[data-id]', { hasText: 'Ranger' }).getByRole('button', { name: 'Un jour, peut-être' }).click();
+  await boite.getByText('Boîte vide').waitFor();
+  assert.equal(JSON.parse(await p.evaluate(() => localStorage.getItem('dcg.gtd'))).length, 2);
+  assert.doesNotMatch(await p.locator('.methodes').innerText(), /\bnull\b|undefined/);
+  await p.getByText('25:00').waitFor();
+  await p.getByRole('button', { name: 'Démarrer' }).click();
+  await p.getByRole('button', { name: 'Mettre en pause' }).waitFor();
+  await p.getByRole('button', { name: 'Comprendre et retenir' }).click();
+  assert.equal(await p.locator('.methode').count(), 5);
+  await p.locator('#methode-feynman summary').click();
+  await p.getByText('Exemple DCG').first().waitFor();
+  await p.screenshot({ path: '/tmp/dcg-methodes.png', fullPage: true });
+  assert.deepEqual(p.erreurs, []);
+});
