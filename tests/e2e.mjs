@@ -105,7 +105,9 @@ test('révision sans historique : invite à faire une séance', async () => {
 test('accueil : chapitre du jour et progression', async () => {
   const p = await page();
   await p.goto(BASE);
-  await p.getByText('Chapitre du jour').first().waitFor();
+  await p.getByText(/Chapitres? du jour/).first().waitFor();
+  assert.ok((await p.locator('.phrase-jour').innerText()).length > 20, 'phrase de motivation du jour');
+  assert.doesNotMatch(await p.locator('#app').innerText(), /object HTMLElement|undefined|null/);
   assert.match(await p.locator('#app').innerText(), /\d+ ?%/);
   await p.screenshot({ path: '/tmp/dcg-accueil.png', fullPage: true });
   assert.deepEqual(p.erreurs, []);
@@ -243,7 +245,7 @@ test('sans connexion : écran de connexion, accueil masqué', async () => {
   const p = await page({ connecte: false });
   await p.goto(BASE);
   await p.getByRole('button', { name: 'Se connecter' }).waitFor();
-  assert.equal(await p.getByText('Chapitre du jour').count(), 0);
+  assert.equal(await p.getByText(/Chapitres? du jour/).count(), 0);
   assert.equal(await p.locator('.lateral').isVisible(), false);
   assert.deepEqual(p.erreurs, []);
 });
@@ -255,7 +257,7 @@ test('mauvais mot de passe : message d\'erreur', async () => {
   await p.getByLabel('Mot de passe').fill('faux');
   await p.getByRole('button', { name: 'Se connecter' }).click();
   await p.getByText('Utilisateur ou mot de passe incorrect').waitFor();
-  assert.equal(await p.getByText('Chapitre du jour').count(), 0);
+  assert.equal(await p.getByText(/Chapitres? du jour/).count(), 0);
 });
 
 test('bon mot de passe : accès à l\'accueil', async () => {
@@ -264,7 +266,7 @@ test('bon mot de passe : accès à l\'accueil', async () => {
   await p.getByLabel('Utilisateur').fill('Testeur');
   await p.getByLabel('Mot de passe').fill('secret-test');
   await p.getByRole('button', { name: 'Se connecter' }).click();
-  await p.getByText('Chapitre du jour').first().waitFor();
+  await p.getByText(/Chapitres? du jour/).first().waitFor();
   await p.getByRole('button', { name: 'Déconnexion' }).waitFor();
   assert.deepEqual(p.erreurs, []);
 });
@@ -276,7 +278,7 @@ test('bons identifiants mais Supabase refuse : accès quand même, progrès en l
   await p.getByLabel('Utilisateur').fill('testeur');
   await p.getByLabel('Mot de passe').fill('secret-test');
   await p.getByRole('button', { name: 'Se connecter' }).click();
-  await p.getByText('Chapitre du jour').first().waitFor();
+  await p.getByText(/Chapitres? du jour/).first().waitFor();
   await p.getByText('Progrès enregistrés sur cet appareil').waitFor();
   assert.deepEqual(p.erreurs, []);
 });
@@ -370,7 +372,7 @@ test('mode sombre : bouton, fond sombre, choix gardé après rechargement', asyn
   const p = await page();
   await p.emulateMedia({ colorScheme: 'light' });
   await p.goto(BASE);
-  await p.getByText('Chapitre du jour').first().waitFor();
+  await p.getByText(/Chapitres? du jour/).first().waitFor();
   await p.getByRole('button', { name: 'Passer en mode sombre' }).click();
   assert.equal(await p.locator('html').getAttribute('data-theme'), 'sombre');
   const fond = () => p.evaluate(() => getComputedStyle(document.body).backgroundColor);

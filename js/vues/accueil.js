@@ -1,12 +1,13 @@
-import { h, aujourdhui } from '../dom.js?v=1796792274';
-import { cle, chargerQuestions } from '../donnees.js?v=1796792274';
-import { missionsDuJour } from '../missions.js?v=1796792274';
-import { choisirRevision } from '../srs.js?v=1796792274';
-import { CONFIG } from '../config.js?v=1796792274';
-import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796792274';
-import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796792274';
-import { courbeNotes, anneau, illustration } from './graphique.js?v=1796792274';
-import { carteMissions } from './missions.js?v=1796792274';
+import { h, aujourdhui } from '../dom.js?v=1796792479';
+import { cle, chargerQuestions } from '../donnees.js?v=1796792479';
+import { missionsDuJour } from '../missions.js?v=1796792479';
+import { choisirRevision } from '../srs.js?v=1796792479';
+import { CONFIG } from '../config.js?v=1796792479';
+import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796792479';
+import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796792479';
+import { courbeNotes, anneau, illustration } from './graphique.js?v=1796792479';
+import { carteMissions } from './missions.js?v=1796792479';
+import { phraseDuJour } from '../motivation.js?v=1796792479';
 
 export async function accueil({ store, auth }) {
   const [ues, { tentatives, chapitres }] = await Promise.all([chargerTout(), store.lireTout()]);
@@ -32,6 +33,7 @@ export async function accueil({ store, auth }) {
       h('div', {},
         h('h1', {}, `${salutation(new Date().getHours())} Kendji !`),
         h('p', { class: 'muted' }, 'Prêt à avancer sur ton DCG aujourd\'hui ? Une séance d\'une heure suffit.'),
+        h('p', { class: 'phrase-jour' }, h('span', { 'aria-hidden': 'true' }, '💪 '), phraseDuJour(jour)),
         h('div', { class: 'puces' }, ues.map((u) => h('span', { class: 'puce' }, COURT[u.id] || u.titre)))),
       illustration()),
 
@@ -40,7 +42,7 @@ export async function accueil({ store, auth }) {
         h('div', {}, h('p', { class: 'muted', style: 'margin:0' }, 'Ton parcours vers 15/20'),
           h('p', { style: 'font-weight:800;font-size:1.1rem;margin:.2em 0' }, moy14 === null ? 'Pas encore de note' : `Moyenne des 14 derniers jours : ${moy14}/20`),
           h('div', { class: 'barre-prog' }, h('span', { style: `width:${moy14 === null ? 0 : Math.min(100, (moy14 / 15) * 100)}%;background:#16a34a` })),
-          duJour.length ? h('p', { class: 'muted', style: 'margin:.4em 0 0' }, `Chapitre${duJour.length > 1 ? 's' : ''} du jour : `, duJour.map((d, i) => [i ? ' + ' : '', h('strong', {}, `${COURT[d.u.id]} · ${d.c.titre}`)])) : null)),
+          duJour.length ? h('p', { class: 'muted', style: 'margin:.4em 0 0' }, `Chapitre${duJour.length > 1 ? 's' : ''} du jour : `, duJour.flatMap((d, i) => [i ? ' + ' : null, h('strong', {}, `${COURT[d.u.id]} · ${d.c.titre}`)])) : null)),
       stat('▶', '#dbeafe', String(tentatives.length), 'questions répondues'),
       stat('🏅', '#fef3c7', `${valides}/${total}`, 'chapitres validés'),
       stat('🔥', '#ffedd5', ((n) => `${n} jour${n > 1 ? 's' : ''}`)(joursDeTravail(tentatives, jour)), 'de travail ce mois-ci')),
