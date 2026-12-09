@@ -282,6 +282,29 @@ test('samedi : roue des chapitres de la semaine, puis examen de 70 questions chr
   assert.deepEqual(p.erreurs, []);
 });
 
+test('roue : planning des samedis et calculateur de note, même en semaine', async () => {
+  const p = await page({ sync: false, largeur: 1280 });
+  await p.goto(BASE + '#/roue');
+  const pl = p.locator('.planning-samedis');
+  await pl.getByText('Planning des samedis').waitFor();
+  assert.match(await pl.locator('.entete').innerText(), /4 prêts\s+51 à rédiger/);
+  assert.equal(await pl.locator('tbody').count(), 10, '10 samedis');
+  assert.match(await pl.locator('tbody.courant').innerText(), /ce samedi[\s\S]*1-1/);
+  await p.fill('#calc-justes', '50');
+  await p.fill('#calc-indices', '6');
+  await p.fill('#calc-fausses', '10');
+  // 50 + 3 − 5 = 48 points → 13,7/20
+  assert.match(await p.locator('.calc-resultat').innerText(), /Sans réponse\s+4[\s\S]*48 \/ 70[\s\S]*13,7\/20/);
+  await p.fill('#calc-justes', '60');
+  await p.locator('.calc-resultat').getByText('Ça fait 76 réponses').waitFor();
+  await p.fill('#calc-indices', '0');
+  await p.fill('#calc-fausses', '4');
+  await p.locator('.calc-resultat').getByText('Objectif 15/20 atteint').waitFor();
+  assert.match(await p.locator('.calc-resultat').innerText(), /16,6\/20/);
+  await p.screenshot({ path: '/tmp/dcg-planning.png', fullPage: true });
+  assert.deepEqual(p.erreurs, []);
+});
+
 test('examen fermé en semaine', async () => {
   const p = await page({ sync: false });
   await p.goto(BASE + '#/examen/ue5/1-1');

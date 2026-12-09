@@ -1,10 +1,10 @@
 // Roue de révision du samedi : tire au sort un chapitre vu dans la semaine, puis examen de 70 questions.
-import { h, aujourdhui } from '../dom.js?v=1796798606';
-import { CONFIG } from '../config.js?v=1796798606';
-import { chapitresDeLaSemaine, tirer } from '../tableau.js?v=1796798606';
-import { estSamedi, joursAvantSamedi } from '../examen.js?v=1796798606';
-import { chargerTout, COURT } from './commun.js?v=1796798606';
-import { examensDisponibles, historiqueExamens } from './examen.js?v=1796798606';
+import { h, aujourdhui } from '../dom.js?v=1796806931';
+import { CONFIG } from '../config.js?v=1796806931';
+import { chapitresDeLaSemaine, tirer, planningSamedis } from '../tableau.js?v=1796806931';
+import { estSamedi, joursAvantSamedi, noterExamen } from '../examen.js?v=1796806931';
+import { chargerTout, COURT } from './commun.js?v=1796806931';
+import { examensDisponibles, historiqueExamens } from './examen.js?v=1796806931';
 
 const NS = 'http://www.w3.org/2000/svg';
 const s = (tag, attrs = {}, ...enfants) => { const el = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v); el.append(...enfants); return el; };
@@ -15,6 +15,8 @@ export async function roue({ store }) {
   const intro = [h('h1', {}, 'Roue de révision'),
     h('p', { class: 'muted' }, 'Chaque samedi, la roue tire au sort un chapitre vu dans la semaine. Tu passes alors un examen blanc de 70 questions en 90 minutes, avec points négatifs, indices et corrections expliquées.')];
   const historique = cartesHistorique();
+  const [uesP, dispoP] = await Promise.all([chargerTout(), examensDisponibles()]);
+  const annexes = [planning(uesP, dispoP, jour), calculateur()];
 
   if (!estSamedi(jour)) {
     const n = joursAvantSamedi(jour);
@@ -24,7 +26,7 @@ export async function roue({ store }) {
         h('h2', {}, 'La roue ouvre le samedi'),
         h('p', {}, n === 1 ? 'Rendez-vous demain !' : `Encore ${n} jours : rendez-vous samedi.`),
         h('p', { class: 'muted' }, 'D\'ici là, travaille tes chapitres du jour : ce sont eux qui seront sur la roue.')),
-      historique);
+      historique, ...annexes);
   }
 
   const [ues, { tentatives }, dispo] = await Promise.all([chargerTout(), store.lireTout(), examensDisponibles()]);
@@ -35,7 +37,7 @@ export async function roue({ store }) {
   if (!secteurs.length) {
     return h('div', {}, intro, h('div', { class: 'alerte' }, semaine.length
       ? 'Les examens des chapitres de cette semaine ne sont pas encore prêts. Demande à Claude de les rédiger.'
-      : 'Aucun chapitre vu cette semaine : la roue est vide.'), historique);
+      : 'Aucun chapitre vu cette semaine : la roue est vide.'), historique, ...annexes);
   }
 
   const n = secteurs.length;
@@ -91,7 +93,61 @@ export async function roue({ store }) {
           h('ul', { class: 'roue-liste' }, secteurs.map((x) => h('li', {}, h('span', { class: 'pastille', style: `background:${COULEURS[x.ue]}` }),
             h('span', {}, `${COURT[x.ue]} · ${x.id} · ${x.titre}`), h('small', { class: 'muted' }, '70 Q')))),
           manquants.length ? h('p', { class: 'muted', style: 'margin:10px 0 0' }, `Pas encore d'examen pour : ${manquants.map((x) => `${COURT[x.ue]} ${x.id}`).join(', ')}.`) : null),
-        historique)));
+        historique)), ...annexes);
+}
+
+const jjmm = (iso) => `${iso.slice(8, 10)}/${iso.slice(5, 7)}`;
+const virgule = (n) => String(n).replace('.', ',');
+
+// Planning de tous les samedis jusqu'au 15/02, avec le statut de chaque examen (mis à jour tout seul).
+function planning(ues, dispo, jour) {
+  const semaines = planningSamedis(ues, CONFIG, dispo);
+  const tous = semaines.flatMap((w) => w.chapitres);
+  const prets = tous.filter((c) => c.pret).length;
+  const samediCourant = semaines.find((w) => w.samedi >= jour)?.samedi;
+  return h('section', { class: 'carte planning-samedis' },
+    h('div', { class: 'entete' }, h('h2', {}, 'Planning des samedis'),
+      h('span', {}, h('span', { class: 'etiquette ok' }, `${prets} prêt${prets > 1 ? 's' : ''}`), ' ', h('span', { class: 'etiquette ko' }, `${tous.length - prets} à rédiger`))),
+    h('p', { class: 'muted' }, 'Les chapitres qui seront sur la roue chaque samedi. Un examen « à rédiger » n\'apparaît pas sur la roue : demande à Claude de le rédiger en début de semaine.'),
+    h('div', { class: 'table-defile' }, h('table', { class: 'planning-table' },
+      h('thead', {}, h('tr', {}, ['Samedi', 'UE', 'Chapitre', 'Prévu le', 'Examen'].map((t) => h('th', { scope: 'col' }, t)))),
+      semaines.map((w) => h('tbody', { class: w.samedi === samediCourant ? 'courant' : w.samedi < jour ? 'passe' : '' },
+        w.chapitres.map((c, i) => h('tr', {},
+          i === 0 ? h('th', { scope: 'rowgroup', rowspan: w.chapitres.length },
+            new Date(w.samedi + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'short', day: '2-digit', month: '2-digit' }),
+            w.samedi === samediCourant ? h('small', {}, 'ce samedi') : null) : null,
+          h('td', { class: 'sans-retour' }, h('span', { class: 'pastille', style: `background:${COULEURS[c.ue]}` }), ' ', COURT[c.ue]),
+          h('td', {}, h('strong', {}, c.id), ' · ', c.titre),
+          h('td', { class: 'sans-retour' }, jjmm(c.date)),
+          h('td', { class: 'sans-retour' }, h('span', { class: `etiquette ${c.pret ? 'ok' : 'ko'}` }, c.pret ? 'Prêt' : 'À rédiger')))))))));
+}
+
+// Calculateur de note : pour tester des scénarios avec le barème à points négatifs.
+function calculateur() {
+  const champ = (id, libelle) => h('label', {}, libelle, h('input', { type: 'number', id, min: 0, max: 70, step: 1, value: 0, inputmode: 'numeric', oninput: calculer }));
+  const resultat = h('div', { class: 'calc-resultat', 'aria-live': 'polite' });
+  const champs = h('div', { class: 'docs-champs' }, champ('calc-justes', 'Bonnes réponses (+1)'), champ('calc-indices', 'Bonnes avec indice (+0,5)'), champ('calc-fausses', 'Réponses fausses (−0,5)'));
+  function calculer() {
+    const v = (id) => Math.max(0, Math.floor(+champs.querySelector(`#${id}`).value || 0));
+    const j = v('calc-justes'), i = v('calc-indices'), f = v('calc-fausses');
+    if (j + i + f > 70) { resultat.replaceChildren(h('p', { class: 'alerte', style: 'margin:0' }, `Ça fait ${j + i + f} réponses : un examen n'a que 70 questions.`)); return; }
+    const questions = Array.from({ length: 70 }, () => ({ bonne: 0 }));
+    const reponses = {}; const indices = new Set();
+    let k = 0;
+    for (let n = 0; n < j; n++) reponses[k++] = 0;
+    for (let n = 0; n < i; n++) { indices.add(k); reponses[k++] = 0; }
+    for (let n = 0; n < f; n++) reponses[k++] = 1;
+    const note = noterExamen(questions, reponses, indices);
+    resultat.replaceChildren(
+      h('div', {}, h('span', { class: 'muted' }, 'Sans réponse'), h('strong', {}, String(note.vides))),
+      h('div', {}, h('span', { class: 'muted' }, 'Points'), h('strong', {}, `${virgule(note.points)} / 70`)),
+      h('div', {}, h('span', { class: 'muted' }, 'Note'), h('strong', { class: 'calc-note' }, `${virgule(note.sur20)}/20`)),
+      h('span', { class: `etiquette ${note.sur20 >= 15 ? 'ok' : 'ko'}` }, note.sur20 >= 15 ? 'Objectif 15/20 atteint 🎉' : 'Sous l\'objectif de 15/20'));
+  }
+  calculer();
+  return h('section', { class: 'carte' }, h('h2', {}, 'Calculer ma note'),
+    h('p', { class: 'muted' }, 'Barème : bonne réponse +1 · avec indice +0,5 · fausse −0,5 · sans réponse 0. Teste s\'il vaut mieux répondre ou laisser vide.'),
+    champs, resultat);
 }
 
 function cartesHistorique() {

@@ -79,3 +79,13 @@ test('progressionHebdo : toute la période du plan, cumulé, semaines à venir s
   assert.equal(p.at(-1).prevu, 100, 'le plan atteint 100 % à la fin');
   assert.ok(p[1].prevu <= 100);
 });
+
+import { planningSamedis } from '../js/tableau.js';
+
+test('planningSamedis : un bloc par samedi du plan, avec le statut de chaque examen', () => {
+  const ues = [{ id: 'ue5', chapitres: [{ id: '0-0' }, ...['a', 'b', 'c', 'd'].map((id) => ({ id, titre: id }))] }];
+  const p = planningSamedis(ues, { debut: '2026-12-09', fin: '2026-12-26' }, new Set(['ue5/a']));
+  assert.deepEqual(p.map((x) => x.samedi), ['2026-12-12', '2026-12-19', '2026-12-26']);
+  assert.ok(p[0].chapitres.find((c) => c.id === 'a').pret);
+  assert.equal(p.flatMap((x) => x.chapitres).length, 4, 'chaque leçon une seule fois');
+});

@@ -344,3 +344,21 @@ button.avatar:hover,button.avatar[aria-expanded=true]{box-shadow:0 0 0 3px var(-
 [data-theme=sombre] .examen-choix,[data-theme=sombre] .examen-actions button{border-color:#334155}
 [data-theme=sombre] .examen-indice{background:#3a3210;color:#fde68a}
 [data-theme=sombre] .examen-corrige li.bonne{background:#0f3a24}[data-theme=sombre] .examen-corrige li.choisie{background:#4a1616}
+
+/* Planning des samedis et calculateur de note */
+.planning-samedis .entete{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.table-defile{overflow-x:auto}
+.planning-table{width:100%;border-collapse:collapse;font-size:.88rem}
+.planning-table th,.planning-table td{text-align:left;padding:8px 10px;border-bottom:1px solid #e2e8f0;vertical-align:top}
+.planning-table thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--gris);border-bottom:2px solid #cbd5e1}
+.planning-table tbody th{white-space:nowrap;font-weight:700}
+.planning-table tbody th small{display:block;color:var(--bleu);font-weight:700}
+.planning-table tbody:not(:last-child) tr:last-child > *{border-bottom:2px solid #cbd5e1}
+.planning-table tbody.courant{background:var(--bleu-clair)}
+.planning-table tbody.passe{opacity:.55}
+.planning-table .sans-retour{white-space:nowrap}
+.calc-resultat{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.calc-resultat div{display:flex;flex-direction:column}
+.calc-resultat strong{font-size:1.2rem}.calc-note{color:var(--bleu);font-size:1.6rem!important}
+[data-theme=sombre] .planning-table th,[data-theme=sombre] .planning-table td{border-color:#273352}
+[data-theme=sombre] .planning-table tbody.courant{background:#1a2a52}

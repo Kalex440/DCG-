@@ -1,6 +1,6 @@
 // Calculs du Dashboard et de la roue de révision (fonctions pures, testées).
-import { lireCle, cle } from './cles.js?v=1796798606';
-import { dansLePlan, datesDuPlan } from './plan.js?v=1796798606';
+import { lireCle, cle } from './cles.js?v=1796806931';
+import { dansLePlan, datesDuPlan } from './plan.js?v=1796806931';
 
 const decaler = (iso, n) => { const d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const sur20 = (j, n) => (n ? Math.round((j / n) * 200) / 10 : null);
@@ -151,4 +151,17 @@ export function chapitresDeLaSemaine(ues, tentatives, jour, plan) {
     return lecons.filter((c) => (dates[c.id] >= debut && dates[c.id] <= jour) || travailles.has(cle(u.id, c.id)))
       .map((c) => ({ ue: u.id, id: c.id, titre: c.titre, cle: cle(u.id, c.id), date: dates[c.id] }));
   });
+}
+
+// Planning de tous les samedis du plan : pour chacun, les leçons qui seront sur la roue.
+export function planningSamedis(ues, plan, dispo = new Set()) {
+  const premier = new Date(plan.debut + 'T12:00:00Z');
+  premier.setUTCDate(premier.getUTCDate() + ((6 - premier.getUTCDay() + 7) % 7));
+  const res = [];
+  for (let d = premier; d.toISOString().slice(0, 10) <= plan.fin; d.setUTCDate(d.getUTCDate() + 7)) {
+    const samedi = d.toISOString().slice(0, 10);
+    const chapitres = chapitresDeLaSemaine(ues, [], samedi, plan).map((c) => ({ ...c, pret: dispo.has(`${c.ue}/${c.id}`) }));
+    res.push({ samedi, chapitres });
+  }
+  return res;
 }
