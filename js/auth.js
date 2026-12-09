@@ -2,8 +2,8 @@
 // Les identifiants sont vérifiés par leur empreinte SHA-256 (CONFIG.empreinte).
 // En plus, si un compte Supabase existe avec <utilisateur>@kalex440.github.io et le même
 // mot de passe, la connexion Supabase est ouverte et les progrès sont synchronisés.
-import { h } from './dom.js?v=1796790251';
-import { CONFIG } from './config.js?v=1796790251';
+import { h } from './dom.js?v=1796790840';
+import { CONFIG } from './config.js?v=1796790840';
 
 const CDN = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 const DEJA_CONNECTE = 'dcg.connecte';
@@ -62,4 +62,36 @@ export async function deconnecter(client) {
   try { if (client) await client.auth.signOut(); } catch { /* rien */ }
   location.hash = '#/';
   location.reload();
+}
+
+// Message clair à partir d'une erreur de connexion Supabase.
+export function messageErreurSynchro(err) {
+  const m = String(err?.message || err || '');
+  if (/invalid login credentials/i.test(m)) return 'Supabase refuse ces identifiants : le compte n\'existe pas encore dans Supabase (Authentication > Users), ou son mot de passe est différent de celui du site.';
+  if (/email not confirmed/i.test(m)) return 'Le compte Supabase existe mais n\'est pas confirmé : dans Supabase > Authentication > Users, confirme-le (ou recrée-le avec « Auto Confirm User »).';
+  if (/fetch|network/i.test(m)) return 'Supabase est injoignable : vérifie ta connexion internet.';
+  return m ? `Connexion à Supabase impossible : ${m}` : 'Connexion à Supabase impossible.';
+}
+
+// Petit formulaire pour ouvrir la synchronisation sans se déconnecter du site.
+export function formulaireSynchro(client) {
+  const utilisateur = h('input', { type: 'text', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', required: true, 'aria-label': 'Utilisateur' });
+  const mdp = h('input', { type: 'password', autocomplete: 'current-password', required: true, 'aria-label': 'Mot de passe' });
+  const msg = h('p', { class: 'muted', 'aria-live': 'polite' });
+  const bouton = h('button', { class: 'bouton', type: 'submit' }, 'Connecter la synchronisation');
+  return h('form', { class: 'carte synchro', onsubmit: async (e) => {
+    e.preventDefault();
+    if (!client) { msg.textContent = 'Supabase est injoignable : vérifie ta connexion internet.'; return; }
+    bouton.disabled = true; msg.textContent = 'Connexion à Supabase…';
+    let erreur = null;
+    try { ({ error: erreur } = await client.auth.signInWithPassword({ email: versEmail(utilisateur.value), password: mdp.value })); } catch (x) { erreur = x; }
+    bouton.disabled = false;
+    if (erreur) { msg.textContent = messageErreurSynchro(erreur); return; }
+    msg.textContent = 'Synchronisation connectée !';
+    location.reload();
+  } },
+  h('h2', {}, 'Connecter la synchronisation'),
+  h('p', { class: 'muted' }, 'Mêmes identifiants que l\'écran de connexion du site.'),
+  h('div', { class: 'docs-champs' }, h('label', {}, 'Utilisateur', utilisateur), h('label', {}, 'Mot de passe', mdp)),
+  h('div', { class: 'docs-actions' }, bouton), msg);
 }

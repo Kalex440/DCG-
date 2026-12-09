@@ -1,9 +1,9 @@
 // Carte « Missions du jour » de l'accueil : check-list qui se barre toute seule.
-import { h } from '../dom.js?v=1796790251';
-import { chargerChapitre } from '../donnees.js?v=1796790251';
-import { missionsDuJour } from '../missions.js?v=1796790251';
-import { CONFIG } from '../config.js?v=1796790251';
-import { COURT } from './commun.js?v=1796790251';
+import { h } from '../dom.js?v=1796790840';
+import { chargerChapitre } from '../donnees.js?v=1796790840';
+import { missionsDuJour } from '../missions.js?v=1796790840';
+import { CONFIG } from '../config.js?v=1796790840';
+import { COURT } from './commun.js?v=1796790840';
 
 const MAX_RETARD = 6;
 const cleCoches = (jour) => `dcg.missions.${jour}`;

@@ -177,10 +177,17 @@ test('annales : ajouter un PDF, le retrouver, l\'ouvrir, le supprimer', async ()
   assert.deepEqual(p.erreurs, []);
 });
 
-test('bibliothèque sans synchronisation : message clair', async () => {
+test('bibliothèque sans synchronisation : formulaire qui explique l\'échec puis connecte', async () => {
   const p = await page({ sync: false });
   await p.goto(BASE + '#/bibliotheque');
-  await p.getByText('Connecte la synchronisation').waitFor();
+  const form = p.locator('form.synchro');
+  await form.getByLabel('Utilisateur').fill('testeur');
+  await form.getByLabel('Mot de passe').fill('mauvais');
+  await form.getByRole('button', { name: 'Connecter la synchronisation' }).click();
+  await p.getByText('n\'existe pas encore dans Supabase').waitFor();
+  await form.getByLabel('Mot de passe').fill('secret-test');
+  await form.getByRole('button', { name: 'Connecter la synchronisation' }).click();
+  await p.getByText('Ajouter des PDF').waitFor();
   assert.deepEqual(p.erreurs, []);
 });
 

@@ -1,14 +1,17 @@
 // Pages « Bibliothèque » et « Annales » : envoyer, ranger, ouvrir et supprimer des PDF.
-import { h } from '../dom.js?v=1796790251';
-import { chargerUes } from '../donnees.js?v=1796790251';
-import { SEAU, RUBRIQUES, chemin, verifierFichier, anneeValide, titreParDefaut, trier, filtrer, taille } from '../documents.js?v=1796790251';
-import { COURT, couleur } from './commun.js?v=1796790251';
+import { h } from '../dom.js?v=1796790840';
+import { chargerUes } from '../donnees.js?v=1796790840';
+import { SEAU, RUBRIQUES, chemin, verifierFichier, anneeValide, titreParDefaut, trier, filtrer, taille } from '../documents.js?v=1796790840';
+import { COURT, couleur } from './commun.js?v=1796790840';
+import { formulaireSynchro } from '../auth.js?v=1796790840';
 
 export async function bibliotheque({ auth }, rubrique) {
   const R = RUBRIQUES[rubrique];
   const entete = [h('h1', {}, R.titre), h('p', { class: 'muted' }, R.intro)];
   if (!auth.session || !auth.client?.storage) {
-    return h('div', {}, entete, h('div', { class: 'alerte' }, 'Connecte la synchronisation (compte Supabase) pour ajouter et lire tes PDF depuis tous tes appareils.'));
+    return h('div', {}, entete,
+      h('div', { class: 'alerte' }, 'Tes PDF sont gardés sur Supabase : connecte la synchronisation pour les ajouter et les lire depuis tous tes appareils.'),
+      formulaireSynchro(auth.client));
   }
   const client = auth.client;
   const userId = auth.session.user.id;
