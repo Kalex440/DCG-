@@ -1,11 +1,12 @@
-import { h, aujourdhui } from '../dom.js?v=1796734692';
-import { cle, chargerQuestions } from '../donnees.js?v=1796734692';
-import { chapitrePourDate } from '../plan.js?v=1796734692';
-import { choisirRevision } from '../srs.js?v=1796734692';
-import { CONFIG } from '../config.js?v=1796734692';
-import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796734692';
-import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796734692';
-import { courbeNotes, anneau, illustration } from './graphique.js?v=1796734692';
+import { h, aujourdhui } from '../dom.js?v=1796789456';
+import { cle, chargerQuestions } from '../donnees.js?v=1796789456';
+import { chapitrePourDate } from '../plan.js?v=1796789456';
+import { choisirRevision } from '../srs.js?v=1796789456';
+import { CONFIG } from '../config.js?v=1796789456';
+import { notesParJour, moyenneRecente, joursDeTravail, calendrier, salutation } from '../stats.js?v=1796789456';
+import { chargerTout, COURT, couleur, ligneChapitre, sur20 } from './commun.js?v=1796789456';
+import { courbeNotes, anneau, illustration } from './graphique.js?v=1796789456';
+import { carteMissions } from './missions.js?v=1796789456';
 
 export async function accueil({ store, auth }) {
   const [ues, { tentatives, chapitres }] = await Promise.all([chargerTout(), store.lireTout()]);
@@ -24,8 +25,9 @@ export async function accueil({ store, auth }) {
   const dues = tentatives.length ? choisirRevision(tentatives, await chargerQuestions([...new Set(tentatives.map((t) => t.chapitre))]), jour, 20) : [];
   const cal = calendrier(ues, chapitres, jour, CONFIG, 5);
   const suggestions = suggerer(ues, chapitres, notes, duJour);
+  const missions = await carteMissions({ ues, chapitres, tentatives, jour });
 
-  return h('div', {},
+  return h('div', { class: 'page-accueil' }, missions, h('div', { class: 'colonne-principale' },
     h('section', { class: 'carte hero' },
       h('div', {},
         h('h1', {}, `${salutation(new Date().getHours())} Kendji !`),
@@ -87,7 +89,7 @@ export async function accueil({ store, auth }) {
             h('small', {}, x.ue.toUpperCase())))) : h('p', { class: 'muted' }, 'Tout est à jour, bravo !'),
           dues.length ? h('p', {}, h('a', { class: 'bouton secondaire', href: '#/revision' }, `Réviser ${dues.length} questions`)) : null),
         badgesCarte(ues, chapitres),
-        h('p', { class: 'muted' }, auth.session ? 'Progrès synchronisés entre tes appareils.' : 'Progrès enregistrés sur cet appareil.'))));
+        h('p', { class: 'muted' }, auth.session ? 'Progrès synchronisés entre tes appareils.' : 'Progrès enregistrés sur cet appareil.')))));
 }
 
 function stat(icone, fond, valeur, libelle) {

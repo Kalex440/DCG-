@@ -87,6 +87,8 @@ ul{padding-left:1.2em}
 .connexion input{width:100%;padding:12px;border-radius:12px;border:1px solid #cbd5e1;font-size:1rem}
 .connexion .bouton{margin-top:16px;width:100%;justify-content:center}
 body.verrouille .lateral,body.verrouille .haut{display:none}
+body.verrouille main{max-width:none;min-height:100vh;display:grid;place-items:center;padding:20px}
+body.verrouille .connexion{margin:0;width:100%}
 /* Téléphone et tablette */
 @media (max-width:900px){
   body{flex-direction:column}
@@ -158,3 +160,43 @@ body.verrouille .lateral,body.verrouille .haut{display:none}
 [data-theme=sombre] svg line[stroke="#e2e8f0"],[data-theme=sombre] svg circle[stroke="#e2e8f0"]{stroke:#273352}
 [data-theme=sombre] svg text[fill="#0f172a"],[data-theme=sombre] svg text[fill="#334155"]{fill:#e2e8f0}
 [data-theme=sombre] .icone{color:#0f172a}
+
+/* Missions du jour (check-list) */
+.page-accueil{display:flex;flex-direction:column}
+main:has(.page-accueil){max-width:1200px}
+.missions{border-top:6px solid var(--bleu);padding:20px 22px}
+.missions-tete{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:2px solid var(--bleu-clair);padding-bottom:8px}
+.missions-tete h2{margin:0;text-transform:uppercase;letter-spacing:.06em;color:var(--bleu);font-size:1.15rem;font-weight:800}
+.missions-date{font-size:.82rem;font-weight:700;color:var(--bleu-fonce);text-transform:uppercase}
+.missions-score{display:flex;gap:10px;align-items:center;margin:12px 0 4px}
+.missions-score .barre-prog{flex:1}
+.missions-score strong{color:var(--bleu);font-size:.9rem}
+.missions-bravo{margin:6px 0 0;font-weight:700;color:var(--vert)}
+.ruban{margin:16px 0 4px}
+.ruban span{display:inline-block;background:linear-gradient(90deg,#1d4ed8,#3b82f6);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:5px 26px 5px 12px;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 50%,100% 100%,0 100%)}
+.ruban.retard span{background:linear-gradient(90deg,#1e3a8a,#6366f1)}
+.missions-liste{list-style:none;margin:0;padding:0}
+.missions-liste li{display:flex;gap:10px;align-items:flex-start;padding:8px 2px;border-bottom:1px solid #bfdbfe;font-size:.9rem;line-height:1.35}
+.missions-liste a{color:var(--texte);text-decoration:none;flex:1}
+.missions-liste a:hover{color:var(--bleu)}
+.missions-liste small{display:block;color:var(--gris);font-size:.72rem;text-decoration:none}
+.missions .case{flex:none;width:18px;height:18px;margin-top:2px;border:2px solid #60a5fa;border-radius:4px;background:#fff;display:grid;place-items:center;font-size:.7rem;font-weight:800;color:#fff;padding:0;cursor:pointer}
+.missions span.case{cursor:default}
+.missions .case:disabled{cursor:default}
+.missions li.fait .case{background:var(--bleu);border-color:var(--bleu)}
+.missions li.fait a,.missions li.fait > span:last-child{text-decoration:line-through;text-decoration-color:var(--bleu);text-decoration-thickness:2px;color:var(--gris)}
+.missions-plus{font-weight:600}.missions-plus a{color:var(--bleu)!important}
+.missions-vide{margin:6px 2px;font-size:.88rem;color:var(--gris);border-bottom:1px solid #bfdbfe;padding-bottom:8px}
+.missions-note{margin:12px 0 0;font-size:.75rem;color:var(--gris)}
+/* Grand écran : la check-list se place à droite, sous la barre de connexion */
+@media (min-width:1600px){
+  main:has(.page-accueil){max-width:none}
+  .page-accueil{display:grid;grid-template-columns:minmax(0,1200px) 340px;gap:18px;align-items:start}
+  .page-accueil .missions{order:2;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow-y:auto}
+  .colonne-principale{min-width:0}
+}
+[data-theme=sombre] .missions-liste li,[data-theme=sombre] .missions-vide{border-color:#273352}
+[data-theme=sombre] .missions .case{background:#0f172a}
+[data-theme=sombre] .missions li.fait .case{background:var(--bleu)}
+[data-theme=sombre] .missions-tete{border-color:#273352}
+[data-theme=sombre] .missions-tete h2{color:#93c5fd}

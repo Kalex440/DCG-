@@ -50,8 +50,8 @@ export function createClient() {
   };
 }`;
 
-async function page({ connecte = true, sync = true } = {}) {
-  const ctx = await navigateur.newContext({ viewport: { width: 375, height: 800 } });
+async function page({ connecte = true, sync = true, largeur = 375 } = {}) {
+  const ctx = await navigateur.newContext({ viewport: { width: largeur, height: largeur > 900 ? 940 : 800 } });
   await ctx.route('**/@supabase/supabase-js@2/+esm', (r) => r.fulfill({ contentType: 'application/javascript', body: FAUX_SUPABASE }));
   // Empreinte de test (testeur / secret-test) à la place de la vraie.
   await ctx.route('**/js/config.js*', async (r) => {
@@ -92,6 +92,41 @@ test('accueil : chapitre du jour et progression', async () => {
   assert.match(await p.locator('#app').innerText(), /\d+ ?%/);
   await p.screenshot({ path: '/tmp/dcg-accueil.png', fullPage: true });
   assert.deepEqual(p.erreurs, []);
+});
+
+test('accueil : check-list des missions du jour, barrée automatiquement', async () => {
+  const p = await page({ sync: false, largeur: 1920 });
+  // 0-0 d'éco rattrapé aujourd'hui (QCM validé) ; 0-0 de droit toujours en retard.
+  await p.addInitScript(() => {
+    localStorage.setItem('dcg.chap', JSON.stringify({ '0-0': { chapitre: '0-0', statut: 'Vu', meilleur_score: 80 } }));
+    localStorage.setItem('dcg.hist', JSON.stringify([{ chapitre: '0-0', question: '0-0#0', juste: true, date: '2026-12-10' }]));
+  });
+  await p.goto(BASE);
+  const carte = p.locator('.missions');
+  await carte.getByText('À savoir absolument').waitFor();
+  assert.ok(await carte.locator('li.fait', { hasText: 'Méthode' }).count() >= 1, 'retard rattrapé barré');
+  assert.ok(await carte.locator('li:not(.fait)', { hasText: 'UE 1 Droit' }).count() >= 1);
+  const boite = await carte.boundingBox();
+  const deco = await p.getByText('Déconnexion').boundingBox();
+  assert.ok(boite.y > deco.y && boite.x + boite.width > deco.x, 'carte sous la barre de connexion, à droite');
+  await p.screenshot({ path: '/tmp/dcg-missions-large.png' });
+  // Cocher un point « à savoir » à la main : il se barre et le compteur monte.
+  const avant = await carte.locator('.missions-score strong').innerText();
+  await carte.locator('button.case:not([disabled])').first().click();
+  assert.notEqual(await carte.locator('.missions-score strong').innerText(), avant);
+  await p.reload();
+  await carte.getByText('À savoir absolument').waitFor();
+  assert.equal(await carte.locator('button.case[aria-pressed="true"]:not([disabled])').count(), 1);
+  assert.deepEqual(p.erreurs, []);
+});
+
+test('connexion : carte centrée dans l\'écran', async () => {
+  const p = await page({ connecte: false, sync: false, largeur: 1920 });
+  await p.goto(BASE);
+  const b = await p.locator('.connexion').boundingBox();
+  assert.ok(Math.abs(b.x + b.width / 2 - 960) < 5, `centre horizontal : ${b.x + b.width / 2}`);
+  assert.ok(Math.abs(b.y + b.height / 2 - 470) < 10, `centre vertical : ${b.y + b.height / 2}`);
+  await p.screenshot({ path: '/tmp/dcg-connexion.png' });
 });
 
 test('séance : fiche, explication, score final', async () => {

@@ -1,15 +1,15 @@
-import { h } from './dom.js?v=1796734692';
-import { creerStore } from './store.js?v=1796734692';
-import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796734692';
-import { accueil } from './vues/accueil.js?v=1796734692';
-import { seance } from './vues/seance.js?v=1796734692';
-import { revision } from './vues/revision.js?v=1796734692';
-import { progression } from './vues/progression.js?v=1796734692';
-import { drive } from './vues/drive.js?v=1796734692';
-import { cours } from './vues/cours.js?v=1796734692';
-import { badges } from './vues/badges.js?v=1796734692';
-import { boutonTheme } from './theme.js?v=1796734692';
-import { robot } from './vues/robot.js?v=1796734692';
+import { h } from './dom.js?v=1796789456';
+import { creerStore } from './store.js?v=1796789456';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796789456';
+import { accueil } from './vues/accueil.js?v=1796789456';
+import { seance } from './vues/seance.js?v=1796789456';
+import { revision } from './vues/revision.js?v=1796789456';
+import { progression } from './vues/progression.js?v=1796789456';
+import { drive } from './vues/drive.js?v=1796789456';
+import { cours } from './vues/cours.js?v=1796789456';
+import { badges } from './vues/badges.js?v=1796789456';
+import { boutonTheme } from './theme.js?v=1796789456';
+import { robot } from './vues/robot.js?v=1796789456';
 
 const app = document.getElementById('app');
 const auth = await initAuth();
