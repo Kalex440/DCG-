@@ -1,4 +1,4 @@
-// Dashboard (menu du bouton K) : style sombre et orange, données de révision de Kendji.
+// Dashboard (menu du bouton K) : aux couleurs du site (bleu, clair / sombre), données de révision de Kendji.
 import { h, aujourdhui } from '../dom.js?v=1796798606';
 import { CONFIG } from '../config.js?v=1796798606';
 import { missionsDuJour } from '../missions.js?v=1796798606';
@@ -26,7 +26,7 @@ export async function dashboard({ store }) {
       h('div', {}, h('h1', {}, 'Bonjour Kendji 👋'), h('p', {}, 'Voici où tu en es dans ton DCG aujourd\'hui.')),
       h('div', { class: 'dash-tete-droite' },
         h('span', { class: 'dash-pastille' }, '📅 ', new Date(jour + 'T12:00:00').toLocaleDateString('fr-FR', { day: '2-digit', month: 'short', year: 'numeric' })),
-        h('span', { class: 'dash-pastille orange' }, `J-${jRestants} avant le 15/02`))),
+        h('span', { class: 'dash-pastille accent' }, `J-${jRestants} avant le 15/02`))),
 
     h('div', { class: 'dash-kpis' }, ues.map((u) => carteUe(u, progressionHebdo(u, chapitres, tentatives, jour, CONFIG)))),
 
@@ -77,15 +77,15 @@ function courbeHebdo(semaines, nom) {
   const id = `deg${Math.random().toString(36).slice(2, 8)}`;
   const der = faites.at(-1);
   const svg = s('svg', { viewBox: `0 0 ${L} ${H}`, class: 'dash-hebdo', role: 'img', 'aria-label': `${nom} : ${der ? der[1].pct : 0} % des leçons validées` },
-    s('defs', {}, s('linearGradient', { id, x1: 0, x2: 0, y1: 0, y2: 1 }, s('stop', { offset: '0', 'stop-color': '#f97316', 'stop-opacity': '.4' }), s('stop', { offset: '1', 'stop-color': '#f97316', 'stop-opacity': '0' }))),
-    s('line', { x1: 0, x2: L, y1: y(0), y2: y(0), stroke: '#2a2a2f' }), s('line', { x1: 0, x2: L, y1: y(100), y2: y(100), stroke: '#2a2a2f', 'stroke-dasharray': '2 4' }),
-    s('polyline', { points: semaines.map((w, i) => `${x(i)},${y(w.prevu)}`).join(' '), fill: 'none', stroke: '#8b8b93', 'stroke-width': 1.5, 'stroke-dasharray': '4 4' }),
-    s('text', { x: 2, y: H - 3, 'font-size': 9, fill: '#8b8b93' }, jjmm(semaines[0].debut)),
-    s('text', { x: L - 2, y: H - 3, 'font-size': 9, fill: '#8b8b93', 'text-anchor': 'end' }, '15/02'));
-  if (faites.length > 1) svg.append(s('polygon', { points: `${x(faites[0][0])},${y(0)} ${ligne} ${x(der[0])},${y(0)}`, fill: `url(#${id})` }), s('polyline', { points: ligne, fill: 'none', stroke: '#fb923c', 'stroke-width': 2, 'stroke-linejoin': 'round' }));
+    s('defs', {}, s('linearGradient', { id, x1: 0, x2: 0, y1: 0, y2: 1 }, s('stop', { offset: '0', style: 'stop-color:var(--d-accent)', 'stop-opacity': '.3' }), s('stop', { offset: '1', style: 'stop-color:var(--d-accent)', 'stop-opacity': '0' }))),
+    s('line', { x1: 0, x2: L, y1: y(0), y2: y(0), style: 'stroke:var(--d-grille)' }), s('line', { x1: 0, x2: L, y1: y(100), y2: y(100), style: 'stroke:var(--d-grille)', 'stroke-dasharray': '2 4' }),
+    s('polyline', { points: semaines.map((w, i) => `${x(i)},${y(w.prevu)}`).join(' '), fill: 'none', style: 'stroke:var(--d-gris)', 'stroke-width': 1.5, 'stroke-dasharray': '4 4' }),
+    s('text', { x: 2, y: H - 3, 'font-size': 9, style: 'fill:var(--d-gris)' }, jjmm(semaines[0].debut)),
+    s('text', { x: L - 2, y: H - 3, 'font-size': 9, style: 'fill:var(--d-gris)', 'text-anchor': 'end' }, '15/02'));
+  if (faites.length > 1) svg.append(s('polygon', { points: `${x(faites[0][0])},${y(0)} ${ligne} ${x(der[0])},${y(0)}`, fill: `url(#${id})` }), s('polyline', { points: ligne, fill: 'none', style: 'stroke:var(--d-accent)', 'stroke-width': 2, 'stroke-linejoin': 'round' }));
   semaines.forEach((w, i) => {
     const titre = `Semaine du ${jjmm(w.debut)} au ${jjmm(w.fin)} : ${w.pct === null ? 'à venir' : `${w.pct} % validé (${w.valides} leçon${w.valides > 1 ? 's' : ''})`}, plan ${w.prevu} %`;
-    if (w.pct !== null) svg.append(s('circle', { cx: x(i), cy: y(w.pct), r: w.courante ? 4 : 2.5, fill: '#fb923c', stroke: '#141416', 'stroke-width': 1.5 }, s('title', {}, titre)));
+    if (w.pct !== null) svg.append(s('circle', { cx: x(i), cy: y(w.pct), r: w.courante ? 4 : 2.5, style: 'fill:var(--d-accent);stroke:var(--d-carte)', 'stroke-width': 1.5 }, s('title', {}, titre)));
     else svg.append(s('rect', { x: x(i) - 6, y: 0, width: 12, height: H - b, fill: 'transparent' }, s('title', {}, titre)));
   });
   return svg;
@@ -106,15 +106,15 @@ function activite(tentatives, jour) {
     const larg = (L - g) / n;
     const y = (v) => hm + (1 - v / haut) * (H - hm - b);
     const svg = s('svg', { viewBox: `0 0 ${L} ${H}`, width: '100%', role: 'img', 'aria-label': `Questions par jour sur ${PERIODES[n]}` });
-    for (let v = 0; v <= haut; v += pasY) svg.append(s('line', { x1: g, x2: L, y1: y(v), y2: y(v), stroke: '#26262b' }), s('text', { x: g - 8, y: y(v) + 4, 'text-anchor': 'end', 'font-size': 11, fill: '#8b8b93' }, String(v)));
+    for (let v = 0; v <= haut; v += pasY) svg.append(s('line', { x1: g, x2: L, y1: y(v), y2: y(v), style: 'stroke:var(--d-grille)' }), s('text', { x: g - 8, y: y(v) + 4, 'text-anchor': 'end', 'font-size': 11, style: 'fill:var(--d-gris)' }, String(v)));
     const bulle = h('div', { class: 'dash-bulle', hidden: true });
     const pas = Math.ceil(n / 10);
     d.forEach((p, i) => {
       const x = g + i * larg;
       const w = Math.max(2, larg - 2);
       const aujourd = p.date === jour;
-      if (p.questions) svg.append(s('rect', { x: x + 1, y: y(p.questions), width: w, height: Math.max(1, y(0) - y(p.questions)), rx: Math.min(4, w / 2), fill: aujourd ? '#fb923c' : '#c2410c' }));
-      if (i % pas === 0 || aujourd) svg.append(s('text', { x: x + larg / 2, y: H - 8, 'text-anchor': 'middle', 'font-size': 11, fill: aujourd ? '#fdba74' : '#8b8b93' }, aujourd ? 'auj.' : jjmm(p.date)));
+      if (p.questions) svg.append(s('rect', { x: x + 1, y: y(p.questions), width: w, height: Math.max(1, y(0) - y(p.questions)), rx: Math.min(4, w / 2), style: `fill:var(${aujourd ? '--d-accent' : '--d-accent-clair'})`, opacity: aujourd ? 1 : .55 }));
+      if (i % pas === 0 || aujourd) svg.append(s('text', { x: x + larg / 2, y: H - 8, 'text-anchor': 'middle', 'font-size': 11, style: `fill:var(${aujourd ? '--d-accent' : '--d-gris'})`, 'font-weight': aujourd ? 700 : 400 }, aujourd ? 'auj.' : jjmm(p.date)));
       const zone = s('rect', { x, y: 0, width: larg, height: H - b, fill: 'transparent', tabindex: '-1' });
       const montrer = () => {
         bulle.hidden = false;
