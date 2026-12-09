@@ -18,7 +18,19 @@
       <a href="#/" data-route="">Accueil</a>
       <a href="#/cours" data-route="cours">Mes cours</a>
       <a href="#/progression" data-route="progression">Mes progrès</a>
-      <a href="#/revision" data-route="revision">Révision</a>
+      <div class="groupe" id="groupe-reviser">
+        <button type="button" class="groupe-tete" aria-expanded="false" aria-controls="groupe-reviser-liste">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+          <span class="groupe-titre"><strong>Réviser</strong><small>QCM, erreurs, examen</small></span>
+          <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="groupe-liste" id="groupe-reviser-liste" hidden>
+          <a href="#/" data-route="seance" id="lien-qcm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg><span>QCM du jour</span><b class="compteur" id="compteur-qcm" hidden></b></a>
+          <a href="#/revision" data-route="revision"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Mes erreurs</span><b class="compteur" id="compteur-erreurs" hidden></b></a>
+          <a href="#/roue" data-route="roue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg><span>Anticiper l'examen</span></a>
+          <a href="#/dashboard" data-route="dashboard"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Mon suivi</span></a>
+        </div>
+      </div>
       <a href="#/badges" data-route="badges">Badges</a>
       <a href="#/bibliotheque" data-route="bibliotheque">Bibliothèque</a>
       <a href="#/annales" data-route="annales">Annales</a>

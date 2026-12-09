@@ -12,6 +12,24 @@ a{color:var(--bleu)}
 .menu a{color:#e2e8f0;text-decoration:none;padding:11px 14px;border-radius:12px;font-weight:500}
 .menu a:hover{background:rgba(255,255,255,.08)}
 .menu a.actif{background:linear-gradient(90deg,#2563eb,#3b82f6);color:#fff;box-shadow:0 6px 16px rgba(37,99,235,.35)}
+/* Groupe « Réviser » du menu (dépliable, inspiré d'Oria) */
+.groupe-tete{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;color:#e2e8f0;font:inherit;text-align:left;padding:9px 14px;border-radius:12px;cursor:pointer}
+.groupe-tete:hover{background:rgba(255,255,255,.08)}
+.groupe-titre{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.groupe-titre strong{font-weight:600}.groupe-titre small{color:#94a3b8;font-size:.72rem}
+.lateral .ico{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.groupe-tete>.ico{color:#93c5fd;width:20px;height:20px}
+.chevron{width:16px;height:16px;flex:none;fill:none;stroke:#94a3b8;stroke-width:2;transition:transform .2s}
+.groupe-tete[aria-expanded=true] .chevron{transform:rotate(180deg)}
+.groupe-liste{position:relative;display:flex;flex-direction:column;gap:2px;margin:2px 0 4px 18px;padding-left:14px}
+.groupe-liste::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;border-radius:1px;background:rgba(147,197,253,.35)}
+.groupe-liste a{position:relative;display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:.9rem;white-space:nowrap}
+.groupe-liste a::before{content:"";position:absolute;left:-19px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--nuit);border:2px solid rgba(147,197,253,.55)}
+.groupe-liste a.actif::before{background:#60a5fa;border-color:#60a5fa}
+.groupe-liste a span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.compteur{min-width:22px;padding:1px 7px;border-radius:999px;background:#3b82f6;color:#fff;font-size:.72rem;font-weight:700;text-align:center}
+.groupe-liste a.actif .compteur{background:#fff;color:var(--bleu-fonce)}
+@media (prefers-reduced-motion:reduce){.chevron{transition:none}}
 .menu-titre{margin:14px 14px 2px;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8}
 .encouragement{margin-top:auto;background:#1a2a5c;border-radius:16px;padding:16px;text-align:center;font-size:.9rem}
 .encouragement div{font-size:1.6rem}.encouragement p{margin:.3em 0 0;color:#cbd5e1}
@@ -96,6 +114,8 @@ body.verrouille .connexion{margin:0;width:100%}
   .marque small,.encouragement,.menu-titre{display:none}
   .menu{flex-direction:row;gap:2px}
   .menu a{padding:8px 10px;white-space:nowrap;font-size:.9rem}
+  .groupe{display:contents}.groupe-tete,.groupe-liste::before,.groupe-liste a::before{display:none}
+  .groupe-liste,.groupe-liste[hidden]{display:contents!important}
   .haut{padding:12px 16px}
   main{padding:0 14px 30px}
   .hero{padding:22px}.hero h1{font-size:1.5rem}.hero svg{display:none}
