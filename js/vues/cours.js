@@ -1,5 +1,5 @@
-import { h } from '../dom.js?v=1796795307';
-import { chargerTout, couleur, ligneChapitre } from './commun.js?v=1796795307';
+import { h } from '../dom.js?v=1796797513';
+import { chargerTout, couleur, ligneChapitre } from './commun.js?v=1796797513';
 
 export async function cours({ store }) {
   const [ues, { chapitres }] = await Promise.all([chargerTout(), store.lireTout()]);

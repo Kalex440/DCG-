@@ -300,3 +300,8 @@ button.avatar:hover,button.avatar[aria-expanded=true]{box-shadow:0 0 0 3px var(-
 .roue-liste li{display:grid;grid-template-columns:12px 1fr auto;gap:10px;align-items:center;padding:7px 0;font-size:.9rem;border-bottom:1px solid #e2e8f0}
 [data-theme=sombre] .roue-liste li{border-color:#273352}
 @media (max-width:900px){.roue-page{grid-template-columns:1fr}}
+.dash-sous-valeur{font-size:.85rem;font-weight:600;color:var(--d-gris)}
+.dash-hebdo{width:100%;height:auto;margin-top:8px}
+.dash-legende{display:flex;gap:14px;font-size:.72rem;color:var(--d-gris)}
+.dash-legende i{display:inline-block;width:14px;height:0;margin-right:5px;vertical-align:middle;border-top:2px solid #fb923c}
+.dash-legende i.pointille{border-top:2px dashed #8b8b93}

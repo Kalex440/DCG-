@@ -49,3 +49,33 @@ test('tirer : secteur valide et angle qui pointe dessus', () => {
     assert.equal(sousPointeur, i);
   }
 });
+
+import { notesHebdo, lundi } from '../js/tableau.js';
+
+test('notesHebdo : une note /20 par semaine et par UE', () => {
+  assert.equal(lundi('2026-12-09'), '2026-12-07');
+  assert.equal(lundi('2026-12-13'), '2026-12-07');
+  const tt = [T('1-1', true, '2026-12-01'), T('1-1', false, '2026-12-02'), T('1-1', true, '2026-12-09'), T('ue1/1-1', false, '2026-12-09')];
+  const s = notesHebdo(tt, 'ue5', '2026-12-09', 3);
+  assert.deepEqual(s.map((x) => [x.debut, x.questions, x.note]), [['2026-11-23', 0, null], ['2026-11-30', 2, 10], ['2026-12-07', 1, 20]]);
+  assert.equal(notesHebdo(tt, 'ue1', '2026-12-09', 3).at(-1).note, 0);
+});
+
+import { datesValidation, progressionHebdo } from '../js/tableau.js';
+
+const seance = (chapitre, date, justes, n = 15) => Array.from({ length: n }, (_, i) => T(chapitre, i < justes, date));
+
+test('datesValidation : 1re séance à 75 % ou plus, seulement pour les chapitres « Vu »', () => {
+  const tt = [...seance('a', '2026-11-30', 8), ...seance('a', '2026-12-08', 13), ...seance('b', '2026-12-09', 14)];
+  const v = datesValidation({ a: { statut: 'Vu' }, b: { statut: 'En cours' }, c: { statut: 'Vu' } }, tt, '2026-12-09');
+  assert.deepEqual(v, { a: '2026-12-08', c: '2026-12-09' });
+});
+
+test('progressionHebdo : toute la période du plan, cumulé, semaines à venir sans valeur', () => {
+  const u = { id: 'ue5', chapitres: [{ id: '0-0' }, ...['a', 'b', 'c', 'd'].map((id) => ({ id, titre: id }))] };
+  const tt = [...seance('a', '2026-12-01', 13), ...seance('b', '2026-12-08', 15)];
+  const p = progressionHebdo(u, { a: { statut: 'Vu' }, b: { statut: 'Vu' } }, tt, '2026-12-09', { debut: '2026-11-30', fin: '2026-12-19' });
+  assert.deepEqual(p.map((x) => [x.debut, x.valides, x.pct, x.courante]), [['2026-11-30', 1, 25, false], ['2026-12-07', 2, 50, true], ['2026-12-14', null, null, false]]);
+  assert.equal(p.at(-1).prevu, 100, 'le plan atteint 100 % à la fin');
+  assert.ok(p[1].prevu <= 100);
+});

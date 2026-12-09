@@ -1,9 +1,9 @@
 // Dashboard (menu du bouton K) : style sombre et orange, données de révision de Kendji.
-import { h, aujourdhui } from '../dom.js?v=1796795307';
-import { CONFIG } from '../config.js?v=1796795307';
-import { missionsDuJour } from '../missions.js?v=1796795307';
-import { serieJours, notePeriode, serieActuelle, dernieresSeances, progressionUes } from '../tableau.js?v=1796795307';
-import { chargerTout, COURT } from './commun.js?v=1796795307';
+import { h, aujourdhui } from '../dom.js?v=1796797513';
+import { CONFIG } from '../config.js?v=1796797513';
+import { missionsDuJour } from '../missions.js?v=1796797513';
+import { serieJours, dernieresSeances, progressionUes, progressionHebdo } from '../tableau.js?v=1796797513';
+import { chargerTout, COURT } from './commun.js?v=1796797513';
 
 const NS = 'http://www.w3.org/2000/svg';
 const s = (tag, attrs = {}, ...enfants) => { const el = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v); el.append(...enfants); return el; };
@@ -15,20 +15,11 @@ const PERIODES = { 7: '7 jours', 30: '30 jours', 90: '90 jours' };
 export async function dashboard({ store }) {
   const [ues, { tentatives, chapitres }] = await Promise.all([chargerTout(), store.lireTout()]);
   const jour = aujourdhui();
-  const j14 = serieJours(tentatives, jour, 14);
-  const note14 = notePeriode(tentatives, decaler(jour, -13), jour);
-  const notePrec = notePeriode(tentatives, decaler(jour, -27), decaler(jour, -14));
   const semaine = tentatives.filter((t) => t.date >= decaler(jour, -6)).length;
   const prog = progressionUes(ues, chapitres, tentatives, jour);
-  const valides = prog.reduce((n, p) => n + p.valides, 0);
-  const lecons = prog.reduce((n, p) => n + p.total, 0);
-  const serie = serieActuelle(tentatives, jour);
-  const joursMois = new Set(tentatives.filter((t) => t.date.startsWith(jour.slice(0, 7))).map((t) => t.date)).size;
   const jRestants = Math.max(0, Math.round((Date.parse(CONFIG.fin) - Date.parse(jour)) / 86400000));
   const duJour = missionsDuJour({ ues, chapitres, tentatives, jour, plan: CONFIG }).aujourdhui;
   const prochain = duJour.find((m) => !m.fait) || duJour[0];
-
-  const delta = notePrec === null || note14 === null ? null : Math.round((note14 - notePrec) * 10) / 10;
 
   return h('div', { class: 'dash' },
     h('div', { class: 'dash-tete' },
@@ -37,16 +28,7 @@ export async function dashboard({ store }) {
         h('span', { class: 'dash-pastille' }, '📅 ', new Date(jour + 'T12:00:00').toLocaleDateString('fr-FR', { day: '2-digit', month: 'short', year: 'numeric' })),
         h('span', { class: 'dash-pastille orange' }, `J-${jRestants} avant le 15/02`))),
 
-    h('div', { class: 'dash-kpis' },
-      kpi('Moyenne sur 14 jours', note14 === null ? '–' : `${fmt(note14)}/20`, '📈',
-        delta === null ? 'pas encore de comparaison' : `${delta >= 0 ? '↑' : '↓'} ${fmt(Math.abs(delta))} pt vs 14 jours d'avant`, delta === null ? '' : delta >= 0 ? 'hausse' : 'baisse',
-        etincelle(prolonger(j14.map((d) => d.note)), 20)),
-      kpi('Questions répondues', String(tentatives.length), '❓', `+${semaine} ces 7 derniers jours`, semaine ? 'hausse' : '',
-        etincelle(j14.map((d) => d.questions))),
-      kpi('Chapitres validés', `${valides}/${lecons}`, '🏅', `il en reste ${lecons - valides}`, '',
-        h('div', { class: 'dash-jauge' }, h('span', { style: `width:${lecons ? (valides / lecons) * 100 : 0}%` }))),
-      kpi('Série en cours', `${serie} jour${serie > 1 ? 's' : ''}`, '🔥', `${joursMois} jour${joursMois > 1 ? 's' : ''} de travail ce mois-ci`, serie ? 'hausse' : '',
-        h('div', { class: 'dash-jours' }, j14.map((d) => h('i', { class: d.questions ? 'on' : '', title: `${jjmm(d.date)} : ${d.questions ? 'travaillé' : 'repos'}` }))))),
+    h('div', { class: 'dash-kpis' }, ues.map((u) => carteUe(u, progressionHebdo(u, chapitres, tentatives, jour, CONFIG)))),
 
     activite(tentatives, jour),
 
@@ -67,31 +49,46 @@ export async function dashboard({ store }) {
       h('a', { class: 'dash-bouton', href: prochain ? `#/seance/${prochain.ue}/${prochain.id}` : '#/revision' }, prochain ? 'Commencer la séance →' : 'Réviser →')));
 }
 
-// Jours sans note : on garde la dernière note connue (sinon la courbe tomberait à 0).
-function prolonger(notes) {
-  const premiere = notes.find((n) => n !== null) ?? 0;
-  let der = premiere;
-  return notes.map((n) => (n === null ? der : (der = n)));
-}
+const ICONES = { ue5: '📊', ue1: '⚖️', ue8: '💻', ue9: '🧮' };
 
-function kpi(titre, valeur, icone, sousTitre, tendance, visuel) {
+// Carte d'une UE : % de leçons validées, et courbe hebdomadaire comparée au plan.
+function carteUe(u, semaines) {
+  const ic = Math.max(0, semaines.findLastIndex((w) => w.pct !== null));
+  const der = semaines[ic], avant = semaines[ic - 1];
+  const gain = der.valides - (avant?.valides ?? 0);
+  const ecart = der.pct - der.prevu;
+  const total = u.chapitres.filter((c) => !String(c.id).startsWith('0-')).length;
   return h('div', { class: 'dash-carte dash-kpi' },
-    h('div', { class: 'dash-kpi-tete' }, h('span', {}, titre), h('span', { class: 'dash-icone', 'aria-hidden': 'true' }, icone)),
-    h('div', { class: 'dash-valeur' }, valeur),
-    h('div', { class: `dash-tendance ${tendance}` }, sousTitre),
-    visuel);
+    h('div', { class: 'dash-kpi-tete' }, h('span', {}, u.titre), h('span', { class: 'dash-icone', 'aria-hidden': 'true' }, ICONES[u.id] || '📘')),
+    h('div', { class: 'dash-valeur' }, `${der.pct} %`, h('small', { class: 'dash-sous-valeur' }, ` ${der.valides}/${total} leçons`)),
+    h('div', { class: `dash-tendance ${gain > 0 ? 'hausse' : ''}` }, gain > 0 ? `↑ +${gain} leçon${gain > 1 ? 's' : ''} validée${gain > 1 ? 's' : ''} cette semaine` : 'aucune leçon validée cette semaine'),
+    h('div', { class: `dash-tendance ${ecart >= 0 ? 'hausse' : 'baisse'}` }, ecart >= 0 ? (ecart ? `en avance de ${ecart} pts sur le plan` : 'pile dans le plan') : `en retard de ${-ecart} pts sur le plan`),
+    courbeHebdo(semaines, COURT[u.id] || u.titre),
+    h('div', { class: 'dash-legende' }, h('span', {}, h('i', { class: 'trait' }), 'ta progression'), h('span', {}, h('i', { class: 'pointille' }), 'plan')));
 }
 
-// Petite courbe en aire (une seule série, pas d'axe).
-function etincelle(valeurs, max = Math.max(1, ...valeurs)) {
-  const L = 200, H = 44;
-  const pts = valeurs.map((v, i) => [(i / Math.max(1, valeurs.length - 1)) * L, H - 3 - (v / max) * (H - 6)]);
-  const ligne = pts.map((p) => p.join(',')).join(' ');
+// Progression cumulée par semaine (0 → 100 %) sur toute la période, avec le plan en pointillés.
+function courbeHebdo(semaines, nom) {
+  const L = 240, H = 84, hm = 6, b = 16;
+  const x = (i) => 4 + (i / Math.max(1, semaines.length - 1)) * (L - 8);
+  const y = (v) => hm + (1 - v / 100) * (H - hm - b);
+  const faites = semaines.map((w, i) => [i, w]).filter(([, w]) => w.pct !== null);
+  const ligne = faites.map(([i, w]) => `${x(i)},${y(w.pct)}`).join(' ');
   const id = `deg${Math.random().toString(36).slice(2, 8)}`;
-  return s('svg', { viewBox: `0 0 ${L} ${H}`, class: 'dash-etincelle', preserveAspectRatio: 'none', 'aria-hidden': 'true' },
-    s('defs', {}, s('linearGradient', { id, x1: 0, x2: 0, y1: 0, y2: 1 }, s('stop', { offset: '0', 'stop-color': '#f97316', 'stop-opacity': '.45' }), s('stop', { offset: '1', 'stop-color': '#f97316', 'stop-opacity': '0' }))),
-    s('polygon', { points: `0,${H} ${ligne} ${L},${H}`, fill: `url(#${id})` }),
-    s('polyline', { points: ligne, fill: 'none', stroke: '#fb923c', 'stroke-width': 2, 'vector-effect': 'non-scaling-stroke', 'stroke-linejoin': 'round' }));
+  const der = faites.at(-1);
+  const svg = s('svg', { viewBox: `0 0 ${L} ${H}`, class: 'dash-hebdo', role: 'img', 'aria-label': `${nom} : ${der ? der[1].pct : 0} % des leçons validées` },
+    s('defs', {}, s('linearGradient', { id, x1: 0, x2: 0, y1: 0, y2: 1 }, s('stop', { offset: '0', 'stop-color': '#f97316', 'stop-opacity': '.4' }), s('stop', { offset: '1', 'stop-color': '#f97316', 'stop-opacity': '0' }))),
+    s('line', { x1: 0, x2: L, y1: y(0), y2: y(0), stroke: '#2a2a2f' }), s('line', { x1: 0, x2: L, y1: y(100), y2: y(100), stroke: '#2a2a2f', 'stroke-dasharray': '2 4' }),
+    s('polyline', { points: semaines.map((w, i) => `${x(i)},${y(w.prevu)}`).join(' '), fill: 'none', stroke: '#8b8b93', 'stroke-width': 1.5, 'stroke-dasharray': '4 4' }),
+    s('text', { x: 2, y: H - 3, 'font-size': 9, fill: '#8b8b93' }, jjmm(semaines[0].debut)),
+    s('text', { x: L - 2, y: H - 3, 'font-size': 9, fill: '#8b8b93', 'text-anchor': 'end' }, '15/02'));
+  if (faites.length > 1) svg.append(s('polygon', { points: `${x(faites[0][0])},${y(0)} ${ligne} ${x(der[0])},${y(0)}`, fill: `url(#${id})` }), s('polyline', { points: ligne, fill: 'none', stroke: '#fb923c', 'stroke-width': 2, 'stroke-linejoin': 'round' }));
+  semaines.forEach((w, i) => {
+    const titre = `Semaine du ${jjmm(w.debut)} au ${jjmm(w.fin)} : ${w.pct === null ? 'à venir' : `${w.pct} % validé (${w.valides} leçon${w.valides > 1 ? 's' : ''})`}, plan ${w.prevu} %`;
+    if (w.pct !== null) svg.append(s('circle', { cx: x(i), cy: y(w.pct), r: w.courante ? 4 : 2.5, fill: '#fb923c', stroke: '#141416', 'stroke-width': 1.5 }, s('title', {}, titre)));
+    else svg.append(s('rect', { x: x(i) - 6, y: 0, width: 12, height: H - b, fill: 'transparent' }, s('title', {}, titre)));
+  });
+  return svg;
 }
 
 // Histogramme des questions par jour, avec choix de période et info-bulle.

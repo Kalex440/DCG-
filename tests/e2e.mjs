@@ -225,9 +225,10 @@ test('menu K : Dashboard et Roue de révision', async () => {
   await p.getByRole('menuitem', { name: 'Dashboard' }).click();
   await p.getByText('Dernières séances').waitFor();
   const texte = await p.locator('.dash').innerText();
-  assert.match(texte, /Questions répondues\s+❓\s+54/);
-  assert.match(texte, /Chapitres validés\s+🏅\s+1\/56/);
-  assert.match(texte, /Série en cours\s+🔥\s+9 jours/);
+  assert.equal(await p.locator('.dash-kpi').count(), 4, 'une carte par UE');
+  assert.match(texte, /Économie contemporaine[\s\S]*?5 %\s*1\/19 leçons[\s\S]*?\+1 leçon validée cette semaine/);
+  assert.match(texte, /Fondamentaux du droit[\s\S]*?0 %\s*0\/9 leçons/);
+  assert.equal(await p.locator('.dash-hebdo').count(), 4);
   assert.doesNotMatch(texte, /NaN|undefined|object HTMLElement|\bnull\b/);
   await p.locator('.dash-activite rect[fill="transparent"]').nth(28).hover();
   await p.locator('.dash-bulle').getByText('6 questions').waitFor();

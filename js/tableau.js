@@ -1,6 +1,6 @@
 // Calculs du Dashboard et de la roue de révision (fonctions pures, testées).
-import { lireCle, cle } from './cles.js?v=1796795307';
-import { dansLePlan, datesDuPlan } from './plan.js?v=1796795307';
+import { lireCle, cle } from './cles.js?v=1796797513';
+import { dansLePlan, datesDuPlan } from './plan.js?v=1796797513';
 
 const decaler = (iso, n) => { const d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const sur20 = (j, n) => (n ? Math.round((j / n) * 200) / 10 : null);
@@ -78,4 +78,65 @@ export function tirer(n, rng = Math.random, tours = 5) {
   const part = 360 / n;
   const decalage = (rng() - 0.5) * part * 0.6; // pas pile au milieu, plus naturel
   return { i, angle: tours * 360 + (360 - (i * part + part / 2)) + decalage };
+}
+
+// Lundi de la semaine d'une date.
+export function lundi(iso) {
+  const d = new Date(iso + 'T00:00:00Z');
+  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+  return d.toISOString().slice(0, 10);
+}
+
+// Niveau hebdomadaire d'une UE : n dernières semaines (lundi → dimanche), la plus ancienne d'abord.
+export function notesHebdo(tentatives, ue, jour, n = 8) {
+  const debut = lundi(jour);
+  const semaines = Array.from({ length: n }, (_, i) => ({ debut: decaler(debut, (i - n + 1) * 7), questions: 0, justes: 0 }));
+  for (const t of tentatives) {
+    if (lireCle(t.chapitre).ue !== ue) continue;
+    const s = semaines.find((x) => x.debut === lundi(t.date));
+    if (s) { s.questions += 1; if (t.juste) s.justes += 1; }
+  }
+  return semaines.map((s) => ({ ...s, fin: decaler(s.debut, 6), note: sur20(s.justes, s.questions) }));
+}
+
+// Semaine où chaque chapitre a été validé : 1er jour où la séance du chapitre a 75 % de bonnes
+// réponses (10 réponses au moins) ; à défaut (statut « Vu » sans trace), le jour de sa dernière réponse.
+export function datesValidation(chapitres, tentatives, jour) {
+  const parJour = new Map();
+  for (const t of tentatives) {
+    const k = `${t.chapitre}|${t.date}`;
+    const p = parJour.get(k) || { chapitre: t.chapitre, date: t.date, n: 0, j: 0 };
+    p.n += 1; if (t.juste) p.j += 1;
+    parJour.set(k, p);
+  }
+  const res = {};
+  for (const p of [...parJour.values()].sort((a, b) => a.date.localeCompare(b.date))) {
+    if (!res[p.chapitre] && p.n >= 10 && p.j / p.n >= 0.75) res[p.chapitre] = p.date;
+  }
+  for (const [k, c] of Object.entries(chapitres)) {
+    if (c.statut !== 'Vu' || res[k]) continue;
+    const dates = tentatives.filter((t) => t.chapitre === k).map((t) => t.date).sort();
+    res[k] = dates.at(-1) || jour;
+  }
+  for (const k of Object.keys(res)) if (chapitres[k]?.statut !== 'Vu') delete res[k];
+  return res;
+}
+
+// Progression hebdomadaire d'une UE sur toute la période du plan (semaines du lundi au dimanche) :
+// % de leçons validées en fin de semaine (null pour les semaines à venir) et % prévu par le plan.
+export function progressionHebdo(u, chapitres, tentatives, jour, plan) {
+  const lecons = u.chapitres.filter(dansLePlan);
+  const total = lecons.length || 1;
+  const valid = datesValidation(chapitres, tentatives, jour);
+  const dates = datesDuPlan(lecons.map((c) => c.id), plan, u.id);
+  const semaines = [];
+  for (let d = lundi(plan.debut); d <= plan.fin; d = decaler(d, 7)) {
+    const fin = decaler(d, 6);
+    const borne = fin < jour ? fin : jour;
+    const passee = d <= jour;
+    const valides = passee ? lecons.filter((c) => (valid[cle(u.id, c.id)] ?? '9999') <= borne).length : null;
+    const prevus = lecons.filter((c) => dates[c.id] <= (passee ? borne : fin)).length;
+    semaines.push({ debut: d, fin, valides, pct: passee ? Math.round((valides / total) * 100) : null, prevu: Math.round((prevus / total) * 100), courante: d === lundi(jour) });
+  }
+  return semaines;
 }
