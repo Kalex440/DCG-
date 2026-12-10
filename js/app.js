@@ -1,26 +1,27 @@
-import { h } from './dom.js?v=1796919425';
-import { creerStore } from './store.js?v=1796919425';
-import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796919425';
-import { accueil } from './vues/accueil.js?v=1796919425';
-import { seance } from './vues/seance.js?v=1796919425';
-import { revision } from './vues/revision.js?v=1796919425';
-import { progression } from './vues/progression.js?v=1796919425';
-import { drive } from './vues/drive.js?v=1796919425';
-import { cours } from './vues/cours.js?v=1796919425';
-import { badges } from './vues/badges.js?v=1796919425';
-import { bibliotheque } from './vues/bibliotheque.js?v=1796919425';
-import { dashboard } from './vues/dashboard.js?v=1796919425';
-import { roue } from './vues/roue.js?v=1796919425';
-import { examen } from './vues/examen.js?v=1796919425';
-import { demarrerRappelPause } from './vues/pause.js?v=1796919425';
-import { boutonTheme } from './theme.js?v=1796919425';
-import { robot } from './vues/robot.js?v=1796919425';
-import { methodes } from './vues/methodes.js?v=1796919425';
-import { aujourdhui } from './dom.js?v=1796919425';
-import { prochaineRevision } from './srs.js?v=1796919425';
-import { missionsDuJour } from './missions.js?v=1796919425';
-import { CONFIG } from './config.js?v=1796919425';
-import { chargerTout } from './vues/commun.js?v=1796919425';
+import { h } from './dom.js?v=1796924051';
+import { creerStore } from './store.js?v=1796924051';
+import { initAuth, ecranConnexion, deconnecter } from './auth.js?v=1796924051';
+import { accueil } from './vues/accueil.js?v=1796924051';
+import { seance } from './vues/seance.js?v=1796924051';
+import { revision } from './vues/revision.js?v=1796924051';
+import { progression } from './vues/progression.js?v=1796924051';
+import { drive } from './vues/drive.js?v=1796924051';
+import { cours } from './vues/cours.js?v=1796924051';
+import { badges } from './vues/badges.js?v=1796924051';
+import { bibliotheque } from './vues/bibliotheque.js?v=1796924051';
+import { dashboard } from './vues/dashboard.js?v=1796924051';
+import { roue } from './vues/roue.js?v=1796924051';
+import { examen } from './vues/examen.js?v=1796924051';
+import { demarrerRappelPause } from './vues/pause.js?v=1796924051';
+import { boutonTheme } from './theme.js?v=1796924051';
+import { robot } from './vues/robot.js?v=1796924051';
+import { methodes } from './vues/methodes.js?v=1796924051';
+import { tuteurTableau } from './vues/tuteur.js?v=1796924051';
+import { aujourdhui } from './dom.js?v=1796924051';
+import { prochaineRevision } from './srs.js?v=1796924051';
+import { missionsDuJour } from './missions.js?v=1796924051';
+import { CONFIG } from './config.js?v=1796924051';
+import { chargerTout } from './vues/commun.js?v=1796924051';
 
 const app = document.getElementById('app');
 const auth = await initAuth();
@@ -57,6 +58,7 @@ async function afficher() {
       : route === 'dashboard' ? await dashboard(ctx)
       : route === 'roue' ? await roue(ctx)
       : route === 'methodes' ? methodes()
+      : route === 'tableau' ? await tuteurTableau(ctx, a, b)
       : route === 'examen' && a && b ? await examen(ctx, a, b)
       : await accueil(ctx);
     app.replaceChildren(vue);

@@ -1,6 +1,6 @@
 // Fenêtre « fais une pause » après 3 h d'écran, avec un compte à rebours de 15 min si tu acceptes.
-import { h } from '../dom.js?v=1796919425';
-import { tic, cacher, doitRappeler, reporter, etatInitial, duree, VRAIE_PAUSE } from '../pause.js?v=1796919425';
+import { h } from '../dom.js?v=1796924051';
+import { tic, cacher, doitRappeler, reporter, etatInitial, duree, VRAIE_PAUSE } from '../pause.js?v=1796924051';
 
 const CLE = 'dcg.ecran';
 const lire = () => { try { return JSON.parse(localStorage.getItem(CLE)); } catch { return null; } };

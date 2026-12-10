@@ -1,7 +1,8 @@
-import { h, aujourdhui } from '../dom.js?v=1796919425';
-import { chargerIndex, chargerChapitre, idQuestion, cle } from '../donnees.js?v=1796919425';
-import { quiz } from './quiz.js?v=1796919425';
-import { demandeExplique, demandeFeynman, lireFeynman, appelerTuteur } from '../ia.js?v=1796919425';
+import { h, aujourdhui } from '../dom.js?v=1796924051';
+import { chargerIndex, chargerChapitre, idQuestion, cle } from '../donnees.js?v=1796924051';
+import { quiz } from './quiz.js?v=1796924051';
+import { invitationTableau, tableauIA } from './tuteur.js?v=1796924051';
+import { demandeExplique, demandeFeynman, lireFeynman, appelerTuteur } from '../ia.js?v=1796924051';
 
 export async function seance({ store, auth }, ue, id) {
   const [index, c] = await Promise.all([chargerIndex(ue), chargerChapitre(id, ue)]);
@@ -15,6 +16,7 @@ export async function seance({ store, auth }, ue, id) {
   return h('div', {},
     h('p', { class: 'muted' }, `${index.titre} · partie ${infos.partie} · chapitre ${id}`),
     h('h1', {}, c.titre),
+    invitationTableau(ue, id),
     h('div', { class: 'carte' },
       h('h2', {}, 'Fiche'),
       h('ul', {}, c.fiche.notions.map((n) => h('li', {}, h('strong', {}, n.terme), ' : ', n.definition))),
@@ -25,6 +27,7 @@ export async function seance({ store, auth }, ue, id) {
     infos.drive.length ? h('div', { class: 'carte' },
       h('h2', {}, 'Tes cours (Drive)'),
       h('ul', {}, infos.drive.map((f) => h('li', {}, h('a', { href: f.url, target: '_blank', rel: 'noopener' }, f.titre))))) : null,
+    c.fiche.notions.length ? tableauIA(auth, { ...c, ue, id }) : null,
     h('h2', {}, `QCM (${questions.length} questions)`),
     feynman(auth, { ...c, ue, id }),
     quiz(questions, {

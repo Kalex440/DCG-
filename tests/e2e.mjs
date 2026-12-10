@@ -545,3 +545,138 @@ test('méthodes : boîte GTD, Pomodoro et fiches', async () => {
   await p.screenshot({ path: '/tmp/dcg-methodes.png', fullPage: true });
   assert.deepEqual(p.erreurs, []);
 });
+
+test('tuteur tableau : catalogue, leçon étape par étape, « À toi » juste et faux, quiz, score gardé', async () => {
+  for (const largeur of [1280, 375]) {
+    const p = await page({ largeur });
+    await p.goto(BASE + '#/tableau');
+    await p.getByRole('heading', { name: 'Tuteur tableau' }).waitFor();
+    for (const ue of ['Économie contemporaine', 'Fondamentaux du droit', 'Systèmes d\'information de gestion', 'Comptabilité']) {
+      assert.ok(await p.locator('.tb-mat h2', { hasText: ue }).count(), `UE ${ue} listée`);
+    }
+    assert.equal(await p.locator('#menu a[data-route="tableau"].actif').count(), 1, 'lien du menu actif');
+    await p.screenshot({ path: `/tmp/dcg-tb-catalogue-${largeur}.png`, fullPage: true });
+    await p.locator('.tb-carte', { hasText: 'Amortissement linéaire' }).click();
+    await p.locator('.tb-ttl', { hasText: 'Amortissement linéaire' }).waitFor();
+    assert.equal(await p.locator('.tb-et:visible').count(), 1, 'une seule étape au départ');
+    assert.ok(await p.getByRole('button', { name: '◀ Précédente' }).isDisabled());
+    await p.getByRole('button', { name: 'Étape suivante ▶' }).click();
+    await p.getByRole('button', { name: 'Étape suivante ▶' }).click();
+    const atoi = p.locator('.tb-atoi');
+    await atoi.locator('input').fill('6000');
+    await atoi.getByRole('button', { name: 'Vérifier' }).click();
+    assert.match(await atoi.locator('.tb-retour').innerText(), /Pas tout à fait\. Indice/);
+    await atoi.locator('input').fill('4 500');
+    await atoi.locator('input').press('Enter');
+    assert.equal(await atoi.locator('.tb-retour').innerText(), 'Bravo, c\'est ça ! ✓');
+    await atoi.locator('input').fill('');
+    await atoi.getByRole('button', { name: 'Vérifier' }).click();
+    assert.equal(await atoi.locator('.tb-retour').innerText(), 'Écris un nombre.');
+    await p.screenshot({ path: `/tmp/dcg-tb-lecon-${largeur}.png`, fullPage: true });
+    await p.getByRole('button', { name: 'Étape suivante ▶' }).click();
+    await p.getByRole('button', { name: 'Étape suivante ▶' }).click();
+    await p.getByRole('button', { name: 'Résumé et quiz ✓' }).click();
+    await p.getByText('📝 Résumé').waitFor();
+    const lecon = (await import('../js/tuteur-tableau.js')).lecon('ue9', 'amortissement-lineaire');
+    for (const [i, q] of lecon.quiz.entries()) await p.locator(`.tb-q >> nth=${i}`).locator(`[data-j="${q.b}"]`).click();
+    assert.match(await p.locator('.tb-score').innerText(), /Score : 3 \/ 3/);
+    await p.screenshot({ path: `/tmp/dcg-tb-quiz-${largeur}.png`, fullPage: true });
+    // Relecture du 10/12 : un second clic sur « Résumé et quiz » ou la flèche → ne refait pas le quiz.
+    await p.getByRole('button', { name: 'Résumé et quiz ✓' }).click();
+    await p.keyboard.press('ArrowRight');
+    assert.match(await p.locator('.tb-score').innerText(), /Score : 3 \/ 3/, 'réponses du quiz conservées');
+    await p.goto(BASE + '#/tableau/ue9');
+    await p.locator('.tb-carte', { hasText: 'ton score : 3/3' }).waitFor();
+    // Leçon inconnue : message clair et liste des leçons.
+    await p.goto(BASE + '#/tableau/ue5/inconnue');
+    await p.locator('.alerte', { hasText: 'Cette leçon n\'existe pas' }).waitFor();
+    assert.ok(await p.locator('.tb-carte').count() >= 3);
+    assert.deepEqual(p.erreurs, []);
+    await p.context().close();
+  }
+});
+
+test('tuteur tableau : chaque leçon se joue jusqu\'au quiz sans erreur', async () => {
+  const { LECONS } = await import('../js/tuteur-tableau.js');
+  const p = await page({ largeur: 1280 });
+  for (const [ue, ls] of Object.entries(LECONS)) {
+    for (const l of ls) {
+      await p.goto(BASE + `#/tableau/${ue}/${l.id}`);
+      await p.locator('.tb-ttl', { hasText: l.titre }).waitFor();
+      for (let i = 1; i < l.etapes.length; i += 1) await p.getByRole('button', { name: 'Étape suivante ▶' }).click();
+      assert.equal(await p.locator('.tb-et:visible').count(), l.etapes.length, `${l.id} : toutes les étapes visibles`);
+      for (const box of await p.locator('.tb-choix').all()) {
+        const s = l.etapes.find((e) => e.atoi?.choix);
+        await box.locator(`[data-c="${s.atoi.bon}"]`).click();
+        assert.equal(await box.locator('.tb-retour').innerText(), 'Bravo, c\'est ça ! ✓', `${l.id} : bon choix`);
+      }
+      await p.getByRole('button', { name: 'Résumé et quiz ✓' }).click();
+      for (const [i, q] of l.quiz.entries()) await p.locator(`.tb-q >> nth=${i}`).locator(`[data-j="${q.b}"]`).click();
+      assert.match(await p.locator('.tb-score').innerText(), /Score : 3 \/ 3/, `${l.id} : quiz`);
+      assert.doesNotMatch(await p.locator('#app').innerText(), /\{[brv]:|undefined|\bnull\b|object HTMLElement/, `${l.id} : texte propre`);
+    }
+  }
+  assert.deepEqual(p.erreurs, []);
+  await p.context().close();
+});
+
+test('séance : lien vers la leçon au tableau et « Explique-moi au tableau » par l\'IA, en mode sombre', async () => {
+  for (const largeur of [1280, 375]) {
+    const p = await page({ largeur });
+    await p.addInitScript(() => localStorage.setItem('dcg.theme', 'sombre'));
+    let demande = null;
+    await p.route('**/__fonctions/tuteur', async (r) => {
+      demande = JSON.parse(r.request().postData());
+      await r.fulfill({ contentType: 'application/json', body: JSON.stringify({ texte: '1. **Le principe** : on répartit le coût du bien sur sa durée d\'utilisation.\n2. Le calcul : base / durée.\n3. Exemple : 30 000 € sur 5 ans, soit 6 000 € par an.' }) });
+    });
+    await p.goto(BASE + '#/seance/ue9/4-1');
+    await p.locator('.tb-invit', { hasText: 'Amortissement linéaire' }).waitFor();
+    await p.locator('#notion-tableau').selectOption('Amortissements');
+    await p.getByRole('button', { name: '🧑‍🏫 Explique-moi au tableau' }).click();
+    const ia = p.locator('.tb-ia');
+    await ia.locator('.tb-ttl', { hasText: 'Amortissements' }).waitFor();
+    assert.equal(demande.mode, 'libre');
+    assert.equal(demande.chapitre.id, '4-1');
+    assert.match(demande.question, /« Amortissements »/);
+    assert.equal(await ia.locator('.tb-et:visible h3').innerText(), 'Le principe');
+    await ia.getByRole('button', { name: 'Étape suivante ▶' }).click();
+    await ia.getByRole('button', { name: 'Étape suivante ▶' }).click();
+    assert.equal(await ia.locator('.tb-et:visible').count(), 3);
+    // Sur une séance, les flèches du clavier ne pilotent pas le tableau IA.
+    await p.locator('h1').click();
+    await p.keyboard.press('ArrowLeft');
+    assert.equal(await ia.locator('.tb-et:visible').count(), 3, 'flèche ← sans effet sur la séance');
+    await ia.getByRole('button', { name: 'Résumé ✓' }).click();
+    await ia.getByText('Définition de ta fiche').waitFor();
+    assert.doesNotMatch(await ia.innerText(), /\bnull\b|undefined/, 'aucun « null » affiché sous le résumé');
+    assert.equal(await p.locator('html[data-theme="sombre"]').count(), 1);
+    await ia.screenshot({ path: `/tmp/dcg-tb-ia-${largeur}.png` });
+    await p.locator('.tb-invit').first().screenshot({ path: `/tmp/dcg-tb-invit-${largeur}.png` });
+    await p.locator('.tb-invit').first().click();
+    await p.locator('.tb-ttl', { hasText: 'Amortissement linéaire' }).waitFor();
+    // Les retraits des écritures de journal sont gardés au tableau (white-space: pre-wrap).
+    assert.equal(await p.locator('.tb-ecr').first().evaluate((e) => getComputedStyle(e).whiteSpace), 'pre-wrap');
+    // Flèche → sur la page de la leçon : étape suivante, annoncée aux lecteurs d'écran.
+    await p.locator('.tb-ttl').click();
+    await p.keyboard.press('ArrowRight');
+    assert.equal(await p.locator('.tb-et:visible').count(), 2);
+    assert.match(await p.locator('.tb p.cache').innerText(), /Étape 2 sur 5/);
+    await p.screenshot({ path: `/tmp/dcg-tb-sombre-${largeur}.png`, fullPage: true });
+    assert.deepEqual(p.erreurs, []);
+    await p.context().close();
+  }
+});
+
+test('Explique-moi au tableau : sans synchronisation ou en erreur, message clair', async () => {
+  const p = await page({ sync: false });
+  await p.goto(BASE + '#/seance/ue5/1-1');
+  await p.getByRole('button', { name: '🧑‍🏫 Explique-moi au tableau' }).click();
+  await p.locator('.tb-ia .alerte', { hasText: 'synchronisation' }).waitFor();
+  const q = await page();
+  await q.route('**/__fonctions/tuteur', (r) => r.fulfill({ status: 429, body: '{}' }));
+  await q.goto(BASE + '#/seance/ue5/1-1');
+  await q.getByRole('button', { name: '🧑‍🏫 Explique-moi au tableau' }).click();
+  await q.locator('.tb-ia .alerte', { hasText: 'limite de 30 demandes' }).waitFor();
+  assert.equal(await q.getByRole('button', { name: '🧑‍🏫 Explique-moi au tableau' }).isDisabled(), false, 'bouton réactivé');
+  assert.deepEqual([...p.erreurs, ...q.erreurs], []);
+});

@@ -1,10 +1,10 @@
 // Roue de révision du samedi : tire au sort un chapitre vu dans la semaine, puis examen de 70 questions.
-import { h, aujourdhui } from '../dom.js?v=1796919425';
-import { CONFIG } from '../config.js?v=1796919425';
-import { chapitresDeLaSemaine, tirer, planningSamedis } from '../tableau.js?v=1796919425';
-import { estSamedi, joursAvantSamedi, noterExamen } from '../examen.js?v=1796919425';
-import { chargerTout, COURT } from './commun.js?v=1796919425';
-import { examensDisponibles, historiqueExamens } from './examen.js?v=1796919425';
+import { h, aujourdhui } from '../dom.js?v=1796924051';
+import { CONFIG } from '../config.js?v=1796924051';
+import { chapitresDeLaSemaine, tirer, planningSamedis } from '../tableau.js?v=1796924051';
+import { estSamedi, joursAvantSamedi, noterExamen } from '../examen.js?v=1796924051';
+import { chargerTout, COURT } from './commun.js?v=1796924051';
+import { examensDisponibles, historiqueExamens } from './examen.js?v=1796924051';
 
 const NS = 'http://www.w3.org/2000/svg';
 const s = (tag, attrs = {}, ...enfants) => { const el = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v); el.append(...enfants); return el; };
