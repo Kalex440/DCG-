@@ -437,6 +437,31 @@ button.avatar:hover,button.avatar[aria-expanded=true]{box-shadow:0 0 0 3px var(-
 [data-theme=sombre] .pause-fenetre{background:#141c33}
 
 /* ==========================================================================
+   Accueil adaptatif : la page remplit la largeur de l'écran, du téléphone
+   à l'écran très large (le téléphone garde ses règles « max-width:900px »).
+   ========================================================================== */
+main:has(.page-accueil){max-width:none}
+.grille-stats{grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr))}
+.suggestions{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+/* Tablette en paysage et petit portable : chiffres sur 3 colonnes, blocs empilés */
+@media (min-width:901px) and (max-width:1250px){
+  .grille-stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat-principale{grid-column:1/-1}
+  .grille-accueil{grid-template-columns:minmax(0,1fr)}
+  .hero svg{width:32%}
+}
+/* Grand écran : missions à droite, colonne principale qui s'élargit avec l'écran */
+@media (min-width:1600px){
+  .page-accueil{grid-template-columns:minmax(0,1fr) clamp(320px,20vw,440px);gap:22px}
+}
+/* Très grand écran : texte un peu plus grand pour rester lisible de loin */
+@media (min-width:2200px){
+  html{font-size:17px}
+  .grille-accueil{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+  .hero svg{max-width:340px}
+}
+@media (min-width:2800px){html{font-size:18px}}
+
+/* ==========================================================================
    Liquid glass : panneaux en verre translucide posés sur un fond coloré flou.
    Tout le style est regroupé ici ; supprimer ce bloc rend l'ancien design.
    Les sélecteurs commencent par :root pour passer devant les règles du

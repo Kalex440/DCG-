@@ -1,6 +1,6 @@
-import { h } from '../dom.js?v=1796900158';
-import { cle } from '../donnees.js?v=1796900158';
-import { chargerTout, couleur, sur20 } from './commun.js?v=1796900158';
+import { h } from '../dom.js?v=1796919425';
+import { cle } from '../donnees.js?v=1796919425';
+import { chargerTout, couleur, sur20 } from './commun.js?v=1796919425';
 
 export async function badges({ store }) {
   const [ues, { chapitres }] = await Promise.all([chargerTout(), store.lireTout()]);
