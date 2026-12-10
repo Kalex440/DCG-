@@ -435,3 +435,73 @@ button.avatar:hover,button.avatar[aria-expanded=true]{box-shadow:0 0 0 3px var(-
 .pause-actions .bouton{margin:0}
 .pause-chrono{font-size:3rem;font-weight:800;color:var(--bleu);font-variant-numeric:tabular-nums;margin:.2em 0}
 [data-theme=sombre] .pause-fenetre{background:#141c33}
+
+/* ==========================================================================
+   Liquid glass : panneaux en verre translucide posés sur un fond coloré flou.
+   Tout le style est regroupé ici ; supprimer ce bloc rend l'ancien design.
+   Les sélecteurs commencent par :root pour passer devant les règles du
+   mode sombre écrites plus haut, sans toucher au reste du fichier.
+   ========================================================================== */
+:root{--verre:rgba(255,255,255,.46);--verre-fort:rgba(255,255,255,.78);--verre-doux:rgba(255,255,255,.42);--verre-survol:rgba(255,255,255,.7);
+  --verre-bord:rgba(255,255,255,.7);--verre-reflet:rgba(255,255,255,.95);--verre-ombre:0 10px 34px rgba(30,45,100,.13);
+  --flou:saturate(180%) blur(18px);
+  --hero-verre:linear-gradient(120deg,rgba(219,234,254,.62),rgba(224,231,255,.5) 60%,rgba(237,233,254,.58))}
+[data-theme=sombre]{--verre:rgba(20,28,56,.42);--verre-fort:rgba(20,28,56,.82);--verre-doux:rgba(255,255,255,.05);--verre-survol:rgba(255,255,255,.1);
+  --verre-bord:rgba(255,255,255,.11);--verre-reflet:rgba(255,255,255,.2);--verre-ombre:0 10px 34px rgba(0,0,0,.4);
+  --hero-verre:linear-gradient(120deg,rgba(26,37,80,.6),rgba(34,29,79,.5) 60%,rgba(42,27,79,.58))}
+
+/* Fond : taches de couleur aux teintes des UE, qui dérivent lentement */
+body::before{content:"";position:fixed;inset:-12%;z-index:-1;pointer-events:none;
+  background:radial-gradient(42% 46% at 14% 18%,rgba(59,130,246,.6),transparent 70%),
+    radial-gradient(38% 44% at 88% 12%,rgba(147,51,234,.45),transparent 70%),
+    radial-gradient(46% 46% at 78% 86%,rgba(20,163,154,.42),transparent 70%),
+    radial-gradient(38% 38% at 30% 70%,rgba(249,115,22,.3),transparent 70%);
+  animation:derive 40s ease-in-out infinite alternate}
+[data-theme=sombre] body::before{opacity:.85}
+@keyframes derive{to{transform:translate3d(4%,-3%,0) scale(1.06)}}
+
+/* Panneaux principaux en verre */
+:root .carte,:root .dash-carte,:root .menu-compte,:root .chat-ia,:root .pause-fenetre{
+  background:var(--verre);-webkit-backdrop-filter:var(--flou);backdrop-filter:var(--flou);
+  box-shadow:inset 0 0 0 1px var(--verre-bord),inset 0 1px 0 var(--verre-reflet),var(--verre-ombre)}
+:root .dash-carte{border-color:transparent}
+:root .menu-compte,:root .chat-ia,:root .pause-fenetre{background:var(--verre-fort)}
+:root .dash{--d-carte:var(--verre)}
+:root .dash-bulle{background:var(--verre-fort);-webkit-backdrop-filter:var(--flou);backdrop-filter:var(--flou)}
+:root .hero{background:var(--hero-verre)}
+:root .dash-banniere{background:var(--hero-verre);border-color:var(--verre-bord)}
+
+/* Éléments à l'intérieur des cartes : verre léger, sans second flou */
+:root .suggestion,:root .ligne-chap,:root .doc,:root .gtd-ligne{background:var(--verre-doux);border-color:var(--verre-bord)}
+:root .ligne-chap:hover{background:var(--verre-survol)}
+:root .encouragement{background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 0 1px 0 rgba(255,255,255,.18)}
+
+/* Menu latéral : verre teinté bleu nuit */
+:root .lateral{background:linear-gradient(165deg,rgba(16,29,66,.8),rgba(30,27,75,.74));-webkit-backdrop-filter:var(--flou);backdrop-filter:var(--flou);
+  box-shadow:inset -1px 0 0 rgba(255,255,255,.1)}
+[data-theme=sombre] .lateral{background:linear-gradient(165deg,rgba(11,18,42,.78),rgba(22,18,56,.72))}
+:root .menu a.actif{background:linear-gradient(180deg,rgba(96,165,250,.75),rgba(37,99,235,.75));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 0 0 1px rgba(255,255,255,.18),0 6px 18px rgba(37,99,235,.35)}
+
+/* Boutons : reflet de verre sur le dessus (la couleur reste celle d'origine) */
+:root .bouton,:root .dash-bouton{background-image:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,0) 55%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 4px 14px rgba(37,99,235,.25)}
+:root .bouton.secondaire{box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 0 0 1px rgba(37,99,235,.12)}
+:root .theme,:root .deconnexion{background:var(--verre);-webkit-backdrop-filter:var(--flou);backdrop-filter:var(--flou);
+  border-color:var(--verre-bord);box-shadow:inset 0 1px 0 var(--verre-reflet)}
+
+/* Bandeau d'examen : verre sombre qui reste lisible sur le défilement */
+:root .examen-barre{background:rgba(16,29,66,.78);-webkit-backdrop-filter:var(--flou);backdrop-filter:var(--flou);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 8px 20px rgba(16,29,66,.25)}
+
+/* Téléphone : flou plus léger pour garder le site fluide */
+@media (max-width:900px){:root{--flou:saturate(170%) blur(12px)}}
+@media (prefers-reduced-motion:reduce){body::before{animation:none}}
+/* Navigateur sans flou, ou réglage « réduire la transparence » : panneaux pleins */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  :root{--verre:rgba(255,255,255,.9);--verre-fort:#fff}
+  [data-theme=sombre]{--verre:rgba(20,28,51,.94);--verre-fort:#141c33}}
+@media (prefers-reduced-transparency:reduce){
+  :root{--verre:#fff;--verre-fort:#fff;--verre-doux:#f8fafc}
+  [data-theme=sombre]{--verre:#141c33;--verre-fort:#141c33;--verre-doux:#1a2340}
+  body::before{display:none}}
