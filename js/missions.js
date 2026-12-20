@@ -1,7 +1,7 @@
 // Check-list « Missions du jour » (fonctions pures, testées).
 // Une mission est barrée automatiquement quand le chapitre est validé (QCM ≥ 15/20).
-import { datesDuPlan, binomeDuJour, dansLePlan } from './plan.js?v=1796924051';
-import { cle } from './cles.js?v=1796924051';
+import { datesDuPlan, binomeDuJour, dansLePlan } from './plan.js?v=1797757842';
+import { cle } from './cles.js?v=1797757842';
 
 export { datesDuPlan };
 

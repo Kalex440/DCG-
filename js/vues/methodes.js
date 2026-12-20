@@ -1,12 +1,24 @@
 // Page « Méthodes » : minuteur Pomodoro, boîte GTD et fiches de méthodes de travail.
-import { h, aujourdhui } from '../dom.js?v=1796924051';
-import { METHODES, ajouterNote, trier, sections, DUREES, mmss } from '../methodes.js?v=1796924051';
+import { h, aujourdhui } from '../dom.js?v=1797757842';
+import { METHODES, ajouterNote, trier, sections, DUREES, mmss } from '../methodes.js?v=1797757842';
 
 const lire = (cle, defaut) => { try { return JSON.parse(localStorage.getItem(cle)) ?? defaut; } catch { return defaut; } };
 const ecrire = (cle, v) => { try { localStorage.setItem(cle, JSON.stringify(v)); } catch { /* stockage bloqué */ } };
 
 let tic = null; // un seul minuteur à la fois, arrêté quand on quitte la page
-addEventListener('hashchange', () => { if (!location.hash.startsWith('#/methodes')) { clearInterval(tic); tic = null; document.title = 'DCG 2027 · Espace de révision'; } });
+
+// Temps de concentration réel, en secondes par jour (clé dcg.focus.AAAA-MM-JJ).
+// Lu par le Life Planner (même adresse kalex440.github.io, donc même stockage).
+const cleFocus = (jour) => `dcg.focus.${jour}`;
+let session = null; // { debut, jour } pendant une phase de travail en cours
+const compterSession = () => {
+  if (!session) return;
+  const s = Math.round((Date.now() - session.debut) / 1000);
+  if (s > 0) ecrire(cleFocus(session.jour), lire(cleFocus(session.jour), 0) + s);
+  session = null;
+};
+addEventListener('pagehide', compterSession);
+addEventListener('hashchange', () => { if (!location.hash.startsWith('#/methodes')) { compterSession(); clearInterval(tic); tic = null; document.title = 'DCG 2027 · Espace de révision'; } });
 
 export function methodes() {
   return h('div', { class: 'methodes' },
@@ -42,7 +54,7 @@ function minuteur() {
     for (const b of choix.children) b.classList.toggle('actif', b.dataset.mode === mode);
     if (fin) document.title = `${mmss(reste)} · ${phase === 'travail' ? 'Concentration' : 'Pause'}`;
   };
-  const arreter = () => { clearInterval(tic); tic = null; fin = null; document.title = 'DCG 2027 · Espace de révision'; };
+  const arreter = () => { compterSession(); clearInterval(tic); tic = null; fin = null; document.title = 'DCG 2027 · Espace de révision'; };
   const sonner = () => {
     try {
       const ctx = new AudioContext(); const o = ctx.createOscillator(); const g = ctx.createGain();
@@ -50,6 +62,8 @@ function minuteur() {
     } catch { /* son indisponible */ }
   };
   const avancer = () => {
+    // enregistre le temps chaque minute pour que le Life Planner se mette à jour en direct
+    if (session && Date.now() - session.debut >= 60000) { compterSession(); session = { debut: Date.now(), jour: aujourdhui() }; }
     reste = (fin - Date.now()) / 1000;
     if (reste <= 0) {
       arreter(); sonner();
@@ -63,6 +77,7 @@ function minuteur() {
     if (fin) { arreter(); maj(); return; }
     clearInterval(tic);
     fin = Date.now() + reste * 1000;
+    if (phase === 'travail') session = { debut: Date.now(), jour: aujourdhui() };
     tic = setInterval(avancer, 250);
     maj();
   });
