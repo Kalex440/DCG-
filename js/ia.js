@@ -36,11 +36,12 @@ export function lireFeynman(r) {
   return { juste: liste(r.juste), manque: liste(r.manque), faux: liste(r.faux), note, correction: r.correction };
 }
 
-export function messageErreur(erreur) {
+// detail : message renvoyé par la fonction « tuteur » (ex. « Clé API absente »), affiché pour aider à dépanner.
+export function messageErreur(erreur, detail = '') {
   const statut = erreur?.context?.status;
-  if (statut === 429) return 'Tu as atteint la limite de 30 demandes au tuteur aujourd\'hui. Reviens demain !';
+  if (statut === 429) return detail && !/quotidienne/i.test(detail) ? `${detail}.` : 'Tu as atteint la limite de 30 demandes au tuteur aujourd\'hui. Reviens demain !';
   if (statut === 401) return 'Le tuteur IA nécessite la synchronisation : déconnecte-toi puis reconnecte-toi.';
-  return 'Le tuteur IA est indisponible pour le moment. Réessaie plus tard.';
+  return 'Le tuteur IA est indisponible pour le moment. Réessaie plus tard.' + (detail ? ` (Détail : ${detail}${statut ? `, code ${statut}` : ''})` : statut ? ` (code ${statut})` : '');
 }
 
 // client : client Supabase connecté (ou null). Renvoie { data } ou { erreur: message }.
@@ -48,7 +49,11 @@ export async function appelerTuteur(client, session, corps) {
   if (!client || !session) return { erreur: 'Le tuteur IA nécessite la synchronisation de ton compte. Demande à Claude de t\'aider à la configurer.' };
   try {
     const { data, error } = await client.functions.invoke('tuteur', { body: corps });
-    if (error) return { erreur: messageErreur(error) };
+    if (error) {
+      let detail = '';
+      try { const d = await error.context?.clone?.().json(); detail = typeof d?.erreur === 'string' ? d.erreur : ''; } catch { detail = ''; }
+      return { erreur: messageErreur(error, detail) };
+    }
     return { data };
   } catch {
     return { erreur: messageErreur(null) };

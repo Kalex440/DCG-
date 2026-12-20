@@ -9,6 +9,10 @@ export function robot(auth) {
     h('p', { class: 'bulle ia' }, 'Salut Kendji ! Pose-moi une question sur le DCG. Sur une séance, je connais le chapitre que tu travailles.'));
   const champ = h('textarea', { id: 'question-ia', rows: '2', maxlength: '2000', placeholder: 'Ex. : explique-moi la différence entre charge et dépense' });
   const envoyer = h('button', { class: 'bouton petit', type: 'submit' }, 'Envoyer');
+  // Entrée envoie la question ; Maj + Entrée passe à la ligne.
+  champ.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!envoyer.disabled) champ.form?.requestSubmit(); }
+  });
 
   async function poser(ev) {
     ev.preventDefault();
