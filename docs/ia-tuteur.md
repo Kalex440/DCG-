@@ -52,3 +52,9 @@ Site (navigateur) → **Supabase Edge Function `tuteur`** (garde la clé API sec
 
 Le panda en bas à droite envoie des demandes en mode `libre` (question ≤ 2000 caractères, avec le chapitre en cours sur une page de séance).
 Après toute modification de `supabase/functions/tuteur/index.ts`, redéploie la fonction dans Supabase (Edge Functions → tuteur → coller le nouveau code → Deploy).
+
+## Passage à Mistral (20/12/2026)
+
+La fonction `tuteur` appelle désormais l'API **Mistral** (modèle `mistral-small-latest`, modifiable par le secret `MISTRAL_MODELE`), payante à l'usage : quelques euros par an pour un seul utilisateur, crédit prépayé avec limite de dépense dans la console Mistral.
+- Secret Supabase : `MISTRAL_API_KEY`. S'il est absent, la fonction se rabat sur Gemini (`GEMINI_API_KEY`).
+- Délai maximal de 25 s par appel : au-delà, le site affiche une erreur au lieu de rester sur « Je réfléchis… ».

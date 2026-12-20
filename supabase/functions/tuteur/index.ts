@@ -1,6 +1,7 @@
-// Fonction Supabase « tuteur » : relaie les demandes du site vers l'API Google Gemini (offre gratuite).
-// La clé API est lue dans le secret GEMINI_API_KEY ; elle n'est jamais envoyée au navigateur.
-// Modèle : secret facultatif GEMINI_MODELE (par défaut « gemini-flash-latest », alias du dernier modèle Flash).
+// Fonction Supabase « tuteur » : relaie les demandes du site vers l'API Mistral (payante, quelques euros par an).
+// La clé API est lue dans le secret MISTRAL_API_KEY ; elle n'est jamais envoyée au navigateur.
+// Modèle : secret facultatif MISTRAL_MODELE (par défaut « mistral-small-latest »).
+// Si MISTRAL_API_KEY est absent, la fonction se rabat sur Google Gemini (secret GEMINI_API_KEY, offre gratuite).
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const ORIGINE = 'https://kalex440.github.io';
@@ -38,6 +39,58 @@ function prompt(b: any): string | null {
   return null;
 }
 
+type Resultat = { texte: string } | { erreur: string; statut: number };
+const DELAI = 25000; // au-delà, on abandonne plutôt que de laisser « Je réfléchis… » tourner sans fin
+
+async function viaMistral(contenu: string, feynman: boolean): Promise<Resultat> {
+  const modele = Deno.env.get('MISTRAL_MODELE') || 'mistral-small-latest';
+  let r: Response;
+  try {
+    r = await fetch('https://api.mistral.ai/v1/chat/completions', {
+      method: 'POST',
+      headers: { authorization: `Bearer ${Deno.env.get('MISTRAL_API_KEY')}`, 'content-type': 'application/json' },
+      body: JSON.stringify({
+        model: modele,
+        messages: [{ role: 'system', content: SYSTEME }, { role: 'user', content: contenu }],
+        max_tokens: 1024,
+        temperature: 0.4,
+        ...(feynman ? { response_format: { type: 'json_object' } } : {}),
+      }),
+      signal: AbortSignal.timeout(DELAI),
+    });
+  } catch { return { erreur: 'Le tuteur met trop de temps à répondre, réessaie', statut: 504 }; }
+  if (r.status === 401) return { erreur: 'Clé Mistral refusée', statut: 500 };
+  if (r.status === 402) return { erreur: 'Crédit Mistral épuisé', statut: 502 };
+  if (r.status === 429) return { erreur: 'Trop de demandes, réessaie dans une minute', statut: 429 };
+  if (!r.ok) return { erreur: 'Le tuteur est indisponible', statut: 502 };
+  const texte: string = (await r.json())?.choices?.[0]?.message?.content ?? '';
+  return texte ? { texte } : { erreur: 'Réponse vide', statut: 502 };
+}
+
+async function viaGemini(contenu: string, feynman: boolean): Promise<Resultat> {
+  const cle = Deno.env.get('GEMINI_API_KEY');
+  if (!cle) return { erreur: 'Clé API absente', statut: 500 };
+  const modele = Deno.env.get('GEMINI_MODELE') || 'gemini-flash-latest';
+  let r: Response;
+  try {
+    r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modele}:generateContent`, {
+      method: 'POST',
+      headers: { 'x-goog-api-key': cle, 'content-type': 'application/json' },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: SYSTEME }] },
+        contents: [{ role: 'user', parts: [{ text: contenu }] }],
+        generationConfig: { maxOutputTokens: 2048, ...(feynman ? { responseMimeType: 'application/json' } : {}) },
+      }),
+      signal: AbortSignal.timeout(DELAI),
+    });
+  } catch { return { erreur: 'Le tuteur met trop de temps à répondre, réessaie', statut: 504 }; }
+  if (r.status === 429) return { erreur: 'Limite gratuite de Gemini atteinte, réessaie dans une minute', statut: 429 };
+  if (!r.ok) return { erreur: 'Le tuteur est indisponible', statut: 502 };
+  const parts = (await r.json())?.candidates?.[0]?.content?.parts ?? [];
+  const texte: string = parts.filter((p: any) => typeof p.text === 'string' && !p.thought).map((p: any) => p.text).join('');
+  return texte ? { texte } : { erreur: 'Réponse vide', statut: 502 };
+}
+
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response('ok', { headers: cors });
   if (req.method !== 'POST') return repondre({ erreur: 'Méthode non autorisée' }, 405);
@@ -57,25 +110,12 @@ Deno.serve(async (req) => {
   if (errQuota) return repondre({ erreur: 'Quota indisponible' }, 500);
   if (nb > LIMITE_JOUR) return repondre({ erreur: 'Limite quotidienne atteinte' }, 429);
 
-  const cle = Deno.env.get('GEMINI_API_KEY');
-  if (!cle) return repondre({ erreur: 'Clé API absente' }, 500);
-  const modele = Deno.env.get('GEMINI_MODELE') || 'gemini-flash-latest';
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modele}:generateContent`, {
-    method: 'POST',
-    headers: { 'x-goog-api-key': cle, 'content-type': 'application/json' },
-    body: JSON.stringify({
-      systemInstruction: { parts: [{ text: SYSTEME }] },
-      contents: [{ role: 'user', parts: [{ text: contenu }] }],
-      generationConfig: { maxOutputTokens: 2048, ...(corps.mode === 'feynman' ? { responseMimeType: 'application/json' } : {}) },
-    }),
-  });
-  if (r.status === 429) return repondre({ erreur: 'Limite gratuite de Gemini atteinte, réessaie dans une minute' }, 429);
-  if (!r.ok) return repondre({ erreur: 'Le tuteur est indisponible' }, 502);
-  const parts = (await r.json())?.candidates?.[0]?.content?.parts ?? [];
-  const texte: string = parts.filter((p: any) => typeof p.text === 'string' && !p.thought).map((p: any) => p.text).join('');
-  if (!texte) return repondre({ erreur: 'Réponse vide' }, 502);
+  const feynman = corps.mode === 'feynman';
+  const res = Deno.env.get('MISTRAL_API_KEY') ? await viaMistral(contenu, feynman) : await viaGemini(contenu, feynman);
+  if ('erreur' in res) return repondre({ erreur: res.erreur }, res.statut);
+  const texte = res.texte;
 
-  if (corps.mode !== 'feynman') return repondre({ texte: texte.trim() });
+  if (!feynman) return repondre({ texte: texte.trim() });
   try {
     return repondre(JSON.parse(texte.slice(texte.indexOf('{'), texte.lastIndexOf('}') + 1)));
   } catch {
