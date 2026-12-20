@@ -1,12 +1,12 @@
 // Panda tuteur IA : personnage 3D flottant en bas à droite, panneau de discussion.
 // Sur une page de séance, la question est envoyée avec le chapitre en cours.
-import { h } from '../dom.js?v=1797758725';
-import { chargerChapitre } from '../donnees.js?v=1797758725';
-import { demandeLibre, chapitreDepuisHash, appelerTuteur } from '../ia.js?v=1797758725';
+import { h } from '../dom.js?v=1797758817';
+import { chargerChapitre } from '../donnees.js?v=1797758817';
+import { demandeLibre, chapitreDepuisHash, appelerTuteur } from '../ia.js?v=1797758817';
 
 export function robot(auth) {
   const fil = h('div', { class: 'fil-ia' },
-    h('p', { class: 'bulle ia' }, 'Salut Kendji ! Pose-moi une question sur le DCG. Sur une séance, je connais le chapitre que tu travailles.'));
+    h('p', { class: 'bulle ia' }, 'Salut Kendji ! Pose-moi n\'importe quelle question : DCG, maths, langues, culture générale… Sur une séance, je connais aussi le chapitre que tu travailles.'));
   const champ = h('textarea', { id: 'question-ia', rows: '2', maxlength: '2000', placeholder: 'Ex. : explique-moi la différence entre charge et dépense' });
   const envoyer = h('button', { class: 'bouton petit', type: 'submit' }, 'Envoyer');
   // Entrée envoie la question ; Maj + Entrée passe à la ligne.

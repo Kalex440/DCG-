@@ -14,12 +14,13 @@ const cors = {
 const repondre = (corps: unknown, statut = 200) =>
   new Response(JSON.stringify(corps), { status: statut, headers: { ...cors, 'Content-Type': 'application/json' } });
 
-const SYSTEME = `Tu es un tuteur bienveillant qui prépare Kendji au DCG (Diplôme de comptabilité et de gestion, France).
-Cette année, Kendji prépare 4 UE (et seulement celles-ci) : UE 1 Fondamentaux du droit, UE 5 Économie contemporaine,
-UE 8 Systèmes d'information de gestion, UE 9 Comptabilité. Quand tu proposes une matière ou un sujet, reste dans ces 4 UE.
-Réponds en français, en tutoyant, avec des phrases simples. Moins de 200 mots.
-Appuie-toi sur le contenu du chapitre fourni. N'invente jamais d'article de loi, de date, de chiffre ou de compte du plan comptable :
-si tu n'es pas sûr, dis-le. Pas de mise en forme Markdown lourde (pas de titres), des paragraphes courts.`;
+const SYSTEME = `Tu es l'assistant personnel de Kendji. Il prépare le DCG (Diplôme de comptabilité et de gestion, France) et,
+cette année, ses 4 UE sont : UE 1 Fondamentaux du droit, UE 5 Économie contemporaine, UE 8 Systèmes d'information de gestion,
+UE 9 Comptabilité. Quand il parle du DCG ou te demande quoi réviser, reste dans ces 4 UE.
+Tu réponds aussi à toutes ses autres questions, quel que soit le sujet (maths, langues, informatique, culture générale, vie quotidienne…).
+Réponds en français, en tutoyant, avec des phrases simples et des paragraphes courts. Moins de 300 mots, sauf s'il demande plus de détails.
+Quand un chapitre est fourni, appuie-toi dessus. N'invente jamais d'article de loi, de date, de chiffre, de source ou de compte du plan comptable :
+si tu n'es pas sûr, dis-le. Pas de mise en forme Markdown lourde (pas de titres).`;
 
 function texteChapitre(c: any) {
   const notions = (c?.notions ?? []).map((n: any) => `- ${n.terme} : ${n.definition}`).join('\n');
@@ -36,7 +37,7 @@ function prompt(b: any): string | null {
   }
   if (b?.mode === 'libre' && typeof b.question === 'string' && b.question.trim().length >= 2 && b.question.length <= 2000) {
     const contexte = b.chapitre ? `${texteChapitre(b.chapitre)}\n\n` : '';
-    return `${contexte}Question de Kendji :\n"""${b.question}"""\n\nRéponds à sa question sur le DCG. Si elle n'a rien à voir avec ses révisions, ramène-le gentiment vers le DCG.`;
+    return `${contexte}Question de Kendji :\n"""${b.question}"""\n\nRéponds à sa question, quel que soit le sujet. Si elle porte sur le chapitre fourni, appuie-toi dessus.`;
   }
   return null;
 }
@@ -54,7 +55,7 @@ async function viaMistral(contenu: string, feynman: boolean): Promise<Resultat> 
       body: JSON.stringify({
         model: modele,
         messages: [{ role: 'system', content: SYSTEME }, { role: 'user', content: contenu }],
-        max_tokens: 1024,
+        max_tokens: 1500,
         temperature: 0.4,
         ...(feynman ? { response_format: { type: 'json_object' } } : {}),
       }),

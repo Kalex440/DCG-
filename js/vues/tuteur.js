@@ -1,11 +1,11 @@
 // Tuteur tableau : le prof écrit la leçon au tableau, étape par étape, puis résumé et mini-quiz.
 // Adresses : #/tableau (toutes les UE), #/tableau/<ue>, #/tableau/<ue>/<leçon>.
 // Sur une séance : lien vers les leçons du chapitre et « Explique-moi au tableau » (tuteur IA).
-import { h } from '../dom.js?v=1797758725';
-import { chargerUes } from '../donnees.js?v=1797758725';
-import { COURT, couleur } from './commun.js?v=1797758725';
-import { LECONS, lecon, leconsDuChapitre, segments, reponseJuste, lireNombre, consigneTableau, etapesDepuisTexte, meilleur } from '../tuteur-tableau.js?v=1797758725';
-import { demandeLibre, appelerTuteur } from '../ia.js?v=1797758725';
+import { h } from '../dom.js?v=1797758817';
+import { chargerUes } from '../donnees.js?v=1797758817';
+import { COURT, couleur } from './commun.js?v=1797758817';
+import { LECONS, lecon, leconsDuChapitre, segments, reponseJuste, lireNombre, consigneTableau, etapesDepuisTexte, meilleur } from '../tuteur-tableau.js?v=1797758817';
+import { demandeLibre, appelerTuteur } from '../ia.js?v=1797758817';
 
 const MODES = { exo: ['✏️', 'Exercice'], notion: ['📘', 'Notion'], revision: ['⚡', 'Révision'] };
 const CLE = (ue, id) => `dcg.tableau.${ue}/${id}`;
