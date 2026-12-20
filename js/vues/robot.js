@@ -1,8 +1,8 @@
 // Panda tuteur IA : personnage 3D flottant en bas à droite, panneau de discussion.
 // Sur une page de séance, la question est envoyée avec le chapitre en cours.
-import { h } from '../dom.js?v=1797757842';
-import { chargerChapitre } from '../donnees.js?v=1797757842';
-import { demandeLibre, chapitreDepuisHash, appelerTuteur } from '../ia.js?v=1797757842';
+import { h } from '../dom.js?v=1797758725';
+import { chargerChapitre } from '../donnees.js?v=1797758725';
+import { demandeLibre, chapitreDepuisHash, appelerTuteur } from '../ia.js?v=1797758725';
 
 export function robot(auth) {
   const fil = h('div', { class: 'fil-ia' },

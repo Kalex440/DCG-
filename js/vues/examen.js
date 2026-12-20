@@ -1,7 +1,7 @@
 // Examen blanc du samedi : 70 questions, chrono de 90 min lancé au démarrage, indices, points négatifs.
-import { h, aujourdhui } from '../dom.js?v=1797757842';
-import { noterExamen, tempsRestant, chrono, estSamedi, BAREME } from '../examen.js?v=1797757842';
-import { COURT } from './commun.js?v=1797757842';
+import { h, aujourdhui } from '../dom.js?v=1797758725';
+import { noterExamen, tempsRestant, chrono, estSamedi, BAREME } from '../examen.js?v=1797758725';
+import { COURT } from './commun.js?v=1797758725';
 
 const CLE_EN_COURS = (k) => `dcg.examen.${k}`;
 const CLE_HISTO = 'dcg.examens';

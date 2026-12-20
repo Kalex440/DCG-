@@ -1,6 +1,6 @@
 // Page « Méthodes » : minuteur Pomodoro, boîte GTD et fiches de méthodes de travail.
-import { h, aujourdhui } from '../dom.js?v=1797757842';
-import { METHODES, ajouterNote, trier, sections, DUREES, mmss } from '../methodes.js?v=1797757842';
+import { h, aujourdhui } from '../dom.js?v=1797758725';
+import { METHODES, ajouterNote, trier, sections, DUREES, mmss } from '../methodes.js?v=1797758725';
 
 const lire = (cle, defaut) => { try { return JSON.parse(localStorage.getItem(cle)) ?? defaut; } catch { return defaut; } };
 const ecrire = (cle, v) => { try { localStorage.setItem(cle, JSON.stringify(v)); } catch { /* stockage bloqué */ } };

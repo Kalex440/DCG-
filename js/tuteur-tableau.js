@@ -1,5 +1,5 @@
 // Tuteur tableau : fonctions pures (testées dans tests/tuteur-tableau.test.mjs).
-import { LECONS } from './tableau-lecons.js?v=1797757842';
+import { LECONS } from './tableau-lecons.js?v=1797758725';
 
 export { LECONS };
 
